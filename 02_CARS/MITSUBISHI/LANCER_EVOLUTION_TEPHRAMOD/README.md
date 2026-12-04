@@ -2,6 +2,7 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: LANCER EVOLUTION TEPHRAMOD
+- **Directory Path**: `02_CARS/MITSUBISHI/LANCER_EVOLUTION_TEPHRAMOD`
 - **Model Year Coverage**: 2001–2015
 - **Total Calibration Assets**: 207 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
@@ -13,13 +14,13 @@
 | :--- | :---: | :---: | :---: | :--- |
 | `22580006 1998 JDM Lancer Evo 5 GSR.xml` | **1998** | 15.4 KB | `30f31ddf7a6124181082f56334758003` | EcuFlash / RomRaider XML Definition |
 | `22580007 1998 JDM Lancer Evo 5 GSR.xml` | **1998** | 17.1 KB | `e5e07ca6aae17740b9193923bd2cbc69` | EcuFlash / RomRaider XML Definition |
-| `23490006 1998-1999 JDM Lancer Evo 5-6.xml` | **1998** | 17.1 KB | `7c592959a93d842b9cb301d22f66c968` | EcuFlash / RomRaider XML Definition |
+| `23490006 1998-1999 JDM Lancer Evo 5-6.xml` | **1998–1999** | 17.1 KB | `7c592959a93d842b9cb301d22f66c968` | EcuFlash / RomRaider XML Definition |
 | `23490007 1998 JDM Lanver Evo 5.xml` | **1998** | 15.0 KB | `d5264166994a9826a1bc0adcbd8b6925` | EcuFlash / RomRaider XML Definition |
 | `24430002 1999 JDM Lancer Evo 6 RS.xml` | **1999** | 17.4 KB | `15db82d82bad330ed47934d850382f78` | EcuFlash / RomRaider XML Definition |
 | `24440002 1999 JDM Lancer Evo 6 GSR.xml` | **1999** | 17.0 KB | `358c641f7613c422fb7547f4c37b44a7` | EcuFlash / RomRaider XML Definition |
-| `25570000 1998-1999 JDM Lanver Evo 5-6 Ralliart MT.xml` | **1998** | 16.6 KB | `3bc8f594004bd5cdd44ba759b9acc0f6` | EcuFlash / RomRaider XML Definition |
+| `25570000 1998-1999 JDM Lanver Evo 5-6 Ralliart MT.xml` | **1998–1999** | 16.6 KB | `3bc8f594004bd5cdd44ba759b9acc0f6` | EcuFlash / RomRaider XML Definition |
 | `25580000 1999 JDM Lancer Evo 6 RSII MT.xml` | **1999** | 15.4 KB | `c0084d9504f2401fa6b7f003b335aa3a` | EcuFlash / RomRaider XML Definition |
-| `25770000 1998-1999 JDM Lancer Evo 5-6.xml` | **1998** | 17.9 KB | `147236de2219e140da70ce9157ac5043` | EcuFlash / RomRaider XML Definition |
+| `25770000 1998-1999 JDM Lancer Evo 5-6.xml` | **1998–1999** | 17.9 KB | `147236de2219e140da70ce9157ac5043` | EcuFlash / RomRaider XML Definition |
 | `27370001 2000 JDM Lancer Evo TME GSR.xml` | **2000** | 17.6 KB | `9a0b8497ec9afdb0fbdc28b0322b6ac2` | EcuFlash / RomRaider XML Definition |
 | `27380001 2000 JDM Lancer Evo TME RS.xml` | **2000** | 16.3 KB | `2927818ddd7ecbfc33167864254417fb` | EcuFlash / RomRaider XML Definition |
 | `50845084 2014 EDM Lancer Evolution X 5MT.xml` | **2014** | 13.8 KB | `7175d1530d7b98005eaa5a521b55a642` | EcuFlash / RomRaider XML Definition |
@@ -194,19 +195,13 @@
 | `98650017 2001 EDM Lancer Evo 7 5MT.xml` | **2001** | 26.4 KB | `eacb0f1fd4ed37a35f53ccb7074a524c` | EcuFlash / RomRaider XML Definition |
 | `99270000 2004 EDM Lancer Evo 8 MT.xml` | **2004** | 11.9 KB | `12faafc9df48f3822d5a20dbd7aad785` | EcuFlash / RomRaider XML Definition |
 | `99860002 2001 JDM Lancer Evo 7 MT.xml` | **2001** | 9.9 KB | `4b56fb6bb2892bfa7f25e25d9945ce08` | EcuFlash / RomRaider XML Definition |
-| `admin.xml` | **2001–2015** | 2.1 KB | `b8d703cfbeb2c2f7018c8200e0317f7a` | EcuFlash / RomRaider XML Definition |
 | `DM401702 2004 USDM Lancer Evo 8 ACD.xml` | **2004** | 544 B | `323b2b1c7bba24a7b32475394c7a4ebd` | EcuFlash / RomRaider XML Definition |
 | `Document.Group.xml` | **2001–2015** | 524 B | `f255c9c07ff00e7a49275d87fd6c2783` | EcuFlash / RomRaider XML Definition |
 | `Document.User.xml` | **2001–2015** | 522 B | `9a3d8a7594ca7d8c0effc48ca6d31728` | EcuFlash / RomRaider XML Definition |
 | `Entity.Group.xml` | **2001–2015** | 522 B | `449e764613f326c3fa0827a0d1e3c6db` | EcuFlash / RomRaider XML Definition |
 | `Entity.User.xml` | **2001–2015** | 520 B | `fb17b292c7b0d23fec127190f61710b0` | EcuFlash / RomRaider XML Definition |
-| `evo10base.xml` | **2001–2015** | 95.1 KB | `c1826997f87e4bd1f9b7b68e9e2b9605` | EcuFlash / RomRaider XML Definition |
-| `evo5base.xml` | **2001–2015** | 24.9 KB | `0b7be2e7cd386475a99d5f76dc9816ae` | EcuFlash / RomRaider XML Definition |
-| `evo7base.xml` | **2001–2015** | 51.9 KB | `866382b8b4d8d2d38ed5232379de545a` | EcuFlash / RomRaider XML Definition |
-| `evo9base.xml` | **2001–2015** | 55.1 KB | `a0fc7288706c83d06786d136929d5484` | EcuFlash / RomRaider XML Definition |
 | `Group.mongodb.xml` | **2001–2015** | 579 B | `1ae464b4d8af1d98414281a4be0efb29` | EcuFlash / RomRaider XML Definition |
 | `Group.orm.xml` | **2001–2015** | 600 B | `17a6a17c6f01b4591a642456088ff18b` | EcuFlash / RomRaider XML Definition |
-| `services.xml` | **2001–2015** | 1.5 KB | `c0ca86b50140432a99322b53a15264f1` | EcuFlash / RomRaider XML Definition |
 | `SM5237.xml` | **2001–2015** | 3.8 KB | `141250bf9bd32112769819927a4dd71d` | EcuFlash / RomRaider XML Definition |
 | `TephraXMOD-52690122.hex` | **2001–2015** | 1.00 MB | `67a5b779eb50d226a5b8a97f9ed3a122` | Intel HEX Calibration Firmware |
 | `TephraXMOD-52690122.xml` | **2001–2015** | 4.9 KB | `e2fe128a7de5fa3ebd3585410d6548fc` | EcuFlash / RomRaider XML Definition |
@@ -218,6 +213,12 @@
 | `TephraXMOD-55590107.xml` | **2001–2015** | 4.1 KB | `ba6c7cdb778703490cf67d0e21a9da1d` | EcuFlash / RomRaider XML Definition |
 | `User.mongodb.xml` | **2001–2015** | 590 B | `d87b65a68eac13a427c15280ec0a9400` | EcuFlash / RomRaider XML Definition |
 | `User.orm.xml` | **2001–2015** | 814 B | `d759b27dbbc4a8ac27cd772b842ed9a1` | EcuFlash / RomRaider XML Definition |
+| `admin.xml` | **2001–2015** | 2.1 KB | `b8d703cfbeb2c2f7018c8200e0317f7a` | EcuFlash / RomRaider XML Definition |
+| `evo10base.xml` | **2001–2015** | 95.1 KB | `c1826997f87e4bd1f9b7b68e9e2b9605` | EcuFlash / RomRaider XML Definition |
+| `evo5base.xml` | **2001–2015** | 24.9 KB | `0b7be2e7cd386475a99d5f76dc9816ae` | EcuFlash / RomRaider XML Definition |
+| `evo7base.xml` | **2001–2015** | 51.9 KB | `866382b8b4d8d2d38ed5232379de545a` | EcuFlash / RomRaider XML Definition |
+| `evo9base.xml` | **2001–2015** | 55.1 KB | `a0fc7288706c83d06786d136929d5484` | EcuFlash / RomRaider XML Definition |
+| `services.xml` | **2001–2015** | 1.5 KB | `c0ca86b50140432a99322b53a15264f1` | EcuFlash / RomRaider XML Definition |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |
@@ -226,11 +227,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

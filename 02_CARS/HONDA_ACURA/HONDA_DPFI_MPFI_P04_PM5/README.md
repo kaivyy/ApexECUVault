@@ -2,8 +2,9 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: HONDA DPFI MPFI P04 PM5
+- **Directory Path**: `02_CARS/HONDA_ACURA/HONDA_DPFI_MPFI_P04_PM5`
 - **Model Year Coverage**: 1988–1991
-- **Total Calibration Assets**: 17 verified files
+- **Total Calibration Assets**: 15 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -25,8 +26,6 @@
 | `pm5_dump_176.bin` | **1988–1991** | 32.0 KB | `cc08b15d100e94e5224982b11bf9a0d7` | Factory Binary Firmware Dump |
 | `pm5_x30_1991508_175.bin` | **1988–1991** | 32.0 KB | `505a35a06c8aaa4a85bf9edee962f0c3` | Factory Binary Firmware Dump |
 | `stock_p04-g01_131.bin` | **1988–1991** | 32.0 KB | `dedfb60aef63ab9e6cc8045403c6e5ea` | Factory Binary Firmware Dump |
-| `stock_p04-g01_297.bin` | **1988–1991** | 32.0 KB | `dedfb60aef63ab9e6cc8045403c6e5ea` | Factory Binary Firmware Dump |
-| `stock_p04-g02_sajmon1100_739.bin` | **1988–1991** | 32.0 KB | `df88aa07310de45fc0d7104aec57cf5b` | Factory Binary Firmware Dump |
 | `stock_pm5_x30_120.bin` | **1988–1991** | 32.0 KB | `7719ed332d8b6783da4c3777cdd51b39` | Factory Binary Firmware Dump |
 
 ## 3. Matriks Parameter Kalibrasi Utama
@@ -36,11 +35,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

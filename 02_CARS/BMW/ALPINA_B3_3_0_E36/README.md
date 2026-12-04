@@ -2,6 +2,7 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: ALPINA B3 3 0 E36
+- **Directory Path**: `02_CARS/BMW/ALPINA_B3_3_0_E36`
 - **Model Year Coverage**: 2000–2024
 - **Total Calibration Assets**: 1 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
@@ -11,7 +12,7 @@
 
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
-| `BMW DME413 SWa677-1 D561.05 C16x89FC xx ALPINA B3 3.0 most likely.bin` | **1998–2024** | 64.0 KB | `4fcae04e936042fa9e83d76978b2ae33` | Factory Binary Firmware Dump |
+| `BMW_DME413_SWa677-1_D561.05_C16x89FC_xx_ALPINA_B3_3.bin` | **2000–2024** | 64.0 KB | `4fcae04e936042fa9e83d76978b2ae33` | Factory Binary Firmware Dump |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |
@@ -20,11 +21,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

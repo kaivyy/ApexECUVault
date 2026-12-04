@@ -2,8 +2,9 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: DUAL SPORT WR155
+- **Directory Path**: `01_MOTORCYCLES/YAMAHA/DUAL_SPORT_WR155`
 - **Model Year Coverage**: 2020–2025
-- **Total Calibration Assets**: 2 verified files
+- **Total Calibration Assets**: 1 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -12,7 +13,6 @@
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
 | `WR155_B3M0.bin` | **2020–2025** | 27.0 KB | `87baf1a7980923503162057fb70768c1` | Factory Binary Firmware Dump |
-| `YAMAHA_WR155_R_VVA_2020-2024_B3M0.bin` | **2020–2025** | 27.0 KB | `87baf1a7980923503162057fb70768c1` | Factory Binary Firmware Dump |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |
@@ -21,11 +21,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

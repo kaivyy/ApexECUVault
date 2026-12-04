@@ -2,6 +2,7 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: LANDCRUISER PRADO LC200 LC150 LC120
+- **Directory Path**: `02_CARS/TOYOTA_DAIHATSU/LANDCRUISER_PRADO_LC200_LC150_LC120`
 - **Model Year Coverage**: 2003–2021
 - **Total Calibration Assets**: 62 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
@@ -72,7 +73,7 @@
 | `89663-60U91.bin` | **2003–2021** | 992.0 KB | `1a5b4ee738e707b7c97f8bcfe754075a` | Factory Binary Firmware Dump |
 | `89663-60V20.bin` | **2003–2021** | 992.0 KB | `11a24183c8df46b9287d913130ac017e` | Factory Binary Firmware Dump |
 | `89663-60V60.bin` | **2003–2021** | 992.0 KB | `8c1d5e80fa0496784a3e0961c58cf8ce` | Factory Binary Firmware Dump |
-| `Original.bin` | **2003–2021** | 512.0 KB | `cb7c243d17c7a5d7208970152f54e9e1` | Factory Binary Firmware Dump |
+| `TOYOTA_12322335_512K.bin` | **2003–2021** | 512.0 KB | `cb7c243d17c7a5d7208970152f54e9e1` | Factory Binary Firmware Dump |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |
@@ -81,11 +82,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

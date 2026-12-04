@@ -2,8 +2,9 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: BMW F SERIES N20 MEVD17
+- **Directory Path**: `02_CARS/BMW/BMW_F_SERIES_N20_MEVD17`
 - **Model Year Coverage**: 2011–2017
-- **Total Calibration Assets**: 12 verified files
+- **Total Calibration Assets**: 13 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -23,6 +24,7 @@
 | `00001BC91D9601_original.bin` | **2011–2017** | 4.00 MB | `016b16866faed4a13b83b9cc54b7adcd` | Factory Binary Firmware Dump |
 | `00001C9F1D9601_n20o1_original.bin` | **2011–2017** | 4.00 MB | `ccda51f278928f4edbbd170ff9f33426` | Factory Binary Firmware Dump |
 | `00001C9F1D9601_original.bin` | **2011–2017** | 4.00 MB | `57ffa57f20ff903a39677996d044129b` | Factory Binary Firmware Dump |
+| `BMW N20 - 2.0T-184HP-BOSCH MEV1746.ols` | **2011–2017** | 17.06 MB | `935e6b15862f239303a1daba09f26dd7` | WinOLS Project Workspace & Calibration |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |
@@ -31,11 +33,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

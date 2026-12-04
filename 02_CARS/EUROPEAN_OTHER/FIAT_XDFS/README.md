@@ -2,6 +2,7 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: FIAT XDFS
+- **Directory Path**: `02_CARS/EUROPEAN_OTHER/FIAT_XDFS`
 - **Model Year Coverage**: 2000–2024
 - **Total Calibration Assets**: 3 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
@@ -11,9 +12,9 @@
 
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
-| `FiatCoupe16VT_KJ.xdf` | **1998–2024** | 26.4 KB | `e9a4314544745a0179c7f4dc5ce3991c` | TunerPro Binary Definition Map |
-| `FiatPunto_099.xdf` | **1998–2024** | 23.4 KB | `c9486acecb7f9ff572ba7d1cfd3270c3` | TunerPro Binary Definition Map |
-| `FiatPuntoGTBoostControl.xdf` | **1998–2024** | 8.6 KB | `861a4d6f350faa0fe79c9799c92a1ea5` | TunerPro Binary Definition Map |
+| `FiatCoupe16VT_KJ.xdf` | **2000–2024** | 26.4 KB | `e9a4314544745a0179c7f4dc5ce3991c` | TunerPro Binary Definition Map |
+| `FiatPuntoGTBoostControl.xdf` | **2000–2024** | 8.6 KB | `861a4d6f350faa0fe79c9799c92a1ea5` | TunerPro Binary Definition Map |
+| `FiatPunto_099.xdf` | **2000–2024** | 23.4 KB | `c9486acecb7f9ff572ba7d1cfd3270c3` | TunerPro Binary Definition Map |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |
@@ -22,11 +23,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

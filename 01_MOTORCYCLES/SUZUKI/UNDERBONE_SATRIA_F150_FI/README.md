@@ -2,6 +2,7 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: UNDERBONE SATRIA F150 FI
+- **Directory Path**: `01_MOTORCYCLES/SUZUKI/UNDERBONE_SATRIA_F150_FI`
 - **Model Year Coverage**: 2016–2024
 - **Total Calibration Assets**: 3 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
@@ -11,8 +12,8 @@
 
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
-| `GENERATIONAL_32920-23K00_Suzuki_Satria_F150_FI___Raider_R150_FI_Gen_1_2016_2020.xdf` | **2016–2024** | 2.5 KB | `217d068ae67e0b20a49232da1b8ae24d` | TunerPro Binary Definition Map |
-| `GENERATIONAL_32920-23K30_Suzuki_All_New_Satria_F150_FI_Facelift_Euro_4_2021_2026.xdf` | **2016–2024** | 2.5 KB | `d744e13d1f3f0b269d20489d98e49279` | TunerPro Binary Definition Map |
+| `GENERATIONAL_32920-23K00_Suzuki_Satria_F150_FI___Raider_R150_FI_Gen_1_2016_2020.xdf` | **2016–2020** | 2.5 KB | `217d068ae67e0b20a49232da1b8ae24d` | TunerPro Binary Definition Map |
+| `GENERATIONAL_32920-23K30_Suzuki_All_New_Satria_F150_FI_Facelift_Euro_4_2021_2026.xdf` | **2021–2026** | 2.5 KB | `d744e13d1f3f0b269d20489d98e49279` | TunerPro Binary Definition Map |
 | `SUZUKI_32920-23K00_Suzuki_Satria_F150_FI_(23K00).xdf` | **2016–2024** | 7.4 KB | `ed516776c91a1c28f9b2e973f4ffa862` | TunerPro Binary Definition Map |
 
 ## 3. Matriks Parameter Kalibrasi Utama
@@ -22,11 +23,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

@@ -2,8 +2,9 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: SIEMENS MS42
+- **Directory Path**: `02_CARS/BMW/SIEMENS_MS42`
 - **Model Year Coverage**: 1998–2001
-- **Total Calibration Assets**: 23 verified files
+- **Total Calibration Assets**: 24 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -11,6 +12,8 @@
 
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
+| `BMW_330CI_1999_MS42_5WK9037_7500255.ori` | **1999** | 512.0 KB | `51af188ae288ba878bbf3db5c3b1cdbd` | Factory Original Firmware Dump (.ori) |
+| `BMW_E46_323i_MS42_5WK9037.ori` | **1998–2001** | 32.0 KB | `5169381c308f7e26d75f72f92ec697a7` | Factory Original Firmware Dump (.ori) |
 | `Siemens_MS42_0110C6_Community_Patchlist.xdf` | **1998–2001** | 24.7 KB | `bff41d07c06461e12921472b2c2690b2` | TunerPro Binary Definition Map |
 | `Siemens_MS42_0110C6_Community_Patchlist_v1.6.1.xdf` | **1998–2001** | 44.0 KB | `8183cc39128821f2cd268b8346803e16` | TunerPro Binary Definition Map |
 | `Siemens_MS42_0110C6_Community_Patchlist_v1.6.xdf` | **1998–2001** | 44.0 KB | `70bed0611c7997cf643b46cb68f0f672` | TunerPro Binary Definition Map |
@@ -27,7 +30,6 @@
 | `Siemens_MS42_0110C6_E39_M52TUB28_EU3_RHD.bin` | **1998–2001** | 512.0 KB | `890aa03afcdf513ed036f9ea77b8d85f` | Factory Binary Firmware Dump |
 | `Siemens_MS42_0110C6_E46_M52TUB20_EU2_CATV.bin` | **1998–2001** | 512.0 KB | `b09a0bce3683a561dbe4a9f2b15c33ac` | Factory Binary Firmware Dump |
 | `Siemens_MS42_0110C6_E46_M52TUB20_EU3.bin` | **1998–2001** | 512.0 KB | `dfdda11fd4e7df35dcdd880d83ccca9b` | Factory Binary Firmware Dump |
-| `Siemens_MS42_0110C6_E46_M52TUB24_THAI_RHD.bin` | **1998–2001** | 512.0 KB | `cbc98fe5b1a21093c2aecb5ad3392733` | Factory Binary Firmware Dump |
 | `Siemens_MS42_0110C6_E46_M52TUB25_EU3_LHD.bin` | **1998–2001** | 512.0 KB | `cbc98fe5b1a21093c2aecb5ad3392733` | Factory Binary Firmware Dump |
 | `Siemens_MS42_0110C6_E46_M52TUB25_EU3_RHD.bin` | **1998–2001** | 512.0 KB | `bc0a5c6f959ad572c5dda6ac411d6f8e` | Factory Binary Firmware Dump |
 | `Siemens_MS42_0110C6_E46_M52TUB28_EU3_LHD.bin` | **1998–2001** | 512.0 KB | `63ea68c0ecead90958f2ef4957cfba20` | Factory Binary Firmware Dump |
@@ -42,11 +44,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

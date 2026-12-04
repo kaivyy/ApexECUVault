@@ -2,6 +2,7 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: DUCATI 900SS MARELLI M153
+- **Directory Path**: `01_MOTORCYCLES/DUCATI/DUCATI_900SS_MARELLI_M153`
 - **Model Year Coverage**: 2000–2024
 - **Total Calibration Assets**: 2 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
@@ -11,8 +12,8 @@
 
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
-| `AM28F010_DUCATI_900_SS_EU.bin` | **1998–2024** | 128.0 KB | `a4a89a732e13134656247ccb735ade23` | Factory Binary Firmware Dump |
-| `Ducati_M15_3.xdf` | **1998–2024** | 28.0 KB | `889f862c06234a0f25c713da00e20983` | TunerPro Binary Definition Map |
+| `AM28F010_DUCATI_900_SS_EU.bin` | **2000–2024** | 128.0 KB | `a4a89a732e13134656247ccb735ade23` | Factory Binary Firmware Dump |
+| `Ducati_M15_3.xdf` | **2000–2024** | 28.0 KB | `889f862c06234a0f25c713da00e20983` | TunerPro Binary Definition Map |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |
@@ -21,11 +22,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

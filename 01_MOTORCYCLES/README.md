@@ -1,29 +1,50 @@
-# 🏍️ Direktori Database Sepeda Motor (Motorcycles - 100% Authentic Web Dumps)
+# 🏍️ Direktori Database Sepeda Motor (Motorcycles - 100% Authentic Dumps)
 
-Direktori ini memuat seluruh file kalibrasi biner firmware **Original / Asli** hasil pembacaan chip fisik (EPROM / Flash / Renesas RL78) dari komunitas tuning global dan definisi peta **TunerPro XDF**. **Zero Synthetic Bins (100% Asli Diunduh dari Web)**.
+Seluruh file kalibrasi biner firmware **Original / Asli** sepeda motor (Keihin, Shindengen, Denso, Magneti Marelli, Bosch MSE, Delphi, Renesas RL78) dan definisi peta **TunerPro XDF** terverifikasi.
 
-Setiap berkas kalibrasi dan direktori telah diverifikasi dan dilengkapi metadata **Model Year (Tahun Produksi)** guna menjamin kesesuaian arsitektur hardware dan software ECU kendaraan.
+> **Total Sub-Direktori Aktif**: `42` · **Daftar Pasangan Lengkap**: [`DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md) & [`DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md)
 
----
-
-## 📁 Struktur Kategori & Merek Unggulan
-
-| Merek / Brand | Sub-Kategori Utama | Model Tercover | Rentang Tahun / Model Year | Kode ECU Kunci | Format File & Keaslian |
-| :--- | :--- | :--- | :---: | :--- | :--- |
-| **SUZUKI** | [`BIG_BIKE_GSXR_HAYABUSA`](file:///root/ecu_master_database/01_MOTORCYCLES/SUZUKI/BIG_BIKE_GSXR_HAYABUSA) | Hayabusa Gen 1, Hayabusa Gen 2, B-King 1340, GSX-R1000 K7–L6 | `1999–2020` | `32920-15H0`, `32920-21H00`, `32920-21H10`, `32920-21H70`, `32920-37H00` | **31 File**: 24 Dump Biner Flash Denso 32-bit Asli (256KB & 1MB) + Definisi XDF |
-| | [`SUPERSPORT_GSXR600_GSXR750`](file:///root/ecu_master_database/01_MOTORCYCLES/SUZUKI/SUPERSPORT_GSXR600_GSXR750) | GSX-R750 K9 & GSX-R600 K9 Supersport | `2008–2010` | `32920-38H00` (G750K9 / G750K9G) | **2 Dump Biner Flash Denso 1MB Asli** |
-| | [`GSX_R1000_DENSO_41G00`](file:///root/ecu_master_database/01_MOTORCYCLES/SUZUKI/GSX_R1000_DENSO_41G00) | GSX-R1000 K5/K6 Denso | `2005–2006` | `32920-41G00` | Dump Asli EPROM Denso + XDF |
-| **YAMAHA** | [`MATIC_AEROX_CONNECTED`](file:///root/ecu_master_database/01_MOTORCYCLES/YAMAHA/MATIC_AEROX_CONNECTED) | All New Aerox 155 Connected, Aerox 155 VVA Old | `2016–2024` | `BBP-H594A-01`, `BBP-H594A-11` | 4 File: 2 Dump 1MB Flash Asli Indonesia + XDF TunerPro |
-| | `UNDERBONE_MXKING_SNIPER` | MX King 150 Gen 1, Gen 2 LED, Doxou Limited | `2015–2023` | `2PV1`, `B5V0`, `BKV1` | 3 Dump Flash Mikrokontroler Renesas RL78 (27.648 bytes) Asli |
-| | `DUAL_SPORT_WR155` | WR155 R 155cc VVA Dual Sport | `2020–2025` | `B3M0` | Dump Flash Mikrokontroler Renesas RL78 (27.648 bytes) Asli |
-| | `SPORT_MT15_R15` | MT-15 155cc VVA, YZF-R15 V3 / V4 | `2017–2025` | `B8D0`, `BHM0`, `B5G0` | 2 Dump Flash Renesas RL78 (27.648 bytes) Asli |
-| | `MATIC_GRAND_FILANO` | Grand Filano Hybrid 125, Grande | `2018–2024` | `B8A0`, `B8B0` | Dump Flash Renesas RL78 (27.648 bytes) Asli |
-| **HONDA** | [`SPORT_CBR250RR`](file:///root/ecu_master_database/01_MOTORCYCLES/HONDA/SPORT_CBR250RR) | CBR250RR MC51 Twin-Cylinder (Gen 1 Standard, Gen 2 SP QS, Gen 3 Facelift 42PS, HRC Race) | `2016–2026` | `38770-K64-N01`, `R02`, `N04`, `ND1` | 20 File: 4 Dump Keihin 1MB Asli + 10 Peta XDF Generasional |
-| | `CBR_SPORT/CBR1000RR` | CBR1000RR Fireblade (SC57/SC59), HRC Race ECU | `2004–2024` | `MFJ`, `MEL`, `MFL`, `MGP` | 141 Dump Flash Keihin SH7058 Asli + XDF |
-| | `MATIC_BEAT_SCOOPY_GENIO` | Beat FI, Scoopy-i, Vario 110, Spacy | `2012–2024` | `K25`, `K16`, `K44`, `K20` | Definisi TunerPro XDF Asli Komunitas (64KB/256KB) |
-| | `UNDERBONE_SONIC_GTR_SUPRA_WAVE`| Sonic 150R, Winner 150, Supra GTR, Wave 125i | `2015–2024` | `K56`, `K41`, `KYZ` | Definisi TunerPro XDF Asli Komunitas |
-| **KAWASAKI** | `SUPERSPORT_ZX6R_ZX10R` | Ninja ZX-10R Gen 4 & Gen 5, Ninja ZX-6R 636 | `2004–2024` | `21175-0810`, `21175-1080` | Dump Flash Denso 32-bit Asli + XDF |
-| | `NINJA_ZX25R_4CYL` | Ninja ZX-25R 4-Silinder Screamer & ZX-25RR SE | `2020–2026` | `21175-1560`, `21175-1563`, `21175-1798` | 3 File Definisi TunerPro XDF Asli untuk Hardware Denso |
-| **DUCATI** | `DUCATI_900SS_MARELLI_M153`| Ducati 900 SS EU | `1998–2002` | Magneti Marelli IAW M15.3 | Dump EPROM Asli (`AM28F010_DUCATI_900_SS_EU.bin` 128KB) + XDF |
-| **HARLEY-DAVIDSON**| `DELPHI_DYNO_TUNES` | Sportster 883/1200, Softail, Touring Twin Cam | `2001–2017` | Delphi Centurion / Power Vision | 33 File Kalibrasi Dyno Asli |
-| **BUELL & GUZZI** | [`BUELL_BUEIA_ECU`](file:///root/ecu_master_database/01_MOTORCYCLES/BUELL/BUELL_BUEIA_ECU) | Buell XB12/XB9, Moto Guzzi P7/P8 | `1996–2010` | DDFI / IAW P7/P8 | Definisi TunerPro XDF Asli Komunitas |
+| Merek / Brand | Sub-Kategori Direktori | Rentang Tahun | Total Berkas | Komposisi Aset Terverifikasi |
+| :--- | :--- | :---: | :---: | :--- |
+| **BUELL** | [`BUELL_BUEIA_CALIBRATION_TUNES`](BUELL/BUELL_BUEIA_CALIBRATION_TUNES) | `2003–2010` | **1** | 1 XDF/ECU |
+| **BUELL** | [`BUELL_BUEIA_ECU`](BUELL/BUELL_BUEIA_ECU) | `2000–2024` | **2** | 2 XDF/ECU |
+| **DUCATI** | [`DUCATI_900SS_MARELLI_M153`](DUCATI/DUCATI_900SS_MARELLI_M153) | `2000–2024` | **2** | 1 Firmware + 1 XDF/ECU |
+| **DUCATI** | [`PANIGALE_V4_V2`](DUCATI/PANIGALE_V4_V2) | `2000–2024` | **1** | 1 XDF/ECU |
+| **EUROPEAN_KTM** | [`DUKE_390_RC390`](EUROPEAN_KTM/DUKE_390_RC390) | `2000–2024` | **1** | 1 XDF/ECU |
+| **EUROPEAN_KTM** | [`DUKE_790_890`](EUROPEAN_KTM/DUKE_790_890) | `2000–2024` | **1** | 1 XDF/ECU |
+| **HARLEY_DAVIDSON_INDIAN** | [`DELPHI_DYNO_TUNES`](HARLEY_DAVIDSON_INDIAN/DELPHI_DYNO_TUNES) | `2000–2024` | **14** | 14 Firmware |
+| **HONDA** | [`BIG_BIKE_CBR650_CB1000_XADV`](HONDA/BIG_BIKE_CBR650_CB1000_XADV) | `2000–2024` | **22** | 20 Firmware + 2 XDF/ECU |
+| **HONDA** | [`CBR_SPORT`](HONDA/CBR_SPORT) | `OEM Verified` | **120** | 58 Firmware + 62 XDF/ECU |
+| **HONDA** | [`MATIC_ADVENTURE`](HONDA/MATIC_ADVENTURE) | `2000–2024` | **1** | 1 Firmware |
+| **HONDA** | [`MATIC_BEAT_SCOOPY_GENIO`](HONDA/MATIC_BEAT_SCOOPY_GENIO) | `2000–2024` | **98** | 5 Firmware + 93 XDF/ECU |
+| **HONDA** | [`MATIC_STYLO_160`](HONDA/MATIC_STYLO_160) | `2000–2024` | **1** | 1 XDF/ECU |
+| **HONDA** | [`MATIC_VARIO_PCX_ADV`](HONDA/MATIC_VARIO_PCX_ADV) | `2000–2024` | **34** | 1 Firmware + 33 XDF/ECU |
+| **HONDA** | [`MINI_MOTO_GROM_MONKEY`](HONDA/MINI_MOTO_GROM_MONKEY) | `2000–2024` | **20** | 9 Firmware + 11 XDF/ECU |
+| **HONDA** | [`SPORT_CB150R_CBR150R`](HONDA/SPORT_CB150R_CBR150R) | `2000–2024` | **29** | 3 Firmware + 26 XDF/ECU |
+| **HONDA** | [`TRAIL_CRF150L_CRF250L`](HONDA/TRAIL_CRF150L_CRF250L) | `2000–2024` | **20** | 3 Firmware + 17 XDF/ECU |
+| **HONDA** | [`UNDERBONE_SONIC_GTR_SUPRA_WAVE`](HONDA/UNDERBONE_SONIC_GTR_SUPRA_WAVE) | `2000–2024` | **87** | 10 Firmware + 77 XDF/ECU |
+| **KAWASAKI** | [`NINJA_250_FI_Z250`](KAWASAKI/NINJA_250_FI_Z250) | `2000–2024` | **4** | 4 XDF/ECU |
+| **KAWASAKI** | [`NINJA_400_Z400`](KAWASAKI/NINJA_400_Z400) | `2000–2024` | **1** | 1 XDF/ECU |
+| **KAWASAKI** | [`NINJA_ZX25R_4CYL`](KAWASAKI/NINJA_ZX25R_4CYL) | `2020–2026` | **3** | 3 XDF/ECU |
+| **KAWASAKI** | [`SUPERSPORT_ZX6R_ZX10R`](KAWASAKI/SUPERSPORT_ZX6R_ZX10R) | `2000–2024` | **5** | 5 XDF/ECU |
+| **KAWASAKI** | [`TRAIL_KLX150_KLX230`](KAWASAKI/TRAIL_KLX150_KLX230) | `2000–2024` | **2** | 2 XDF/ECU |
+| **MOTO_GUZZI** | [`MOTO_GUZZI_CALIBRATION_TUNES`](MOTO_GUZZI/MOTO_GUZZI_CALIBRATION_TUNES) | `2004–2018` | **1** | 1 XDF/ECU |
+| **SUZUKI** | [`BIG_BIKE_GSXR_HAYABUSA`](SUZUKI/BIG_BIKE_GSXR_HAYABUSA) | `1999–2020` | **40** | 31 Firmware + 9 XDF/ECU |
+| **SUZUKI** | [`GSXR_1000_K5_K6_DENSO_32920_41G00`](SUZUKI/GSXR_1000_K5_K6_DENSO_32920_41G00) | `2005–2006` | **2** | 1 Firmware + 1 XDF/ECU |
+| **SUZUKI** | [`GSX_R1000_DENSO_41G00`](SUZUKI/GSX_R1000_DENSO_41G00) | `2005–2006` | **1** | 1 XDF/ECU |
+| **SUZUKI** | [`SPORT_GSX_R150_S150`](SUZUKI/SPORT_GSX_R150_S150) | `2017–2024` | **2** | 2 XDF/ECU |
+| **SUZUKI** | [`SUPERSPORT_GSXR600_GSXR750`](SUZUKI/SUPERSPORT_GSXR600_GSXR750) | `2008–2010` | **5** | 2 Firmware + 3 XDF/ECU |
+| **SUZUKI** | [`UNDERBONE_SATRIA_F150_FI`](SUZUKI/UNDERBONE_SATRIA_F150_FI) | `2016–2024` | **3** | 3 XDF/ECU |
+| **YAMAHA** | [`BIG_BIKE_R1_R6_MT09_MT07`](YAMAHA/BIG_BIKE_R1_R6_MT09_MT07) | `2000–2024` | **5** | 5 XDF/ECU |
+| **YAMAHA** | [`DUAL_SPORT_WR155`](YAMAHA/DUAL_SPORT_WR155) | `2020–2025` | **1** | 1 Firmware |
+| **YAMAHA** | [`MATIC_AEROX_CONNECTED`](YAMAHA/MATIC_AEROX_CONNECTED) | `2020–2024` | **4** | 2 Firmware + 2 XDF/ECU |
+| **YAMAHA** | [`MATIC_GRANDE_FILANO_FAZZIO`](YAMAHA/MATIC_GRANDE_FILANO_FAZZIO) | `2000–2024` | **7** | 5 Firmware + 2 XDF/ECU |
+| **YAMAHA** | [`MATIC_MIO_GEAR_FREEGO`](YAMAHA/MATIC_MIO_GEAR_FREEGO) | `2000–2024` | **1** | 1 XDF/ECU |
+| **YAMAHA** | [`MATIC_SCOOTER_AEROX`](YAMAHA/MATIC_SCOOTER_AEROX) | `2016–2020` | **1** | 1 XDF/ECU |
+| **YAMAHA** | [`MATIC_SCOOTER_NMAX`](YAMAHA/MATIC_SCOOTER_NMAX) | `2015–2024` | **3** | 3 XDF/ECU |
+| **YAMAHA** | [`MAXI_SCOOTER_XMAX`](YAMAHA/MAXI_SCOOTER_XMAX) | `2017–2026` | **2** | 2 XDF/ECU |
+| **YAMAHA** | [`NAKED_VIXION_MT15`](YAMAHA/NAKED_VIXION_MT15) | `2000–2024` | **9** | 2 Firmware + 7 XDF/ECU |
+| **YAMAHA** | [`RETRO_ADVENTURE_PG1`](YAMAHA/RETRO_ADVENTURE_PG1) | `2000–2024` | **1** | 1 XDF/ECU |
+| **YAMAHA** | [`SPORT_YZF_R15_R25`](YAMAHA/SPORT_YZF_R15_R25) | `2014–2025` | **6** | 1 Firmware + 5 XDF/ECU |
+| **YAMAHA** | [`TRAIL_WR155`](YAMAHA/TRAIL_WR155) | `2020–2025` | **2** | 2 XDF/ECU |
+| **YAMAHA** | [`UNDERBONE_MX_KING_150`](YAMAHA/UNDERBONE_MX_KING_150) | `2015–2023` | **9** | 3 Firmware + 6 XDF/ECU |

@@ -2,8 +2,9 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: GM GEN4 GEN5 E38 E67 E78 E92 LBZ
+- **Directory Path**: `02_CARS/GM_CHEVROLET/GM_GEN4_GEN5_E38_E67_E78_E92_LBZ`
 - **Model Year Coverage**: 2006–2020
-- **Total Calibration Assets**: 170 verified files
+- **Total Calibration Assets**: 176 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -11,25 +12,21 @@
 
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
-| `01 C1500 LM7 os12208322.bin` | **2006–2020** | 512.0 KB | `dc8741067b31fce1a74a88456164a14c` | Factory Binary Firmware Dump |
-| `01 chevy MPV 4x4 Half T LM7 os12208322.bin` | **2006–2020** | 512.0 KB | `4dab85f1aa344500eca42a4260abb648` | Factory Binary Firmware Dump |
-| `01 GMC c1500 LM7 os 12208322.bin` | **2006–2020** | 512.0 KB | `ba98023374ab41ed3aa9652a3cd96129` | Factory Binary Firmware Dump |
-| `01 K1500 4.8 LR4 os12208322.bin` | **2006–2020** | 512.0 KB | `fca2b93c60909bd1f233f86927607d05` | Factory Binary Firmware Dump |
-| `01 K2500 8.1L18 0s12208322.bin` | **2006–2020** | 512.0 KB | `309656e529aec44ce9d949873d0538a1` | Factory Binary Firmware Dump |
-| `01 LM7 os12208322.bin` | **2006–2020** | 512.0 KB | `dc8741067b31fce1a74a88456164a14c` | Factory Binary Firmware Dump |
-| `01C1500 LM7 os12208322.bin` | **2006–2020** | 512.0 KB | `b442ef77351cfcdfac594125f3c36141` | Factory Binary Firmware Dump |
-| `01K2500 6.0L os12208322.bin` | **2006–2020** | 512.0 KB | `e02c04385d5323db5c8a0d913f204886` | Factory Binary Firmware Dump |
-| `04 Chevy 1500 4x2 LM7 12606960.bin` | **2006–2020** | 1.00 MB | `9b0d3cfba355dc0fda0be12cb19af61b` | Factory Binary Firmware Dump |
+| `01C1500_LM7_os12208322.bin` | **2006–2020** | 512.0 KB | `b442ef77351cfcdfac594125f3c36141` | Factory Binary Firmware Dump |
+| `01K2500_6.bin` | **2006–2020** | 512.0 KB | `e02c04385d5323db5c8a0d913f204886` | Factory Binary Firmware Dump |
+| `01_GMC_c1500_LM7_os_12208322.bin` | **2006–2020** | 512.0 KB | `ba98023374ab41ed3aa9652a3cd96129` | Factory Binary Firmware Dump |
+| `01_K2500_8.bin` | **2006–2020** | 512.0 KB | `309656e529aec44ce9d949873d0538a1` | Factory Binary Firmware Dump |
+| `01_LM7_os12208322.bin` | **2006–2020** | 512.0 KB | `dc8741067b31fce1a74a88456164a14c` | Factory Binary Firmware Dump |
+| `01_chevy_MPV_4x4_Half_T_LM7_os12208322.bin` | **2006–2020** | 512.0 KB | `4dab85f1aa344500eca42a4260abb648` | Factory Binary Firmware Dump |
+| `04_Chevy_1500_4x2_LM7_12606960.bin` | **2006–2020** | 1.00 MB | `9b0d3cfba355dc0fda0be12cb19af61b` | Factory Binary Firmware Dump |
 | `04_hummer_lq4.bin` | **2006–2020** | 1.00 MB | `e1c4e30c4c941a65f58a64d6e1a77d55` | Factory Binary Firmware Dump |
-| `05 Escalade 4x4 6.0L os12592618 (bad read unknown file).bin` | **2006–2020** | 512.0 KB | `feac6ab58fec81468a07a0e8c2646d5a` | Factory Binary Firmware Dump |
-| `12202088 - 2001 512k.xdf` | **2001** | 617.5 KB | `f100e3a728d6b40bd1da32c831cfb3be` | TunerPro Binary Definition Map |
+| `10377105_1GCHK23D47F000000.ctz` | **2006–2020** | 93.7 KB | `e48dd839863e1215819e51d59baa4b3e` | EFILive Calibration File (.ctz) |
 | `12202088_1GCCS19W218000000.bin` | **2006–2020** | 512.0 KB | `b15c78939740180888c087ebdfe21163` | Factory Binary Firmware Dump |
 | `12202088_1GKEK13T31J000000.bin` | **2006–2020** | 512.0 KB | `4ceb219cacd6b2a5f5f361510fac86f1` | Factory Binary Firmware Dump |
 | `12202088_1GTHC29U21E142995.bin` | **2006–2020** | 512.0 KB | `27bcf28b45720ba064694ebc7cc6b577` | Factory Binary Firmware Dump |
 | `12202088_2G2FV22G112102638.bin` | **2006–2020** | 512.0 KB | `3e0a3dda31bcaa4da6b9b2dedc0e1baf` | Factory Binary Firmware Dump |
 | `12202088_6H8VXL69F2L000000.bin` | **2006–2020** | 512.0 KB | `18ad0009d5aecbd08507ada55a71507e` | Factory Binary Firmware Dump |
 | `12202088_release.xdf` | **2006–2020** | 617.5 KB | `f100e3a728d6b40bd1da32c831cfb3be` | TunerPro Binary Definition Map |
-| `12208322 - 2001 512k.xdf` | **2001** | 617.5 KB | `0742ffff2c2ca927c638c6f546073edd` | TunerPro Binary Definition Map |
 | `12208322_1GCHK29G91E696969.bin` | **2006–2020** | 512.0 KB | `27c19e5aff2044bb981e92dfaf3b6a46` | Factory Binary Firmware Dump |
 | `12208322_release.xdf` | **2006–2020** | 617.5 KB | `0742ffff2c2ca927c638c6f546073edd` | TunerPro Binary Definition Map |
 | `12209203_release.xdf` | **2006–2020** | 588.1 KB | `b706e5a686283cbf25f9cd2dda54f58f` | TunerPro Binary Definition Map |
@@ -58,7 +55,6 @@
 | `12585950_2GCEK19N941123424.bin` | **2006–2020** | 1.00 MB | `bd5f2b1e6cac09f47f0ead78a040a678` | Factory Binary Firmware Dump |
 | `12587603_1GBHC29U44E392439.bin` | **2006–2020** | 1.00 MB | `59698a2f43fc1bd1c080ef9e65bbc7bc` | Factory Binary Firmware Dump |
 | `12587603_1GCEC14T64Z187804.bin` | **2006–2020** | 1.00 MB | `a88e7062f3019e59b12314f56ed985d0` | Factory Binary Firmware Dump |
-| `12587603_1GCEC14T64Z346451.bin` | **2006–2020** | 1.00 MB | `d093d51c6966f57825d77d158f8b9e4c` | Factory Binary Firmware Dump |
 | `12587603_1GCEK14V14Z268035.bin` | **2006–2020** | 1.00 MB | `18d80bb8f2f1d122be816512e022fccd` | Factory Binary Firmware Dump |
 | `12587603_1GNEK13Z44R249913.bin` | **2006–2020** | 1.00 MB | `1428a0038c2a3385befca2350796017c` | Factory Binary Firmware Dump |
 | `12587603_1GTGG25V141136017.bin` | **2006–2020** | 1.00 MB | `eda61905771f7f65501fe28595c9982f` | Factory Binary Firmware Dump |
@@ -74,8 +70,8 @@
 | `12587811_2GCEK13T661195420.bin` | **2006–2020** | 1.00 MB | `73c4ec3f76c0023d692e11ae0031b6eb` | Factory Binary Firmware Dump |
 | `12592433_1G6DN57S040162128.bin` | **2006–2020** | 1.00 MB | `3b97f077d0582241d8709c191dae124b` | Factory Binary Firmware Dump |
 | `12592433_6G1ZK54F55L000000.bin` | **2006–2020** | 1.00 MB | `def7c54fb457e122270aebcc29b4bbfa` | Factory Binary Firmware Dump |
-| `12592433_beta_imperial.xdf` | **2006–2020** | 590.8 KB | `a166279e5ea2ecf2ec91b861afa8de34` | TunerPro Binary Definition Map |
 | `12592433_Beta_metric.xdf` | **2006–2020** | 583.9 KB | `0a29a6bc893c2d5d60ffb31e5809a1de` | TunerPro Binary Definition Map |
+| `12592433_beta_imperial.xdf` | **2006–2020** | 590.8 KB | `a166279e5ea2ecf2ec91b861afa8de34` | TunerPro Binary Definition Map |
 | `12592618_1G6DN56S350111175.bin` | **2006–2020** | 1.00 MB | `bb2ec0b9107986fdfa12a5a86671a497` | Factory Binary Firmware Dump |
 | `12592618_1GCEC19T75Z242416.bin` | **2006–2020** | 1.00 MB | `e76d7399c2c0f140a9c33944d12ce466` | Factory Binary Firmware Dump |
 | `12592618_1GCEK14V05Z146817.bin` | **2006–2020** | 1.00 MB | `b80f4e948e75039f3cb1616cb18cb064` | Factory Binary Firmware Dump |
@@ -101,85 +97,96 @@
 | `12613246_1GCHK24U16E257895.bin` | **2006–2020** | 1.00 MB | `5cda28ea1717a28214bde7ff040f8aec` | Factory Binary Firmware Dump |
 | `12613246_1GCHK29U26E235719.bin` | **2006–2020** | 1.00 MB | `c81be2cdfc45f5059f1ce7653639aec0` | Factory Binary Firmware Dump |
 | `12613246_2GCEK13T661195420.bin` | **2006–2020** | 1.00 MB | `b0358bc963ae3cb9292382f90fc6c450` | Factory Binary Firmware Dump |
+| `12617083_1GCHK23638F000000.tun` | **2006–2020** | 1.75 MB | `dd1ff8843aeda04fe5cc368b159eabd4` | EFILive Calibration File (.tun) |
+| `12617103_1GCHK29607E534161.tun` | **2006–2020** | 1.32 MB | `3af36d84ae3f86876f56ee6b9579101b` | EFILive Calibration File (.tun) |
 | `12619623_1GCEC19Z26Z287138.bin` | **2006–2020** | 1.00 MB | `6c786b7b1e49c7c099a46cd50b989bad` | Factory Binary Firmware Dump |
 | `12619623_1GNEK13Z66R166194.bin` | **2006–2020** | 1.00 MB | `11d8f2ca4328755ed43e71db45dc62f2` | Factory Binary Firmware Dump |
 | `12624402_6G2EC57Y18L120977.bin` | **2006–2020** | 2.00 MB | `8f04b37a19e567c50d29d6afc4689fe3` | Factory Binary Firmware Dump |
 | `12624402_6G2EC57Y69L123456.bin` | **2006–2020** | 2.00 MB | `1881891b800bfe5cc0daeebfae951159` | Factory Binary Firmware Dump |
+| `12628594_1GCHK63619F000000.tun` | **2006–2020** | 1.78 MB | `8ddbecae1f29db72ea570fdf5bfb9e71` | EFILive Calibration File (.tun) |
+| `12628594_1GTJK33628F000000.tun` | **2006–2020** | 1.78 MB | `b9a2e43ba5496e9543c7ac7762a74ea2` | EFILive Calibration File (.tun) |
 | `12639270_6G1EK4EY1AL403616.bin` | **2006–2020** | 2.00 MB | `14d01b897a9a1c7d529ff70f2a4fcfe7` | Factory Binary Firmware Dump |
 | `12652955_2G1FS1EP0C9801174.bin` | **2006–2020** | 2.00 MB | `8a0d3d50d4ebb54f9fab6f756bfd7a85` | Factory Binary Firmware Dump |
+| `15141668_1GCHK23204F000000.tun` | **2006–2020** | 625.8 KB | `53616b90ebfd6234b4195a9ee45ca1d1` | EFILive Calibration File (.tun) |
 | `15166853_1GCHK23132F225610.bin` | **2006–2020** | 512.0 KB | `6805b775972c7aabe2ff1e2352646051` | Factory Binary Firmware Dump |
 | `15186006_1GCHK23192F219021.bin` | **2006–2020** | 512.0 KB | `fef1933d66b1704955351b2cdc0810de` | Factory Binary Firmware Dump |
 | `15189044_1GTHK23124F108622.bin` | **2006–2020** | 512.0 KB | `8ae39b517befcc84d2d61c082b54e623` | Factory Binary Firmware Dump |
-| `1997 5.7L LT1 Camaro BTZB M6 Manual.bin` | **1997** | 512.0 KB | `5f5219e67d567ccee3649bc86eae7a54` | Factory Binary Firmware Dump |
-| `2001 5.3 Auto OS12208322.bin` | **2001** | 512.0 KB | `1bbe1d698bb2e4d7476113493dadb26f` | Factory Binary Firmware Dump |
-| `2001 8.1 12208322.bin` | **2001** | 512.0 KB | `54244ec3cff1831ac914e488e827befc` | Factory Binary Firmware Dump |
-| `2001 Chevrolet Silverado Truck Automatic LQ4 6.0 Litre (12208322).bin` | **2001** | 512.0 KB | `dcb1714dd8a0ccc82f40f07a5108dc8f` | Factory Binary Firmware Dump |
-| `2001 Chevy 1500 4x2 4.8 LR4 12208322.bin` | **2001** | 512.0 KB | `1f321826a57415ab8e6d97a8fc6b29e6` | Factory Binary Firmware Dump |
-| `20014.84x4 12208322.bin` | **2006–2020** | 512.0 KB | `fca2b93c60909bd1f233f86927607d05` | Factory Binary Firmware Dump |
-| `2001_6.0_OS12208322.bin` | **2006–2020** | 512.0 KB | `dcb1714dd8a0ccc82f40f07a5108dc8f` | Factory Binary Firmware Dump |
-| `2002 Chevrolet Express Van Automatic L31 5.7L 4L60e 2wd (12212156) Lean Cruise (1).bin` | **2002** | 512.0 KB | `7d07f3cdc53881af805336b9e1d2ccd0` | Factory Binary Firmware Dump |
-| `2002 Chevrolet Express Van Automatic L31 5.7L 4L60e 2wd (12212156) Lean Cruise.bin` | **2002** | 512.0 KB | `7d07f3cdc53881af805336b9e1d2ccd0` | Factory Binary Firmware Dump |
-| `2002 Chevrolet Express Van L31 5.7 Litre 4L80E(12212156).bin` | **2002** | 512.0 KB | `cfefc4bf9306f47a51cdb10533b77907` | Factory Binary Firmware Dump |
-| `2002 Chevrolet Silverado Truck Auto LM7 5.3L (12212156) (1).bin` | **2002** | 512.0 KB | `05377159d32794dac3dda81f9e30cbb8` | Factory Binary Firmware Dump |
-| `2002 Chevrolet Silverado Truck Auto LM7 5.3L (12212156).bin` | **2002** | 512.0 KB | `05377159d32794dac3dda81f9e30cbb8` | Factory Binary Firmware Dump |
-| `2002 Chevrolet Silverado Truck Manual LM7 5.3 Litre (12212156) (1).bin` | **2002** | 512.0 KB | `bc4516bb3aaa4c2ea4975b46d3696126` | Factory Binary Firmware Dump |
-| `2002 Chevrolet Silverado Truck Manual LM7 5.3 Litre (12212156).bin` | **2002** | 512.0 KB | `bc4516bb3aaa4c2ea4975b46d3696126` | Factory Binary Firmware Dump |
-| `2002 Chevy S-10 L35 4.3L 4L60E (12212156).bin` | **2002** | 512.0 KB | `0c64d7ceddad860c30b88d2922c24ec6` | Factory Binary Firmware Dump |
-| `2002 Chevy S-10 L35 4.3L 4L60E (12212156)Lean Cruise.bin` | **2002** | 512.0 KB | `8d787123561de59bf70cd29a456c41bc` | Factory Binary Firmware Dump |
-| `2002Silverado-53-4L60E-stock.bin` | **2006–2020** | 512.0 KB | `e9b87f34fedbebf9e1a2e50436f854b3` | Factory Binary Firmware Dump |
-| `2004 4.3L LU3 Manual Full Size Truck 4x2 12587603 OS STOCK.bin` | **2004** | 1.00 MB | `b0679a169f0b7cf19856620f3c70d632` | Factory Binary Firmware Dump |
-| `2004 4.8L LR4 DBC 4L80E Express Van 12587603 OS STOCK.bin` | **2004** | 1.00 MB | `eda61905771f7f65501fe28595c9982f` | Factory Binary Firmware Dump |
-| `2004 4.8L LR4 DBW Manual NV3500 4x4 12587603 OS STOCK.bin` | **2004** | 1.00 MB | `18d80bb8f2f1d122be816512e022fccd` | Factory Binary Firmware Dump |
-| `2004 5.3L L59 DBW 4L60E 4x4 Flex Fuel 12587603 OS STOCK.bin` | **2004** | 1.00 MB | `63324d558a2f79d814c7ed2d51a31f56` | Factory Binary Firmware Dump |
-| `2004 5.3L LM4 GMC Envoy 4x4 12587603 OS Stock.bin` | **2004** | 1.00 MB | `bd9e17fb61c9875bef0fa4da507d71dc` | Factory Binary Firmware Dump |
-| `2004 6.0L LQ4 DBC 4L80E Express Van 12587603 OS STOCK.bin` | **2004** | 1.00 MB | `5ee37365a85e04e5e40ba9aab9bd781c` | Factory Binary Firmware Dump |
-| `2004 6.0L LQ4 DBW 4L65E 4x4 Yukon 12587603 OS STOCK.bin` | **2004** | 1.00 MB | `35bc3d13bda2cb9cbde6865b6b57843b` | Factory Binary Firmware Dump |
-| `2004 6.0L LQ4 DBW 4L80E 4x4 12587603 OS STOCK.bin` | **2004** | 1.00 MB | `88240bba0a02fa90ec0ee231bb618309` | Factory Binary Firmware Dump |
-| `2004 6.0L LQ4 DBW Manual NV4500 4x4 12587603 OS STOCK.bin` | **2004** | 1.00 MB | `e6da1d152e19c9ba9bf70f1c4d3c823a` | Factory Binary Firmware Dump |
-| `2004 6.0L LQ9 DBW 4L65E AWD Silverado SS 12587603 OS STOCK.bin` | **2004** | 1.00 MB | `17c7bbd9aedfaece1fbcb5727e4e543f` | Factory Binary Firmware Dump |
-| `2004 Blazer 4.3L (12587603).bin` | **2004** | 1.00 MB | `f2597cf945592660e8186d4d21b59d1e` | Factory Binary Firmware Dump |
-| `2004 Corvette M6 Stock (bad read unknown file).bin` | **2004** | 13.25 MB | `c55fd2e8edaac3e29d4434c5b0d5a3f5` | Factory Binary Firmware Dump |
-| `2004-4.8L-LR4-DBC-4L80E-Express-Van-12587603-OS-STOCK.bin` | **2004** | 1.00 MB | `eda61905771f7f65501fe28595c9982f` | Factory Binary Firmware Dump |
-| `2005 Grand Am GT LA1 12594385.bin` | **2005** | 512.0 KB | `1b5ef8dc363dc7d8712cb3fc39937a2e` | Factory Binary Firmware Dump |
-| `2007 Holden Commodore Sedan Automatic L98 6.0 Litre (12612381).bin` | **2007** | 2.00 MB | `76cf07e9e502232e505e2de644157fa5` | Factory Binary Firmware Dump |
-| `2013_Sonic_ABMW_Flex_Stock.bin` | **2006–2020** | 3.00 MB | `29c55908f4a9c1157c99c945dea06955` | Factory Binary Firmware Dump |
-| `2015_Cruz_Turbo_Stock_AB67.bin` | **2006–2020** | 3.00 MB | `fbeb98e75a7a5ebafdb3621286cacd23` | Factory Binary Firmware Dump |
+| `15196784_1GCHK24265E335763.tun` | **2006–2020** | 902.2 KB | `082d62c83237b8b4eefaba82b1137f77` | EFILive Calibration File (.tun) |
+| `15228758_1GCHK24265E000000.tun` | **2006–2020** | 627.2 KB | `d1427c28a27b0884b29b9c6447531729` | EFILive Calibration File (.tun) |
+| `15231600_1GCHK23215F000000.tun` | **2006–2020** | 626.0 KB | `1ca79f5d85de870e971342f7627d2436` | EFILive Calibration File (.tun) |
+| `15878459_1GCHK63619F000000.tun` | **2006–2020** | 2.00 MB | `1cb1a93cc1a85e50379124d8baca9bb5` | EFILive Calibration File (.tun) |
+| `1997_5.bin` | **1997** | 512.0 KB | `5f5219e67d567ccee3649bc86eae7a54` | Factory Binary Firmware Dump |
+| `20014.bin` | **2006–2020** | 512.0 KB | `fca2b93c60909bd1f233f86927607d05` | Factory Binary Firmware Dump |
+| `2001_5.bin` | **2001** | 512.0 KB | `1bbe1d698bb2e4d7476113493dadb26f` | Factory Binary Firmware Dump |
+| `2001_6.0_OS12208322.bin` | **2001** | 512.0 KB | `dcb1714dd8a0ccc82f40f07a5108dc8f` | Factory Binary Firmware Dump |
+| `2001_8.bin` | **2001** | 512.0 KB | `54244ec3cff1831ac914e488e827befc` | Factory Binary Firmware Dump |
+| `2001_Chevy_1500_4x2_4.bin` | **2001** | 512.0 KB | `1f321826a57415ab8e6d97a8fc6b29e6` | Factory Binary Firmware Dump |
+| `2002Silverado-53-4L60E-stock.bin` | **2002** | 512.0 KB | `e9b87f34fedbebf9e1a2e50436f854b3` | Factory Binary Firmware Dump |
+| `2002_Chevrolet_Express_Van_Automatic_L31_5.bin` | **2002** | 512.0 KB | `7d07f3cdc53881af805336b9e1d2ccd0` | Factory Binary Firmware Dump |
+| `2002_Chevrolet_Express_Van_L31_5.bin` | **2002** | 512.0 KB | `cfefc4bf9306f47a51cdb10533b77907` | Factory Binary Firmware Dump |
+| `2002_Chevrolet_Silverado_Truck_Auto_LM7_5.bin` | **2002** | 512.0 KB | `05377159d32794dac3dda81f9e30cbb8` | Factory Binary Firmware Dump |
+| `2002_Chevrolet_Silverado_Truck_Manual_LM7_5.bin` | **2002** | 512.0 KB | `bc4516bb3aaa4c2ea4975b46d3696126` | Factory Binary Firmware Dump |
+| `2002_Chevy_S-10_L35_4.bin` | **2002** | 512.0 KB | `0c64d7ceddad860c30b88d2922c24ec6` | Factory Binary Firmware Dump |
+| `2002_Chevy_S-10_L35_4_c4e000.bin` | **2002** | 512.0 KB | `8d787123561de59bf70cd29a456c41bc` | Factory Binary Firmware Dump |
+| `2004_4.bin` | **2004** | 1.00 MB | `b0679a169f0b7cf19856620f3c70d632` | Factory Binary Firmware Dump |
+| `2004_5.bin` | **2004** | 1.00 MB | `63324d558a2f79d814c7ed2d51a31f56` | Factory Binary Firmware Dump |
+| `2004_5_91888a.bin` | **2004** | 1.00 MB | `bd9e17fb61c9875bef0fa4da507d71dc` | Factory Binary Firmware Dump |
+| `2004_6.bin` | **2004** | 1.00 MB | `5ee37365a85e04e5e40ba9aab9bd781c` | Factory Binary Firmware Dump |
+| `2004_6_193303.bin` | **2004** | 1.00 MB | `17c7bbd9aedfaece1fbcb5727e4e543f` | Factory Binary Firmware Dump |
+| `2004_6_69ede8.bin` | **2004** | 1.00 MB | `35bc3d13bda2cb9cbde6865b6b57843b` | Factory Binary Firmware Dump |
+| `2004_6_8c5aaf.bin` | **2004** | 1.00 MB | `88240bba0a02fa90ec0ee231bb618309` | Factory Binary Firmware Dump |
+| `2004_6_df9caa.bin` | **2004** | 1.00 MB | `e6da1d152e19c9ba9bf70f1c4d3c823a` | Factory Binary Firmware Dump |
+| `2004_Blazer_4.bin` | **2004** | 1.00 MB | `f2597cf945592660e8186d4d21b59d1e` | Factory Binary Firmware Dump |
+| `2005_Grand_Am_GT_LA1_12594385.bin` | **2005** | 512.0 KB | `1b5ef8dc363dc7d8712cb3fc39937a2e` | Factory Binary Firmware Dump |
+| `2006 Chevrolet Silverado Truck Automatic LBZ 6.6 Litre (12604138).tun` | **2006** | 1.30 MB | `f894ee7f2816a8edc3ca999b71e4f6bd` | EFILive Calibration File (.tun) |
+| `2006 Chevrolet Silverado Truck Automatic LBZ 6.6 Litre (12606128).tun` | **2006** | 1.30 MB | `ce9de2ee995b1dc26dc43bfabbe31c18` | EFILive Calibration File (.tun) |
+| `2006 Chevrolet Silverado Truck Automatic LBZ 6.6 Litre (12616698).tun` | **2006** | 1.30 MB | `04593affee411151539f016bb3450afa` | EFILive Calibration File (.tun) |
+| `2006 Chevrolet Silverado Truck Automatic LBZ 6.6 Litre (12632483).tun` | **2006** | 1.34 MB | `cfa9657708368d269677788062e429ca` | EFILive Calibration File (.tun) |
+| `2006 Chevrolet Silverado Truck Manual LBZ 6.6 Litre (12606128).tun` | **2006** | 1.30 MB | `17dd194c706c9a4461443a837b92e3ba` | EFILive Calibration File (.tun) |
+| `2007 Chevrolet Silverado Truck Automatic LBZ 6.6 Litre (10377105).tun` | **2007** | 202.8 KB | `62fc3977b23ad18e0a5fcc4d191d7e7a` | EFILive Calibration File (.tun) |
+| `2007 Chevrolet Silverado Truck Automatic LBZ 6.6 Litre (12606128).tun` | **2007** | 1.30 MB | `d0b88b4a3d1207af9bac29a882ea73f3` | EFILive Calibration File (.tun) |
+| `2007_Holden_Commodore_Sedan_Automatic_L98_6.bin` | **2007** | 2.00 MB | `76cf07e9e502232e505e2de644157fa5` | Factory Binary Firmware Dump |
+| `2013_Sonic_ABMW_Flex_Stock.bin` | **2013** | 3.00 MB | `29c55908f4a9c1157c99c945dea06955` | Factory Binary Firmware Dump |
+| `2015_Cruz_Turbo_Stock_AB67.bin` | **2015** | 3.00 MB | `fbeb98e75a7a5ebafdb3621286cacd23` | Factory Binary Firmware Dump |
 | `52373027_1GCHC24U55E245471.bin` | **2006–2020** | 1.00 MB | `621109ada06c01ee5b1181af0c8ef604` | Factory Binary Firmware Dump |
+| `E38_2048KiB_12607218.bin` | **2006–2020** | 2.00 MB | `864096455f24fef1a99e061d28aa995e` | Factory Binary Firmware Dump |
+| `E39a_3072KiB_12664221.bin` | **2006–2020** | 3.00 MB | `3a1a7344a9bfd8c4bb4a9ff0ed342afb` | Factory Binary Firmware Dump |
 | `E92-2016-sierra-5.3-auto-ECMonly.bin` | **2016** | 4.00 MB | `b875ba4004e4b37140c5afd987fea237` | Factory Binary Firmware Dump |
 | `E92A-2018-Sierra-5.3-auto-ECM.bin` | **2018** | 4.00 MB | `7a62882988ee2a19570455a4791ae2d3` | Factory Binary Firmware Dump |
-| `Escalade 2004 LQ9 6.0_4L60E.bin` | **2004** | 1.00 MB | `55048d16aff6a212c517def0e14c4f61` | Factory Binary Firmware Dump |
-| `Lean Cruise.xdf` | **2006–2020** | 2.0 KB | `332f189f9f987843c41fdabcdcf70e16` | TunerPro Binary Definition Map |
+| `E92_4096KiB_12691156.bin` | **2006–2020** | 4.00 MB | `1a6bc2c8748f1a031c3fbd27122f89b6` | Factory Binary Firmware Dump |
+| `Escalade_2004_LQ9_6.bin` | **2004** | 1.00 MB | `55048d16aff6a212c517def0e14c4f61` | Factory Binary Firmware Dump |
 | `LS1A-1998-Fbody.bin` | **1998** | 512.0 KB | `e6c1a52f75f162cbc645f33447131483` | Factory Binary Firmware Dump |
+| `Lean Cruise.xdf` | **2006–2020** | 2.0 KB | `332f189f9f987843c41fdabcdcf70e16` | TunerPro Binary Definition Map |
 | `No Password - 12587603_release.xdf` | **2006–2020** | 616.9 KB | `e833ffd09b7dca11c86475bab3874365` | TunerPro Binary Definition Map |
-| `No Password - __Operating System 12212156 - 512Kb PCM - 2002 model year.xdf` | **2002** | 603.6 KB | `01e0be704ae2073779165d4f49e74957` | TunerPro Binary Definition Map |
+| `No Password - OS12212156 - 2002 512kB PCM - v5_old.xdf` | **2002** | 1.21 MB | `a2b8e6f719b6e34af1bfbd89f745c772` | TunerPro Binary Definition Map |
 | `No Password - Operating System 12202088 - 512Kb PCM - 2001 model year.xdf` | **2001** | 606.3 KB | `38261c012eced48a87ef11f19ca6f09a` | TunerPro Binary Definition Map |
 | `No Password - Operating System 12208322 - 512Kb PCM - 2001 model year.xdf` | **2001** | 606.3 KB | `d9d3003710592f136071be47bc7460eb` | TunerPro Binary Definition Map |
 | `No Password - Operating System 12209203 - 512Kb PCM - 2002 model year.xdf` | **2002** | 603.6 KB | `51dea8e533753ce283f406a2e8d73dff` | TunerPro Binary Definition Map |
 | `No Password - Operating System 12216125 - 512Kb PCM - 2002 model year - 5.3L Flex Fuel and 8.1L engines.xdf` | **2002** | 628.3 KB | `6ee55c6014c0a2f29b83e7bded617567` | TunerPro Binary Definition Map |
-| `No Password - Operating System 12221588 - 512Kb PCM - Corvette 2001 to 2003 model years.xdf` | **2001** | 608.6 KB | `b75ab649d73afa51f44fb4b71d9669b8` | TunerPro Binary Definition Map |
-| `No Password - Operating System 12225074 - 512Kb PCM - 2001 to 2004 Holden model years.xdf` | **2001** | 603.7 KB | `02fdca5b4b10ef01b508198b6afc9f35` | TunerPro Binary Definition Map |
-| `No Password - Operating System 12593358 - 512Kb PCM - Corvette 2001 to 2003 model years.xdf` | **2001** | 608.6 KB | `5bb6674aacd66dcf843d904594fcf181` | TunerPro Binary Definition Map |
-| `No Password - OS12212156 - 2002 512kB PCM - v5_old.xdf` | **2002** | 1.21 MB | `a2b8e6f719b6e34af1bfbd89f745c772` | TunerPro Binary Definition Map |
+| `No Password - Operating System 12221588 - 512Kb PCM - Corvette 2001 to 2003 model years.xdf` | **2001–2003** | 608.6 KB | `b75ab649d73afa51f44fb4b71d9669b8` | TunerPro Binary Definition Map |
+| `No Password - Operating System 12225074 - 512Kb PCM - 2001 to 2004 Holden model years.xdf` | **2001–2004** | 603.7 KB | `02fdca5b4b10ef01b508198b6afc9f35` | TunerPro Binary Definition Map |
+| `No Password - Operating System 12593358 - 512Kb PCM - Corvette 2001 to 2003 model years.xdf` | **2001–2003** | 608.6 KB | `5bb6674aacd66dcf843d904594fcf181` | TunerPro Binary Definition Map |
 | `No Password - XDF for Operating System 12202088 - 2001 512Kb PCM - Version 5.xdf` | **2001** | 617.2 KB | `43349e6f23d5d37726adf4f634bad2c3` | TunerPro Binary Definition Map |
 | `No Password - XDF for Operating System 12208322 - 2001 512Kb PCM - Version 5.xdf` | **2001** | 617.2 KB | `0a6661d4585dde4ed86f9d260f9dcbd5` | TunerPro Binary Definition Map |
+| `No Password - __Operating System 12212156 - 512Kb PCM - 2002 model year.xdf` | **2002** | 603.6 KB | `01e0be704ae2073779165d4f49e74957` | TunerPro Binary Definition Map |
+| `OS12212156 - 2002 512kB PCM - v5_old.xdf` | **2002** | 1.21 MB | `8861bf342852f70c17ec097633ed23bf` | TunerPro Binary Definition Map |
+| `OS12212156 - 2002 512kB PCM - v6 - no password.xdf` | **2002** | 1.61 MB | `88b2c67ba7c2599cfdf84b8dc74977f9` | TunerPro Binary Definition Map |
 | `OldBlueFactory.bin` | **2006–2020** | 1.00 MB | `5f69a3e3b409c28808a5306ae7badb9a` | Factory Binary Firmware Dump |
 | `Operating System 12202088 - 512Kb PCM - 2001 model year.xdf` | **2001** | 606.6 KB | `f99672c71efb506d01f650e959b73950` | TunerPro Binary Definition Map |
 | `Operating System 12208322 - 512Kb PCM - 2001 model year.xdf` | **2001** | 606.6 KB | `30fe386c867d20e46ff002f8d2931f32` | TunerPro Binary Definition Map |
 | `Operating System 12209203 - 512Kb PCM - 2002 model year.xdf` | **2002** | 603.9 KB | `adf7d7a532e9ced7f51b13b64b86d6e4` | TunerPro Binary Definition Map |
 | `Operating System 12216125 - 512Kb PCM - 2002 model year - 5.3L Flex Fuel and 8.1L engines.xdf` | **2002** | 628.6 KB | `ec2b10127f423bd88429374760601a3f` | TunerPro Binary Definition Map |
-| `Operating System 12221588 - 512Kb PCM - Corvette 2001 to 2003 model years.xdf` | **2001** | 608.9 KB | `a94e18aeeb905b253062fcf73bf5804c` | TunerPro Binary Definition Map |
-| `Operating System 12225074 - 512Kb PCM - 2001 to 2004 Holden model years.xdf` | **2001** | 604.0 KB | `f089a954397bfb542df9aea77691acde` | TunerPro Binary Definition Map |
-| `Operating System 12593358 - 512Kb PCM - Corvette 2001 to 2003 model years.xdf` | **2001** | 608.9 KB | `15bf8b94a214a8a9c11ec0922cf10f7a` | TunerPro Binary Definition Map |
-| `OS12212156 - 2002 512kB PCM - v5_old.xdf` | **2002** | 1.21 MB | `8861bf342852f70c17ec097633ed23bf` | TunerPro Binary Definition Map |
-| `OS12212156 - 2002 512kB PCM - v6 - no password.xdf` | **2002** | 1.61 MB | `88b2c67ba7c2599cfdf84b8dc74977f9` | TunerPro Binary Definition Map |
+| `Operating System 12221588 - 512Kb PCM - Corvette 2001 to 2003 model years.xdf` | **2001–2003** | 608.9 KB | `a94e18aeeb905b253062fcf73bf5804c` | TunerPro Binary Definition Map |
+| `Operating System 12225074 - 512Kb PCM - 2001 to 2004 Holden model years.xdf` | **2001–2004** | 604.0 KB | `f089a954397bfb542df9aea77691acde` | TunerPro Binary Definition Map |
+| `Operating System 12593358 - 512Kb PCM - Corvette 2001 to 2003 model years.xdf` | **2001–2003** | 608.9 KB | `15bf8b94a214a8a9c11ec0922cf10f7a` | TunerPro Binary Definition Map |
 | `P01-2001-Express-5.7-4L60E-12208322.bin` | **2001** | 512.0 KB | `c6fffbf0eb62f05b85632c09e736ce09` | Factory Binary Firmware Dump |
 | `P01-2002-Express-5.0-4L60E-12212156.bin` | **2002** | 512.0 KB | `5a0ca255d872b85a8ba6338d94c6d7bb` | Factory Binary Firmware Dump |
+| `P12b_2048KiB_12613422.bin` | **2006–2020** | 2.00 MB | `40b1c3415388cc9796a891a02e7c8df7` | Factory Binary Firmware Dump |
 | `P59-2003-Silverado-8.1-Allison-PCMonly.bin` | **2003** | 1.00 MB | `6bd7a404c998589b6357761b17791ccc` | Factory Binary Firmware Dump |
 | `PlaceholderforXDF.xdf` | **2006–2020** | 0 B | `d41d8cd98f00b204e9800998ecf8427e` | TunerPro Binary Definition Map |
-| `readme.xml` | **2006–2020** | 170 B | `b2133034f14e6f4fd80ed3aaa6cc2915` | EcuFlash / RomRaider XML Definition |
-| `Stock_2004_GMC_Sierra_1500_4x4_Lm7_4l60e_truck_copy.bin` | **2006–2020** | 1.00 MB | `3f38992de7441771607c1f614e9e6c3b` | Factory Binary Firmware Dump |
 | `XDF for Operating System 12202088 - 2001 512Kb PCM - Version 5.xdf` | **2001** | 617.5 KB | `db3d7c39bf507e36e295fba1693340c4` | TunerPro Binary Definition Map |
 | `XDF for Operating System 12208322 - 2001 512Kb PCM - Version 5.xdf` | **2001** | 617.5 KB | `76021fa42e3ba278d27cc2bce687f670` | TunerPro Binary Definition Map |
+| `readme.xml` | **2006–2020** | 170 B | `b2133034f14e6f4fd80ed3aaa6cc2915` | EcuFlash / RomRaider XML Definition |
 | `~~Operating System 12212156 - 512Kb PCM - 2002 model year.xdf` | **2002** | 603.9 KB | `e21ac6618d05b41a41621a153e421d40` | TunerPro Binary Definition Map |
 
 ## 3. Matriks Parameter Kalibrasi Utama
@@ -189,11 +196,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

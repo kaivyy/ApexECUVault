@@ -2,8 +2,9 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: SIEMENS MS43
+- **Directory Path**: `02_CARS/BMW/SIEMENS_MS43`
 - **Model Year Coverage**: 2000–2006
-- **Total Calibration Assets**: 44 verified files
+- **Total Calibration Assets**: 48 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -11,13 +12,15 @@
 
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
+| `430056.bin` | **2000–2006** | 64.0 KB | `a9760c4b3ee011674999801cf6fb31b9` | Factory Binary Firmware Dump |
 | `4323T110.A2L` | **2000–2006** | 1.55 MB | `72bc27a5276c77e7ff4f4d4fd7a1da78` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `43250010.A2L` | **2000–2006** | 1.55 MB | `ca2eec6cff9ee3fc396fd47eb660ebc4` | ASAM MCD-2 MC / ASAP2 Definition Map |
+| `7509942_-_5wk90008_330i.bin` | **2000–2006** | 512.0 KB | `477d011e1572c3b1b63ada7aa6890105` | Factory Binary Firmware Dump |
 | `75181111.bin` | **2000–2006** | 512.0 KB | `cbb44997c374a208a69d74db55499a81` | Factory Binary Firmware Dump |
+| `BMW_e46_330i_Siemens_MS43_430037_330.bin` | **2000–2006** | 64.0 KB | `7cbea5b77fb501f2ac682b26fbf6ae85` | Factory Binary Firmware Dump |
 | `MS43 ECU Definitions.xml` | **2000–2006** | 501.7 KB | `3fbffadae49da2579d0b4304fab58f36` | EcuFlash / RomRaider XML Definition |
 | `MS43 logger_METRIC_EN_v1.0.0 - ext load.xml` | **2000–2006** | 61.4 KB | `7456c4fde0fc45ef80b23bbb2f3318d1` | EcuFlash / RomRaider XML Definition |
 | `MS43 logger_METRIC_EN_v1.0.0.xml` | **2000–2006** | 63.3 KB | `a0480f4b0131bad132eeaa189e19328d` | EcuFlash / RomRaider XML Definition |
-| `ms43.ols` | **2000–2006** | 1.99 MB | `5df0bb0ee14d0085f30c9d74f39e7075` | WinOLS Project Workspace & Calibration |
 | `Siemens_MS43_MS430037_ENG_512K_v1.16.xdf` | **2000–2006** | 3.16 MB | `39aa2118fc25922b1d7f6bfb8862e11b` | TunerPro Binary Definition Map |
 | `Siemens_MS43_MS430037_ENG_64K_v1.16.xdf` | **2000–2006** | 3.16 MB | `d56059ac08e66b012b946aaae9eed8e2` | TunerPro Binary Definition Map |
 | `Siemens_MS43_MS430055_ENG_512K_v1.16.xdf` | **2000–2006** | 3.34 MB | `64010ecc11144ecf2bf179730a57a643` | TunerPro Binary Definition Map |
@@ -55,6 +58,8 @@
 | `Siemens_MS43_MS430069_ENG_64K_v1.16.xdf` | **2000–2006** | 3.46 MB | `d4de4a07963a2bd9adb90d64f80e0140` | TunerPro Binary Definition Map |
 | `Siemens_MS43_MS430069_ExtendedLoad_ENG_512K_v1.16.xdf` | **2000–2006** | 3.46 MB | `21882f07dd6d4ac064f4cc7d608a1816` | TunerPro Binary Definition Map |
 | `Siemens_MS43_MS430069_ExtendedLoad_ENG_64K_v1.16.xdf` | **2000–2006** | 3.46 MB | `929bad2913fe0b9c0bb9bdbc35a8bb3d` | TunerPro Binary Definition Map |
+| `ms43.ols` | **2000–2006** | 1.99 MB | `5df0bb0ee14d0085f30c9d74f39e7075` | WinOLS Project Workspace & Calibration |
+| `ms43_7530854_5wk90017.bin` | **2000–2006** | 512.0 KB | `0a845d81a28ea6ee453747bafa5d109f` | Factory Binary Firmware Dump |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |
@@ -63,11 +68,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

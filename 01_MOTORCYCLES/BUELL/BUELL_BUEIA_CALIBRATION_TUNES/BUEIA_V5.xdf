@@ -1787,7 +1787,7 @@
       <embedinfo type="1" />
       <datatype>0</datatype>
       <unittype>0</unittype>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -1834,7 +1834,7 @@
       <embedinfo type="1" />
       <datatype>0</datatype>
       <unittype>0</unittype>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -1880,7 +1880,7 @@
       <embedinfo type="1" />
       <datatype>0</datatype>
       <unittype>0</unittype>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*0.250000)+(0.000000)">
           <VAR id="X" />
@@ -1926,7 +1926,7 @@
       <embedinfo type="1" />
       <datatype>0</datatype>
       <unittype>0</unittype>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*0.250000)+(0.000000)">
           <VAR id="X" />
@@ -2051,7 +2051,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*0.031250)+(0.000000)">
           <VAR id="X" />
@@ -2098,7 +2098,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*0.250000)+(0.000000)">
           <VAR id="X" />
@@ -2146,7 +2146,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -2194,7 +2194,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -2242,7 +2242,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -2290,7 +2290,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>65535.00000</min>
+      <max>65535.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -2346,7 +2346,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -2403,7 +2403,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>65535.00000</min>
+      <max>65535.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -2451,7 +2451,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(-40.000000)">
           <VAR id="X" />
@@ -2505,7 +2505,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>255.00000</min>
+      <max>255.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -2559,7 +2559,7 @@
       <datatype>0</datatype>
       <unittype>0</unittype>
       <min>0.00000</min>
-      <max>65535.00000</min>
+      <max>65535.00000</max>
       <DALINK index="0" />
       <MATH equation="(X*1.000000)+(0.000000)">
           <VAR id="X" />
@@ -3231,3 +3231,5 @@
       </MATH>
     </XDFAXIS>
   </XDFFUNCTION>
+
+</XDFFORMAT>

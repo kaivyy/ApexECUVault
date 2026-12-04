@@ -2,8 +2,9 @@
 
 ## 1. Ringkasan Platform & Arsitektur ECU
 - **Target Platform**: IMPREZA WRX STI EJ20 EJ25
+- **Directory Path**: `02_CARS/SUBARU/IMPREZA_WRX_STI_EJ20_EJ25`
 - **Model Year Coverage**: 2001–2021
-- **Total Calibration Assets**: 508 verified files
+- **Total Calibration Assets**: 501 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -15,9 +16,9 @@
 | `A2SB000A-2008-JDM-Subaru-Legacy-GT-spec.B-AT.hex` | **2008** | 1.00 MB | `311ed5dada26e69a91e96269d3674369` | Intel HEX Calibration Firmware |
 | `A2SB000Y-2008-JDM-Subaru-Outback-XT-AT.hex` | **2008** | 1.00 MB | `a157dea8c3199ee802fd2aefa2ee74dd` | Intel HEX Calibration Firmware |
 | `A2TB000N-2008-USDM-Subaru-Legacy-GT-MT.hex` | **2008** | 1.00 MB | `97a21bf6169fb1b510712a802f3c3ba7` | Intel HEX Calibration Firmware |
-| `A2TB001C-2008-USDM-Subaru-Legacy(Outback)-GT(XT)-AT.hex` | **2008** | 1.00 MB | `dad476b6aa1c0ee4869f5e2732fb64e6` | Intel HEX Calibration Firmware |
+| `A2TB001C-2008-USDM-Subaru-Legacy_Outback_-GT_XT_-AT.hex` | **2008** | 1.00 MB | `dad476b6aa1c0ee4869f5e2732fb64e6` | Intel HEX Calibration Firmware |
 | `A2TB001L-2008-USDM-Subaru-Legacy-GT-spec.B-MT.hex` | **2008** | 1.00 MB | `52cc624dd8e1cf3028550d89af160815` | Intel HEX Calibration Firmware |
-| `A2TB001N-2008-09-USDM-Subaru-Legacy(Outback)-GT(XT)-MT.hex` | **2008** | 1.00 MB | `5329109f8d2812a1f3b51e607a9f7830` | Intel HEX Calibration Firmware |
+| `A2TB001N-2008-09-USDM-Subaru-Legacy_Outback_-GT_XT_-MT.hex` | **2008** | 1.00 MB | `5329109f8d2812a1f3b51e607a9f7830` | Intel HEX Calibration Firmware |
 | `A2TB002C-2009-USDM-Subaru-Legacy-GT-AT.hex` | **2009** | 1.00 MB | `1de62dc35b90260b39badb3f31b13941` | Intel HEX Calibration Firmware |
 | `A2TB100A-2008-JDM-Legacy-GT.hex` | **2008** | 1.00 MB | `e7acd04c0b09ce9cc79a8af0ecf320b2` | Intel HEX Calibration Firmware |
 | `A2TB100B-2007-JDM-Subaru-Legacy-GT-MT.hex` | **2007** | 1.00 MB | `39d7433c9d35bccd1050152db210dee1` | Intel HEX Calibration Firmware |
@@ -28,11 +29,9 @@
 | `A2UG000B-2006-JDM-Legacy-GT.hex` | **2006** | 1.00 MB | `c8d0ded99d5d9d8bb803d4a56e088dc1` | Intel HEX Calibration Firmware |
 | `A2UG000C-2007-USDM-Subaru-Legacy-GT-AT.hex` | **2007** | 1.00 MB | `6371e252ff5926471ca4d2b92a1aabeb` | Intel HEX Calibration Firmware |
 | `A2UG000J-2007-USDM-Subaru-Impreza-STI-MT.hex` | **2007** | 1.00 MB | `7f95d7b7658605110dbfceba67bb1f98` | Intel HEX Calibration Firmware |
-| `A2UG000k-2006-JDM-Subaru-Legacy-GT-spec.B-MT.hex` | **2006** | 1.00 MB | `f6d6b1f4f205f18746c10d7ed16eb858` | Intel HEX Calibration Firmware |
 | `A2UG000L-2007-USDM-Subaru-Legacy-GT-spec.B-MT.hex` | **2007** | 1.00 MB | `ed466737687ba0561a49caf92d2b5c05` | Intel HEX Calibration Firmware |
 | `A2UG000N-2007-USDM-Subaru-Legacy-GT-MT.hex` | **2007** | 1.00 MB | `ddd0ac1e799d696e508dea1fcb762cd5` | Intel HEX Calibration Firmware |
-| `A2UG001G-2008-ADM-Subaru-Liberty-GT-AT.hex` | **2008** | 1.00 MB | `7d27c8be7e984a99ae126da29b26a0e9` | Intel HEX Calibration Firmware |
-| `A2UG002T-2007-ADM-Subaru-Liberty-GT-MT.hex` | **2007** | 1.00 MB | `c6cdea215ae054d83b6fba2f2e9ed1d4` | Intel HEX Calibration Firmware |
+| `A2UG000k-2006-JDM-Subaru-Legacy-GT-spec.B-MT.hex` | **2006** | 1.00 MB | `f6d6b1f4f205f18746c10d7ed16eb858` | Intel HEX Calibration Firmware |
 | `A2UH000A-2006-JDM-Subaru-Legacy-GT-AT.hex` | **2006** | 1.00 MB | `2bd19b0ed41f982d01908176f13aa451` | Intel HEX Calibration Firmware |
 | `A2UI000K-2007-JDM-Subaru-Legacy-GT-spec.B-MT.hex` | **2007** | 1.00 MB | `acdfdaa3e7b721e0f25007db5d7883fe` | Intel HEX Calibration Firmware |
 | `A2UI000Y-2008-ADM-Subaru-Liberty-GT-AT.hex` | **2008** | 1.00 MB | `b2312b070d360677dbcf500b181ae5f8` | Intel HEX Calibration Firmware |
@@ -45,7 +44,6 @@
 | `A2WC012E-2004-07-JDM-Forester-STi.hex` | **2004** | 512.0 KB | `bce44ae5cf77fba0819588d06936429d` | Intel HEX Calibration Firmware |
 | `A2WC013E-2004-07-JDM-Subaru-Forester-STi-MT.hex` | **2004** | 512.0 KB | `7b01c5ab77d7581f28895c7c318be47f` | Intel HEX Calibration Firmware |
 | `A2WC400D-2005-USDM-Forester-XT.hex` | **2005** | 1.00 MB | `0e8eb18044a806fe2179b4615ec41793` | Intel HEX Calibration Firmware |
-| `A2WC400H-2005-ADM-Subaru-Forester-XT-AT.hex` | **2005** | 512.0 KB | `4f800830babdf32e9463cf676b2506df` | Intel HEX Calibration Firmware |
 | `A2WC400I-2005-USDM-Subaru-Forester-XT-MT.hex` | **2005** | 1.00 MB | `615a481fc151148480996eef14eeb6f5` | Intel HEX Calibration Firmware |
 | `A2WC400L-2005-USDM-Subaru-Baja-Turbo-MT.hex` | **2005** | 1.00 MB | `cd6960c6baa6fc08477f957b03974097` | Intel HEX Calibration Firmware |
 | `A2WC400M-2005-ADM-Subaru-Forester-XT-MT.hex` | **2005** | 512.0 KB | `d2e3931006e5c4eb3bc70fb396eca0ec` | Intel HEX Calibration Firmware |
@@ -220,15 +218,12 @@
 | `A4TJ1X00-20xx-JDM-Subaru-Impreza-STi-MT-AT.hex` | **2001–2021** | 160.0 KB | `4829e0cb0dddddcdaa47c88391c4b3c7` | Intel HEX Calibration Firmware |
 | `A8DH100E-2006-SADM-Subaru-Forester-XT-AT.hex` | **2006** | 1.00 MB | `9c04286ba0b099a6a68e5b053db53a1e` | Intel HEX Calibration Firmware |
 | `A8DH100F-2006-EDM-Forester-XT.hex` | **2006** | 1.00 MB | `dab4f1901dd09218dd2f210771d30ff8` | Intel HEX Calibration Firmware |
-| `A8DH100H-2006-ADM-Subaru-Forester-XT-AT.hex` | **2006** | 1.00 MB | `d1706f09ba40ce07fcec6343500872d2` | Intel HEX Calibration Firmware |
 | `A8DH100I-2006-USDM-Subaru-Forester-XT-MT.hex` | **2006** | 1.00 MB | `6b8d908bf6dd178eb3b8e0b7eafb9039` | Intel HEX Calibration Firmware |
 | `A8DH100M-2006-ADM-Forester-XT.hex` | **2006** | 1.00 MB | `72de28c1930dcb5f85bc5c04bbdf737f` | Intel HEX Calibration Firmware |
 | `A8DH100P-2006-EDM-Forester-XT-AT.hex` | **2006** | 1.00 MB | `80b8ce432fd4cd0ff5b271ec1c3b5fd4` | Intel HEX Calibration Firmware |
 | `A8DH101I-2006-USDM-Subaru-Forester-XT-MT.hex` | **2006** | 1.00 MB | `98b13db2e06b6a71be4754e616e7302d` | Intel HEX Calibration Firmware |
 | `A8DH101P-2006-EDM-Subaru-Forester-XT-AT.hex` | **2006** | 1.00 MB | `9ca29c7de13493aa8f2403c5e9f60668` | Intel HEX Calibration Firmware |
-| `A8DH200O-2006-ADM-Subaru-Impreza-WRX-MT.hex` | **2006** | 1.00 MB | `5a1090c1dfd9b02d887e6a848391003a` | Intel HEX Calibration Firmware |
 | `A8DH200U-2006-SADM-Subaru-Impreza-WRX-MT.hex` | **2006** | 1.00 MB | `df424a25ce9a60935490957d7db7e473` | Intel HEX Calibration Firmware |
-| `A8DH200V-2006-ADM-Subaru-Impreza-STI-MT.hex` | **2006** | 1.00 MB | `2dd5e9008b3f8284f167d1526f44896d` | Intel HEX Calibration Firmware |
 | `A8DH200W-2006-USDM-Subaru-Impreza-WRX-AT.hex` | **2006** | 1.00 MB | `203f8ce5965f8ecafa939e404edc9625` | Intel HEX Calibration Firmware |
 | `A8DH200X-2006-USDM-Subaru-Impreza-WRX.hex` | **2006** | 1.00 MB | `534eef6a1581dcc977da31d26047c0be` | Intel HEX Calibration Firmware |
 | `A8DH200Y-2006-EDM-Subaru-Impreza-WRX-MT.hex` | **2006** | 1.00 MB | `7379cfe74819356fa5394a5a10f175d5` | Intel HEX Calibration Firmware |
@@ -240,7 +235,7 @@
 | `A8DK100E-2007-SADM-Subaru-Forester-XT-AT.hex` | **2007** | 1.00 MB | `c2324bd7e4f029d91c248ff32b4b056d` | Intel HEX Calibration Firmware |
 | `A8DK100F-2007-EDM-Forester-XT-MT.hex` | **2007** | 1.00 MB | `0c94d07247c98ebcbd8d65e88b4bc8cc` | Intel HEX Calibration Firmware |
 | `A8DK100H-2007-ADM-Forester-XT.hex` | **2007** | 1.00 MB | `acab57203539336fde6917572292766c` | Intel HEX Calibration Firmware |
-| `A8DK100I-2007-2008-USDM-Forester-XT.hex` | **2007** | 1.00 MB | `3c1fa0bc2853f0becf1fe4ef5cedc7d6` | Intel HEX Calibration Firmware |
+| `A8DK100I-2007-2008-USDM-Forester-XT.hex` | **2007–2008** | 1.00 MB | `3c1fa0bc2853f0becf1fe4ef5cedc7d6` | Intel HEX Calibration Firmware |
 | `A8DK100L-2007-ADM-Subaru-Impreza-WRX-MT.hex` | **2007** | 1.00 MB | `36b7b590fb5ac7e6a73783c4171ab693` | Intel HEX Calibration Firmware |
 | `A8DK100M-2007-ADM-Subaru-Forester-XT-MT.hex` | **2007** | 1.00 MB | `df6e35e3a7ce29a5a4a79c7797ad4108` | Intel HEX Calibration Firmware |
 | `A8DK100O-2007-ADM-Subaru-Impreza-WRX-MT.hex` | **2007** | 1.00 MB | `8cebe82b7eecb8bb9b81ae3d6e56ceab` | Intel HEX Calibration Firmware |
@@ -305,7 +300,7 @@
 | `AZ1G111T-2011-SADM-Subaru-Forester-XT-AT.hex` | **2011** | 1.00 MB | `da210f0fc6cd6e583d888566a2fa0088` | Intel HEX Calibration Firmware |
 | `AZ1G200J-2008-SADM-Subaru-Impreza-STI-MT.hex` | **2008** | 1.00 MB | `542b2eeeed97235b9f7507052a5149c3` | Intel HEX Calibration Firmware |
 | `AZ1G201G-2008-EDM-Subaru-Impreza-STI.hex` | **2008** | 1.00 MB | `fecb70ba62a872bc3b79e3436ec423ba` | Intel HEX Calibration Firmware |
-| `AZ1G201I-2008-2009-USDM-Subaru-Impreza-STI.hex` | **2008** | 1.00 MB | `1aefee8d88ef18cec5a77ba11c57e61f` | Intel HEX Calibration Firmware |
+| `AZ1G201I-2008-2009-USDM-Subaru-Impreza-STI.hex` | **2008–2009** | 1.00 MB | `1aefee8d88ef18cec5a77ba11c57e61f` | Intel HEX Calibration Firmware |
 | `AZ1G202G-2008-EDM-Subaru-Impreza-STI.hex` | **2008** | 1.00 MB | `a4873244ec69c19a66287799df68681e` | Intel HEX Calibration Firmware |
 | `AZ1G202I-2008-09-USDM-Subaru-Impreza-STI-MT.HEX` | **2008** | 1.00 MB | `50158e8f4a5647c39c4693b20edb7d73` | Intel HEX Calibration Firmware |
 | `AZ1G300F-2008-JDM-Subaru-Impreza-STI.hex` | **2008** | 1.00 MB | `5409b90b80f32e7c64f9d0a6896ad024` | Intel HEX Calibration Firmware |
@@ -399,7 +394,6 @@
 | `DE5M301H-2013-USDM-Subaru-Legacy-3.6R-AT.hex` | **2013** | 1.00 MB | `c6b10e4f25410a9d7c06bc8a8d40af21` | Intel HEX Calibration Firmware |
 | `DE5Q100C-2014-USDM-Subaru-Legacy-3.6R-AT.hex` | **2014** | 1.00 MB | `ddf6629516c040fb5fd97e1f7d1f896f` | Intel HEX Calibration Firmware |
 | `DZ1E402B-2009-USDM-Subaru-Tribeca-3.6L-AT.hex` | **2009** | 1.00 MB | `dea1459dc78dbb27394026d6c63d9770` | Intel HEX Calibration Firmware |
-| `DZ1G001F-2009-EDM-Subaru-Tribeca-B9-AT.hex` | **2009** | 1.00 MB | `6faa9555518f49277bb4ad57dcde7f41` | Intel HEX Calibration Firmware |
 | `E2SB001K-2008-JDM-Subaru-Legacy-2.5i-AT.hex` | **2008** | 1.00 MB | `b0b3ccbaf75d7c1162f3cba88bc1e7fb` | Intel HEX Calibration Firmware |
 | `E2SB002L-2008-JDM-Subaru-Outback-2.5i-MT.hex` | **2008** | 1.00 MB | `173281855c5251a64fbef9452ac22b44` | Intel HEX Calibration Firmware |
 | `E2TB011I-2008-USDM-Subaru-Forester-2.5-AT.hex` | **2008** | 1.00 MB | `f96b3f7e6510fbe3510fbcdf32bf147d` | Intel HEX Calibration Firmware |
@@ -492,7 +486,6 @@
 | `EZ1G107M-2009-ADM-Subaru-Forester-2.5-MT.hex` | **2009** | 1.00 MB | `8066c5923964d83de746cc208fc0ad54` | Intel HEX Calibration Firmware |
 | `EZ1G108K-2009-USDM-Subaru-Forester-2.5i-AT.hex` | **2009** | 1.00 MB | `e75b40f1470d011a1075d5c97ec27479` | Intel HEX Calibration Firmware |
 | `EZ1G108N-2009-ADM-Subaru-Forester-2.5i-MT.hex` | **2009** | 1.00 MB | `9354e6437769646670c800bebd14a4f4` | Intel HEX Calibration Firmware |
-| `EZ1G108N-2009-EDM-Subaru-Forester-2.5i-MT.hex` | **2009** | 1.00 MB | `9354e6437769646670c800bebd14a4f4` | Intel HEX Calibration Firmware |
 | `EZ1G109J-2009-USDM-Subaru-Forester-2.5i-MT.hex` | **2009** | 1.00 MB | `a7260557dcb4422a5dc35f60d179bb30` | Intel HEX Calibration Firmware |
 | `EZ1G109K-2009-USDM-Subaru-Forester-2.5-MT.hex` | **2009** | 1.00 MB | `133e6342fa7c5f14dd8397c970ed9193` | Intel HEX Calibration Firmware |
 | `EZ1G110J-2010-USDM-Subaru-Forester-2.5i-AT.hex` | **2010** | 1.00 MB | `4c27da64db9c720289f319408a99b951` | Intel HEX Calibration Firmware |
@@ -511,6 +504,8 @@
 | `JZ2F430A-2011-EDM-Subaru-Impreza-2.0T-Diesel-MT.hex` | **2011** | 1.00 MB | `c30150cc4c58d7df4c7a9fdc4c3a9d45` | Intel HEX Calibration Firmware |
 | `JZ2F441A-2010-EDM-Subaru-Impreza-2.0T-Diesel-MT.hex` | **2010** | 1.00 MB | `163aad169b79aa9789693a16c124d9df` | Intel HEX Calibration Firmware |
 | `LV9N100B-2015-JDM-Subaru-Impreza-WRX-S4.hex` | **2015** | 2.00 MB | `7d1727d98abd03423edf205f8d2fbe10` | Intel HEX Calibration Firmware |
+| `Subaru_Impreza_2006_2.5i_E2VH202C_stock.bin` | **2006** | 1.00 MB | `d3595cf76f3e0835fa955b7168abad36` | Factory Binary Firmware Dump |
+| `Z1G20000-2008-09-EDM-Subaru-Impreza-STI.hex` | **2008** | 1.00 MB | `d772887311ad588e065fc042c03e4863` | Intel HEX Calibration Firmware |
 | `subaru-a2ug001g-stock.bin` | **2001–2021** | 1.00 MB | `7d27c8be7e984a99ae126da29b26a0e9` | Factory Binary Firmware Dump |
 | `subaru-a2ug002t-stock.bin` | **2001–2021** | 1.00 MB | `c6cdea215ae054d83b6fba2f2e9ed1d4` | Factory Binary Firmware Dump |
 | `subaru-a2wc400h-stock.bin` | **2001–2021** | 512.0 KB | `4f800830babdf32e9463cf676b2506df` | Factory Binary Firmware Dump |
@@ -518,7 +513,6 @@
 | `subaru-a8dh200o-stock.bin` | **2001–2021** | 1.00 MB | `5a1090c1dfd9b02d887e6a848391003a` | Factory Binary Firmware Dump |
 | `subaru-a8dh200v-stock.bin` | **2001–2021** | 1.00 MB | `2dd5e9008b3f8284f167d1526f44896d` | Factory Binary Firmware Dump |
 | `subaru-dz1g001f-stock.bin` | **2001–2021** | 1.00 MB | `6faa9555518f49277bb4ad57dcde7f41` | Factory Binary Firmware Dump |
-| `Z1G20000-2008-09-EDM-Subaru-Impreza-STI.hex` | **2008** | 1.00 MB | `d772887311ad588e065fc042c03e4863` | Intel HEX Calibration Firmware |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |
@@ -527,11 +521,11 @@
 | **Base Fuel & Lambda Target** | AFR / Lambda | Calibration Area | Target rasio bahan bakar saat open-loop, full throttle & idle. |
 | **Main Ignition Timing** | ° BTDC | Calibration Area | Sudut pengapian dasar berdasarkan RPM dan Engine Load. |
 | **Boost Target & WGDC** | hPa / % Duty | Calibration Area | Pemetaan target tekanan turbocharger dan kontrol wastegate. |
-| **Rev Limiters & Launch Control**| RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
+| **Rev Limiters & Launch Control** | RPM | System Limiters | Batas putaran mesin statis, deselerasi, dan pembatas kecepatan. |
 
 ## 4. Prosedur & Protokol Flashing Aman
 1. **Pemeriksaan Catu Daya**: Pastikan tegangan baterai stabil pada minimal 12.6V–13.8V (gunakan external battery stabilizer).
-2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM atau Boot Mode Tricore).
+2. **Koneksi Interface**: Gunakan protokol terverifikasi (OBD-II K-Line / CAN-Bus 500kbps, J2534 Passthru, BDM, Bench, atau Boot Mode Tricore).
 3. **Backup Penuh**: Lakukan Full Backup (Flash + EEPROM) sebelum menulis kalibrasi modifikasi.
 4. **Verifikasi Checksum**: Hitung ulang checksum algoritma pabrikan secara komprehensif sebelum flashing.
 

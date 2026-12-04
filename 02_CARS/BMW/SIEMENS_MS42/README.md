@@ -4,7 +4,7 @@
 - **Target Platform**: SIEMENS MS42
 - **Directory Path**: `02_CARS/BMW/SIEMENS_MS42`
 - **Model Year Coverage**: 1998–2001
-- **Total Calibration Assets**: 24 verified files
+- **Total Calibration Assets**: 25 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -14,6 +14,7 @@
 | :--- | :---: | :---: | :---: | :--- |
 | `BMW_330CI_1999_MS42_5WK9037_7500255.ori` | **1999** | 512.0 KB | `51af188ae288ba878bbf3db5c3b1cdbd` | Factory Original Firmware Dump (.ori) |
 | `BMW_E46_323i_MS42_5WK9037.ori` | **1998–2001** | 32.0 KB | `5169381c308f7e26d75f72f92ec697a7` | Factory Original Firmware Dump (.ori) |
+| `MS42_0110AD_M52TUB28_EWSdelete.bin` | **1998–2001** | 512.0 KB | `65fbf933ad949a6ae6251696396fdd4f` | Factory Binary Firmware Dump |
 | `Siemens_MS42_0110C6_Community_Patchlist.xdf` | **1998–2001** | 24.7 KB | `bff41d07c06461e12921472b2c2690b2` | TunerPro Binary Definition Map |
 | `Siemens_MS42_0110C6_Community_Patchlist_v1.6.1.xdf` | **1998–2001** | 44.0 KB | `8183cc39128821f2cd268b8346803e16` | TunerPro Binary Definition Map |
 | `Siemens_MS42_0110C6_Community_Patchlist_v1.6.xdf` | **1998–2001** | 44.0 KB | `70bed0611c7997cf643b46cb68f0f672` | TunerPro Binary Definition Map |

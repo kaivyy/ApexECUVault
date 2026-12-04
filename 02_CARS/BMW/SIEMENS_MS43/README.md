@@ -4,7 +4,7 @@
 - **Target Platform**: SIEMENS MS43
 - **Directory Path**: `02_CARS/BMW/SIEMENS_MS43`
 - **Model Year Coverage**: 2000–2006
-- **Total Calibration Assets**: 48 verified files
+- **Total Calibration Assets**: 60 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -21,6 +21,18 @@
 | `MS43 ECU Definitions.xml` | **2000–2006** | 501.7 KB | `3fbffadae49da2579d0b4304fab58f36` | EcuFlash / RomRaider XML Definition |
 | `MS43 logger_METRIC_EN_v1.0.0 - ext load.xml` | **2000–2006** | 61.4 KB | `7456c4fde0fc45ef80b23bbb2f3318d1` | EcuFlash / RomRaider XML Definition |
 | `MS43 logger_METRIC_EN_v1.0.0.xml` | **2000–2006** | 63.3 KB | `a0480f4b0131bad132eeaa189e19328d` | EcuFlash / RomRaider XML Definition |
+| `MS430037_64K.xdf` | **2000–2006** | 2.94 MB | `3a9650233151f8b69760f9633b657602` | TunerPro Binary Definition Map |
+| `MS430055_64K.xdf` | **2000–2006** | 3.11 MB | `bac557d4f71757db101067e108b64bbe` | TunerPro Binary Definition Map |
+| `MS430056_64K.xdf` | **2000–2006** | 3.11 MB | `119f92d0dfed819f6073cebd4e197069` | TunerPro Binary Definition Map |
+| `MS430056_M54B22_Logger_EWSsignature_CHK5off.bin` | **2000–2006** | 512.0 KB | `5938c2d90c590c6311dbff2c9fee93b5` | Factory Binary Firmware Dump |
+| `MS430056_M54B22_Logger_EWSsignature_CHK5off_fewMaps.bin` | **2000–2006** | 512.0 KB | `e055adddf9c28ce1b6f0af929bf970fc` | Factory Binary Firmware Dump |
+| `MS430056_M54B25_Logger_EWSsignature_CHK5off.bin` | **2000–2006** | 512.0 KB | `5d818c4d774d58c6e4644017e851c4bb` | Factory Binary Firmware Dump |
+| `MS430056_M54B25_Logger_EWSsignature_CHK5off_fewMaps.bin` | **2000–2006** | 512.0 KB | `08f36a5c019a9df37ad38864bf979ba0` | Factory Binary Firmware Dump |
+| `MS430056_M54B30_Logger_EWSsignature_CHK5off.bin` | **2000–2006** | 512.0 KB | `ba2e352014672ad28fb1ce08e5dd4e1e` | Factory Binary Firmware Dump |
+| `MS430056_M54B30_Logger_EWSsignature_CHK5off_fewMaps.bin` | **2000–2006** | 512.0 KB | `3b5611f37a924e7cc558900bcb11c020` | Factory Binary Firmware Dump |
+| `MS430064_64K.xdf` | **2000–2006** | 3.11 MB | `1de62161835599f257567a5a7dd50a9c` | TunerPro Binary Definition Map |
+| `MS430066_64K.xdf` | **2000–2006** | 3.11 MB | `3037a981563fecdf6e5d5511961a2c2f` | TunerPro Binary Definition Map |
+| `MS430069_64K.xdf` | **2000–2006** | 3.11 MB | `cdf6c4dc31f9fc99e3ccd3734c003c0d` | TunerPro Binary Definition Map |
 | `Siemens_MS43_MS430037_ENG_512K_v1.16.xdf` | **2000–2006** | 3.16 MB | `39aa2118fc25922b1d7f6bfb8862e11b` | TunerPro Binary Definition Map |
 | `Siemens_MS43_MS430037_ENG_64K_v1.16.xdf` | **2000–2006** | 3.16 MB | `d56059ac08e66b012b946aaae9eed8e2` | TunerPro Binary Definition Map |
 | `Siemens_MS43_MS430055_ENG_512K_v1.16.xdf` | **2000–2006** | 3.34 MB | `64010ecc11144ecf2bf179730a57a643` | TunerPro Binary Definition Map |

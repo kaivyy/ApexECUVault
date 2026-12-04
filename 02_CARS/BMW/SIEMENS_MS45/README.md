@@ -4,7 +4,7 @@
 - **Target Platform**: SIEMENS MS45
 - **Directory Path**: `02_CARS/BMW/SIEMENS_MS45`
 - **Model Year Coverage**: 2003–2006
-- **Total Calibration Assets**: 136 verified files
+- **Total Calibration Assets**: 141 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -13,10 +13,13 @@
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
 | `07541335_flash.bin` | **2003–2006** | 1.00 MB | `115e2d5fc130fbd299515c5fb66adbf7` | Factory Binary Firmware Dump |
+| `0D300000.s19` | **2003–2006** | 322.2 KB | `9b60560820bc3302de173ac9bcef88ef` | Motorola S-Record Firmware (.s19) |
+| `0D300000_2.s19` | **2003–2006** | 316.4 KB | `b23a660152763097df8d2a08c50e62b3` | Motorola S-Record Firmware (.s19) |
 | `2002_325i_m56_stock_auto.bin` | **2002** | 1.00 MB | `e9f90c6ba8efad6b73fa41284642a0a4` | Factory Binary Firmware Dump |
 | `29bl802c_Flash_ms45.bin` | **2003–2006** | 1.00 MB | `d19ef69430197e581282d226b549e8a4` | Factory Binary Firmware Dump |
 | `30600OS2.S19` | **2003–2006** | 147.1 KB | `fab8d6e9500bb342138362fa7109472e` | Motorola S-Record Firmware (.s19) |
 | `4520D30S.a2l` | **2003–2006** | 5.48 MB | `82ff8349d7d46f87cf36cf786dc60421` | ASAM MCD-2 MC / ASAP2 Definition Map |
+| `4520D30S_2.a2l` | **2003–2006** | 5.27 MB | `85488606d08eeb5ccf5667167546babf` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `456BG23P.a2l` | **2003–2006** | 6.40 MB | `2f72ad5426c16185fc1b6b3723547374` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `456BG23P__pazi88-ms45.a2l` | **2003–2006** | 6.16 MB | `dcfecad9bd035b5ab588eb012797a3b2` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `457LG23P.a2L` | **2003–2006** | 7.06 MB | `b4e95b5a9de3ed09caf23716dd739747` | ASAM MCD-2 MC / ASAP2 Definition Map |
@@ -109,8 +112,9 @@
 | `B605613_E60-3.0_MS45.0_0044560_fullread.bin` | **2003–2006** | 1.00 MB | `bc4cacc88bc85c01011de438bc6a6827` | Factory Binary Firmware Dump |
 | `B605613_E60-3.0_MS45.0_0044560_tune.bin` | **2003–2006** | 116.0 KB | `0a83ebcab3addb9b870344bab224cb6e` | Factory Binary Firmware Dump |
 | `BMW_Siemens_MS45-5WK93014.bin` | **2003–2006** | 1.00 MB | `40a2eaee8d37b63094a46eea473efa2d` | Factory Binary Firmware Dump |
-| `BMW_Siemens_MS45_1M.bin` | **2003–2006** | 1.00 MB | `147880092cfcc3012a5b665f22f34666` | Factory Binary Firmware Dump |
+| `BMW_Siemens_MS45_1M.bin` | **2003–2006** | 1.00 MB | `ed53fc93c1743a20215af36d4e0a08c5` | Factory Binary Firmware Dump |
 | `If_ccp4.a2l` | **2003–2006** | 5.8 KB | `5df23d34df3f0af20da83e706897f300` | ASAM MCD-2 MC / ASAP2 Definition Map |
+| `If_ccp4_2.a2l` | **2003–2006** | 5.6 KB | `a5ac8510d6465cae75851651b1bba8da` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `KM04699_0044570_FullFlash.bin` | **2003–2006** | 1.00 MB | `83cebc55b43da431e1776d293bbb529c` | Factory Binary Firmware Dump |
 | `L50OCCU.BIN` | **2003–2006** | 448.0 KB | `e5ce3f0043ff19c30573d623063acbca` | Factory Binary Firmware Dump |
 | `L50OCCU.S19` | **2003–2006** | 147.1 KB | `71986fbdb84240ab32cf151eb4f7f9fd` | Motorola S-Record Firmware (.s19) |
@@ -147,6 +151,7 @@
 | `Z4_M54B30_manual.bin` | **2003–2006** | 1.00 MB | `bb8c6f04d545fb1813f260654fd5f173` | Factory Binary Firmware Dump |
 | `ZHP.xdf` | **2003–2006** | 2.6 KB | `3d04f70a46c65c13ea300dad049dc27e` | TunerPro Binary Definition Map |
 | `if_kwp6.a2l` | **2003–2006** | 3.5 KB | `aebe192bab7a4cac7dca259deeaabe3a` | ASAM MCD-2 MC / ASAP2 Definition Map |
+| `if_kwp6_2.a2l` | **2003–2006** | 3.4 KB | `cdd92999e443e1169fcab3b04cd6cc1d` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `zarboz_MS45.xdf` | **2003–2006** | 2.83 MB | `25a80403def67be2bfe23c6b08ac6c24` | TunerPro Binary Definition Map |
 
 ## 3. Matriks Parameter Kalibrasi Utama

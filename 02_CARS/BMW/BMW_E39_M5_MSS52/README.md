@@ -4,7 +4,7 @@
 - **Target Platform**: BMW E39 M5 MSS52
 - **Directory Path**: `02_CARS/BMW/BMW_E39_M5_MSS52`
 - **Model Year Coverage**: 1998–2003
-- **Total Calibration Assets**: 5 verified files
+- **Total Calibration Assets**: 10 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -13,8 +13,13 @@
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
 | `167_3000.DAM` | **1998–2003** | 456.9 KB | `cd2bf8be11b5bb03aabef2d55de00370` | WinOLS DAMOS Definition Map |
+| `BMW_33EAORG.bin` | **1998–2003** | 256.0 KB | `c374a82d92cb0c3d862f07c82ce2bfa3` | Factory Binary Firmware Dump |
+| `BMW_969AORG.bin` | **1998–2003** | 256.0 KB | `8bee021126389cef80abed9f6411a8a2` | Factory Binary Firmware Dump |
 | `MSS52 ECU Definitions.xml` | **1998–2003** | 50.3 KB | `db1f890ab38d1a0af063187631d5b100` | EcuFlash / RomRaider XML Definition |
+| `MSS52_MSS54.ols` | **1998–2003** | 918.4 KB | `b05cc0d25ff49e30f9e54f89dec4f62f` | WinOLS Project Workspace & Calibration |
 | `MSS5X logger_METRIC_EN.xml` | **1998–2003** | 17.2 KB | `6064a14af39f6cac0de82158f8d14840` | EcuFlash / RomRaider XML Definition |
+| `bmw_m3_org_left.bin` | **1998–2003** | 256.0 KB | `e7f233f4e1a53d10bbb2f60e38f2c86b` | Factory Binary Firmware Dump |
+| `bmw_m3_org_right.bin` | **1998–2003** | 256.0 KB | `063c2c6e808ff7269620e084b99c3a7b` | Factory Binary Firmware Dump |
 | `mss52.xdf` | **1998–2003** | 378.1 KB | `6cbdb00eb04f47b6a3d619e4a26062d7` | TunerPro Binary Definition Map |
 | `mss52__sostisoft-defs.xdf` | **1998–2003** | 368.5 KB | `9fde278ffda98d52475cb9298551d832` | TunerPro Binary Definition Map |
 

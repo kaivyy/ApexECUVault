@@ -4,7 +4,7 @@
 - **Target Platform**: M POWER MSS65 M5 V10
 - **Directory Path**: `02_CARS/BMW/M_POWER_MSS65_M5_V10`
 - **Model Year Coverage**: 2005–2010
-- **Total Calibration Assets**: 23 verified files
+- **Total Calibration Assets**: 21 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -30,8 +30,6 @@
 | `BMW_E60_M5_S85_MSS65_vers214_bindatei_s85_bg2_pst_s85_ms99_VERS214_S85_BG2_PST_MS99_inj.s19` | **2005–2010** | 184.0 KB | `92fdea6fe5215abaa64a756954445d51` | Motorola S-Record Firmware (.s19) |
 | `BMW_IGN_64K.bck` | **2005–2010** | 64.0 KB | `ac9f5e6a0754fd497375e7abbec5aa5c` | Calibration Data Backup (.bck) |
 | `BMW_INJ_64K.bck` | **2005–2010** | 64.0 KB | `1940591905391dd906527ce01141cd34` | Calibration Data Backup (.bck) |
-| `BMW_Siemens_MSS70_9R20840S_128K.xdf` | **2005–2010** | 5.96 MB | `ce5c35db6643f964119b0d2e78b42a6b` | TunerPro Binary Definition Map |
-| `BMW_Siemens_MSS70_9R20840S_2048K.xdf` | **2005–2010** | 5.96 MB | `f5c4401bc5df9f36086ae45a9c1bdce5` | TunerPro Binary Definition Map |
 | `IGN.A2L` | **2005–2010** | 640.3 KB | `8234c0cae14b51ffbe469e7cf7d1cc6e` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `INJ.A2L` | **2005–2010** | 522.1 KB | `8162476abac09c5b7cdc7d7ea57eb7cf` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `SMG_Release.xdf` | **2005–2010** | 1.0 KB | `6b84491886acc5d33c165d95361defc7` | TunerPro Binary Definition Map |

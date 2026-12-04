@@ -4,7 +4,7 @@
 - **Target Platform**: INNOVA REBORN FORTUNER VRZ 1GD 2GD
 - **Directory Path**: `02_CARS/TOYOTA_DAIHATSU/INNOVA_REBORN_FORTUNER_VRZ_1GD_2GD`
 - **Model Year Coverage**: 2015–2024
-- **Total Calibration Assets**: 4 verified files
+- **Total Calibration Assets**: 5 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -16,6 +16,7 @@
 | `GENERATIONAL_89663-F0890_FORTUNER_1GD_2_8_Toyota_Fortuner_GR_Sport_2.8_GD_Clean_Diesel_(2022-2026).xdf` | **2022–2026** | 5.4 KB | `de9fbbe8fec08710276d7dc29bd1cb29` | TunerPro Binary Definition Map |
 | `GENERATIONAL_89663-F0890_Toyota_Fortuner_GR_Sport_2.8_GD_Clean_Diesel_2022_2026.xdf` | **2022–2026** | 1.5 KB | `0eac985b049c6b3078a56cf83afaa524` | TunerPro Binary Definition Map |
 | `TOYOTA_89663-F0110_2GD.xdf` | **2015–2024** | 11.9 KB | `f12bbe2a5654211915b21ca4857e423a` | TunerPro Binary Definition Map |
+| `Toyota_2GD_FTV_89663-F0284_BitBox_VR_ORI.bin` | **2015–2024** | 1.50 MB | `8218c54fd41534249d9ebc189ed97875` | Factory Binary Firmware Dump |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |

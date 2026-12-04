@@ -4,7 +4,7 @@
 - **Target Platform**: BMW N54 MSD80 MSD81 335I 135I
 - **Directory Path**: `02_CARS/BMW/BMW_N54_MSD80_MSD81_335I_135I`
 - **Model Year Coverage**: 2006–2013
-- **Total Calibration Assets**: 69 verified files
+- **Total Calibration Assets**: 78 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -13,6 +13,13 @@
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
 | `37EIRD05.hex` | **2006–2013** | 616.1 KB | `124467ff87d4d379433fa8be66c2f884` | Intel HEX Calibration Firmware |
+| `37EIRD05.s19` | **2006–2013** | 640.0 KB | `24165d390313c95ebc13228f0b3bd242` | Motorola S-Record Firmware (.s19) |
+| `37IIAFAA.s19` | **2006–2013** | 716.8 KB | `0623f7e7e514ded1157d6cec18665c27` | Motorola S-Record Firmware (.s19) |
+| `37IIAGAA.s19` | **2006–2013** | 716.8 KB | `8f0036a12460c8683bdf18f67b88b0bd` | Motorola S-Record Firmware (.s19) |
+| `37IIAKAA.s19` | **2006–2013** | 716.8 KB | `3e78fcb7a39ff78e763f6a0d9ac82e94` | Motorola S-Record Firmware (.s19) |
+| `37IIALAA.s19` | **2006–2013** | 716.8 KB | `cb4e50c1ace0471d8dfa76562a4dad85` | Motorola S-Record Firmware (.s19) |
+| `37IIAMAA.s19` | **2006–2013** | 716.8 KB | `3d07d77daa02d2464f2349abd828b351` | Motorola S-Record Firmware (.s19) |
+| `37IIANAA.s19` | **2006–2013** | 716.8 KB | `66e52d14afe81b454da1cc68802b6f69` | Motorola S-Record Firmware (.s19) |
 | `568313_D.org.bin` | **2006–2013** | 249.8 KB | `1247ec230b65acc7afa396af3b3f7253` | Factory Binary Firmware Dump |
 | `568317_D.org.bin` | **2006–2013** | 249.8 KB | `c53dc9ded4094ca6e0cc230803d02230` | Factory Binary Firmware Dump |
 | `568319_D.org.bin` | **2006–2013** | 249.8 KB | `6c871dc5f94e586f7b018b2c6fe06e21` | Factory Binary Firmware Dump |
@@ -37,6 +44,7 @@
 | `571581_D.org.bin` | **2006–2013** | 249.8 KB | `6ed8e8ca26b3a157585149faf6ed69aa` | Factory Binary Firmware Dump |
 | `791I200S.a2l` | **2006–2013** | 25.42 MB | `d06c55a3280e269ae8734fc8aed004fc` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `80B37E0E.a2l` | **2006–2013** | 18.51 MB | `55ee25fd2841ba389f9bae9983b0e18f` | ASAM MCD-2 MC / ASAP2 Definition Map |
+| `80B37E0E.s19` | **2006–2013** | 5.60 MB | `2e2d4702125bf259eb8a9af66d5b857f` | Motorola S-Record Firmware (.s19) |
 | `80B37I0E.a2l` | **2006–2013** | 18.50 MB | `be4c6f3c3c8568f26967526f4cf03d7c` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `98G0B.xdf` | **2006–2013** | 550.7 KB | `6d934a28507cc5e06caea7629122c978` | TunerPro Binary Definition Map |
 | `9E60B.xdf` | **2006–2013** | 508.6 KB | `32acaf5a1702393dfc55015cafdb301a` | TunerPro Binary Definition Map |
@@ -78,6 +86,7 @@
 | `INA0S_MapSwitchBase.bin` | **2006–2013** | 2.00 MB | `c2ffb0415b9d01a3d0c321db5bb9738c` | Factory Binary Firmware Dump |
 | `INA0S__sostisoft-defs.xdf` | **2006–2013** | 1.02 MB | `aa502092498ea3bbd42f75a99f544055` | TunerPro Binary Definition Map |
 | `INA0S_original.bin` | **2006–2013** | 2.00 MB | `09c7e7fad5ac497358ba1a85a24141c7` | Factory Binary Firmware Dump |
+| `MHD_ECA_v1.0.1.hex` | **2006–2013** | 14.3 KB | `4f0c7882ad549044e5ae74a2677da6d1` | Intel HEX Calibration Firmware |
 | `MSD 85 335I DAMOS.ols` | **2006–2013** | 6.20 MB | `a878f64c9f70701f83ee39fe37a396de` | WinOLS Project Workspace & Calibration |
 | `MSD80.bin` | **2006–2013** | 2.00 MB | `f8bfb226f4df5994808fe1d548762b08` | Factory Binary Firmware Dump |
 | `WinOLS_1008.bin` | **2006–2013** | 512.0 KB | `c0ee9869a128e7be13eb60bd770429f5` | Factory Binary Firmware Dump |

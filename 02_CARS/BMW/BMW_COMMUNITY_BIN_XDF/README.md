@@ -4,7 +4,7 @@
 - **Target Platform**: BMW COMMUNITY BIN XDF
 - **Directory Path**: `02_CARS/BMW/BMW_COMMUNITY_BIN_XDF`
 - **Model Year Coverage**: 1990–2015
-- **Total Calibration Assets**: 134 verified files
+- **Total Calibration Assets**: 136 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -22,6 +22,7 @@
 | `0261209352_1037383785_flash_ori.bin` | **1990–2015** | 2.00 MB | `4e2eaa894078fcbecb84a571c26def54` | Factory Binary Firmware Dump |
 | `1037351761.bin` | **1990–2015** | 48.0 KB | `095a5a53c8f3efd3b37d42b64e8be733` | Factory Binary Firmware Dump |
 | `29BL802CB.bin` | **1990–2015** | 1.00 MB | `3e774c66386783c82646f7bcad5eceb7` | Factory Binary Firmware Dump |
+| `29f800.bin` | **1990–2015** | 1.00 MB | `ed84e758e8d7ef122ea66a92d6f63c04` | Factory Binary Firmware Dump |
 | `2_287_358_516.bin` | **1990–2015** | 32.0 KB | `f5ddc55505036be4155ab086b8ee85b6` | Factory Binary Firmware Dump |
 | `316i_beeprog.bin` | **1990–2015** | 128.0 KB | `61d17da82aad7e7da47c121817f0017b` | Factory Binary Firmware Dump |
 | `3185610_157.bin` | **1990–2015** | 32.0 KB | `9d3cc67124a0b592da603fc5b65fdb76` | Factory Binary Firmware Dump |
@@ -142,6 +143,7 @@
 | `flash_ori.bin` | **1990–2015** | 2.00 MB | `47c43f38042743e3f5a481b88bf8bbae` | Factory Binary Firmware Dump |
 | `graph_335_D_png.bin` | **1990–2015** | 83.1 KB | `56b359b1317b9389e46e398033e0119d` | Factory Binary Firmware Dump |
 | `m5_412OE.bin` | **1990–2015** | 32.0 KB | `1621cb6b0cd5a89242b594de085fe363` | Factory Binary Firmware Dump |
+| `map_list.kp` | **1990–2015** | 19.5 KB | `62e48e96439b6e8e5e7766ea7bf2fc04` | WinOLS Map Definition Pack (.kp) |
 | `mpc_ori.bin` | **1990–2015** | 516.0 KB | `9090dfbe9114eedaed22a836bb4b03bc` | Factory Binary Firmware Dump |
 | `original_HI_0_281_010_205_AM29F010B.bin` | **1990–2015** | 128.0 KB | `d4c9c43e34087dbe49e9d0c8e612f51e` | Factory Binary Firmware Dump |
 | `original_LO_0_281_010_205_AM29F010B.bin` | **1990–2015** | 128.0 KB | `f4b8b46fbf95961d59bc2ab951c8c9b2` | Factory Binary Firmware Dump |

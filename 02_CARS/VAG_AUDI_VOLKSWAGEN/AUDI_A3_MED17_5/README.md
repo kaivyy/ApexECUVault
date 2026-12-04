@@ -4,7 +4,7 @@
 - **Target Platform**: AUDI A3 MED17 5
 - **Directory Path**: `02_CARS/VAG_AUDI_VOLKSWAGEN/AUDI_A3_MED17_5`
 - **Model Year Coverage**: 2008–2013
-- **Total Calibration Assets**: 2 verified files
+- **Total Calibration Assets**: 4 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -12,6 +12,8 @@
 
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
+| `06J906026AF_4060.sgo` | **2008–2013** | 1.26 MB | `a6f41b2204dd8190ccea7c4617e3e46a` | VAG ODX/SGO Factory Flash Container (.sgo) |
+| `07K906055M_9971.sgo` | **2008–2013** | 1.17 MB | `3c0062947d4a1f1827b256fa41595551` | VAG ODX/SGO Factory Flash Container (.sgo) |
 | `Audi_A3_1.4TFSI_2009_MED17.5_03C906016S.ORI` | **2009** | 2.00 MB | `1944f8367802b83c6f0bad6de3f9f2c9` | Factory Original Firmware Dump (.ori) |
 | `VAG_Bosch_MED17_lowspeed.a2l` | **2008–2013** | 12.2 KB | `36dacfa516105a8be7d68e8287973c20` | ASAM MCD-2 MC / ASAP2 Definition Map |
 

@@ -4,7 +4,7 @@
 - **Target Platform**: BMW MSV70 N52
 - **Directory Path**: `02_CARS/BMW/BMW_MSV70_N52`
 - **Model Year Coverage**: 2005–2011
-- **Total Calibration Assets**: 4 verified files
+- **Total Calibration Assets**: 5 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -12,6 +12,7 @@
 
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
+| `BMW_MSV70_PS79171_0049PP0L921S_fullread.bin` | **2005–2011** | 2.50 MB | `f6e9ccc3947b292b2219b235063f9c0d` | Factory Binary Firmware Dump |
 | `BMW_Siemens_MSV70_9PPL911S_2560K.xdf` | **2005–2011** | 6.21 MB | `db1b07fb16b58303b3f9ee0cd32c1cee` | TunerPro Binary Definition Map |
 | `BMW_Siemens_MSV70_9PPL921S_128K.xdf` | **2005–2011** | 6.22 MB | `c25f13eed68675b2f1d3d026d53ab2f2` | TunerPro Binary Definition Map |
 | `BMW_Siemens_MSV70_9PPL921S_2560K.xdf` | **2005–2011** | 6.22 MB | `f0b73c003f8cb0c450690330eb3d5b82` | TunerPro Binary Definition Map |

@@ -4,7 +4,7 @@
 - **Target Platform**: EDC16 320D 330XD
 - **Directory Path**: `02_CARS/BMW/EDC16_320D_330XD`
 - **Model Year Coverage**: 2003–2010
-- **Total Calibration Assets**: 74 verified files
+- **Total Calibration Assets**: 77 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -29,6 +29,7 @@
 | `6PR01390.A2L` | **2003–2010** | 12.32 MB | `a895e09d918efb21564e276ca176cc2b` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `6ZC1179.A2L` | **2003–2010** | 1.67 MB | `0785a5c7a47f119e332bc111299456e9` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `6m661411.hex` | **2003–2010** | 3.52 MB | `a9c75274ada28b903be3dcc7583877f7` | Intel HEX Calibration Firmware |
+| `725D601B.hex` | **2003–2010** | 352.1 KB | `d7be5cd8246c88863cee6575007fa81b` | Intel HEX Calibration Firmware |
 | `8S9E3383.A2L` | **2003–2010** | 14.64 MB | `acd3e6710065b03c0d0ed536601f5f25` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `B205_115.ori` | **2003–2010** | 2.00 MB | `67240f930acab8195ca40be12e4bc402` | Factory Original Firmware Dump (.ori) |
 | `BMW E60 3.0d M57Top DDE 6.0 __429661.ols` | **2003–2010** | 12.18 MB | `2b15cc5e8a5930517bb454ea78eaadbc` | WinOLS Project Workspace & Calibration |
@@ -68,6 +69,8 @@
 | `BMW_E91_320D_163HP_0281013251_389882.ori` | **2003–2010** | 2.00 MB | `c02fc7a6cb835dc7504d81402100da3e` | Factory Original Firmware Dump (.ori) |
 | `BMW_E91_330d_EDC16C35_0_2810_15130_1037390904.ori` | **2003–2010** | 2.00 MB | `ed64973deaecdb14538024128333e79f` | Factory Original Firmware Dump (.ori) |
 | `BMW_EDC16.hex` | **2003–2010** | 5.91 MB | `0823735c8d30ecdac65e9a4e29dcaa81` | Intel HEX Calibration Firmware |
+| `BMW_EDC16C31_1037361884_1M_Tune.bin` | **2003–2010** | 1.00 MB | `478e2a680c0396b88c3b4b2deca8c631` | Factory Binary Firmware Dump |
+| `BMW_EDC16_MPC555_452K.bin` | **2003–2010** | 452.0 KB | `fd8fcc1ad4f7b2e1f2c5dcee5b57b592` | Factory Binary Firmware Dump |
 | `BMW_X3_2.0D_0281014176_1037805349.ori` | **2003–2010** | 2.00 MB | `5927f55091636a842e5f90d774f65ada` | Factory Original Firmware Dump (.ori) |
 | `BMW_X3_2.0D_110kw_0281014176_383755.ori` | **2003–2010** | 2.00 MB | `be7a32ee5fb9e435e88345fccd8637ca` | Factory Original Firmware Dump (.ori) |
 | `BMW_X3_2.0D_150cv_1037377736_0281013050_original_file_read_whit_mpps.ori` | **2003–2010** | 256.0 KB | `19506c87d2fab42296a9306b2033e3cb` | Factory Original Firmware Dump (.ori) |

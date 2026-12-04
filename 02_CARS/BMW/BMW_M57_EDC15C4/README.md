@@ -4,7 +4,7 @@
 - **Target Platform**: BMW M57 EDC15C4
 - **Directory Path**: `02_CARS/BMW/BMW_M57_EDC15C4`
 - **Model Year Coverage**: 1998–2005
-- **Total Calibration Assets**: 62 verified files
+- **Total Calibration Assets**: 64 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -24,6 +24,7 @@
 | `355409.ori` | **1998–2005** | 32.0 KB | `aad452766c9cb2c47768a635ece02bdb` | Factory Original Firmware Dump (.ori) |
 | `355_406.ori` | **1998–2005** | 32.0 KB | `2a3309f8e9c52fee62037a15d00f7ab8` | Factory Original Firmware Dump (.ori) |
 | `358806.ori` | **1998–2005** | 32.0 KB | `8ac9f18db141eba8363a00b58cb46350` | Factory Original Firmware Dump (.ori) |
+| `4ZB1379.ori` | **1998–2005** | 512.0 KB | `8607124e30c91cc17a760117d9cf8a79` | Factory Original Firmware Dump (.ori) |
 | `520d_0281001445.bin` | **1998–2005** | 256.0 KB | `82ef1493428eea8f5c03713ed354aa7c` | Factory Binary Firmware Dump |
 | `BMW325TD_0281001380_037351202.ori` | **1998–2005** | 64.0 KB | `0ccff3aab12a99b8bcf39335b03aae22` | Factory Original Firmware Dump (.ori) |
 | `BMW325TD_0281001380_037351203.ori` | **1998–2005** | 64.0 KB | `32d05954293f9e6f4547d31d9faba59c` | Factory Original Firmware Dump (.ori) |
@@ -73,6 +74,7 @@
 | `TDS403_294.bin` | **1998–2005** | 64.0 KB | `d6753f34cd25c6878b6e7467e3b712e8` | Factory Binary Firmware Dump |
 | `bmw_0281001445_520112402400_7786887.ori` | **1998–2005** | 256.0 KB | `42e634b5643f3a14d3999e0781b80c15` | Factory Original Firmware Dump (.ori) |
 | `bmw_320d_136_hp_0281001445.bin` | **1998–2005** | 256.0 KB | `f88e3b8ea1e22b58a6cd8f52bbbd41cc` | Factory Binary Firmware Dump |
+| `bmw_e53_30d_184ps.ols` | **1998–2005** | 2.65 MB | `253d28cb3e24583c17a1550bba94efe4` | WinOLS Project Workspace & Calibration |
 | `org_351632.bin` | **1998–2005** | 512.0 KB | `4b845f4a353956d4df6a0391b7cb0c35` | Factory Binary Firmware Dump |
 
 ## 3. Matriks Parameter Kalibrasi Utama

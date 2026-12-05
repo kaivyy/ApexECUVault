@@ -2,7 +2,7 @@
 
 Seluruh file kalibrasi biner firmware **Original / Asli** sepeda motor (Keihin, Shindengen, Denso, Magneti Marelli, Bosch MSE, Delphi, Renesas RL78) dan definisi peta **TunerPro XDF** terverifikasi.
 
-> **Total Sub-Direktori Aktif**: `42` · **Daftar Pasangan Lengkap**: [`DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md) & [`DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md)
+> **Total Sub-Direktori Aktif**: `42` · **Daftar Pasangan Lengkap**: [`DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md) & [`DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md) · **Status ECU/TCU Modern**: [`STATUS_CAKUPAN_ECU_TCU_MODERN.md`](../STATUS_CAKUPAN_ECU_TCU_MODERN.md)
 
 | Merek / Brand | Sub-Kategori Direktori | Rentang Tahun | Total Berkas | Komposisi Aset Terverifikasi |
 | :--- | :--- | :---: | :---: | :--- |

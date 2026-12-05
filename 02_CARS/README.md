@@ -2,7 +2,7 @@
 
 Seluruh file kalibrasi biner firmware **Original / Asli Pabrik** hasil pembacaan hardware fisik (EPROM, Flash, TriCore, AURIX, Renesas, Motorola) yang telah dideduplikasi SHA-256 secara global dan diverifikasi bebas file sintetis.
 
-> **Total Sub-Direktori Aktif**: `187` · **Daftar Pasangan Lengkap**: [`DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md) & [`DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md)
+> **Total Sub-Direktori Aktif**: `187` · **Daftar Pasangan Lengkap**: [`DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md) & [`DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md`](../DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md) · **Status ECU/TCU Modern**: [`STATUS_CAKUPAN_ECU_TCU_MODERN.md`](../STATUS_CAKUPAN_ECU_TCU_MODERN.md)
 
 | Merek / Brand | Sub-Kategori Direktori | Rentang Tahun | Total Berkas | Komposisi Aset Terverifikasi |
 | :--- | :--- | :---: | :---: | :--- |

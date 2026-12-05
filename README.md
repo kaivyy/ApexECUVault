@@ -28,6 +28,7 @@
 * **Master Definition Catalog**: [`DAFTAR_DEFINISI_DAMOS_A2L_KP_OLS_TERVERIFIKASI.md`](DAFTAR_DEFINISI_DAMOS_A2L_KP_OLS_TERVERIFIKASI.md)
 * **Verified BIN & XDF Pairs Matrix**: [`DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md`](DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md)
 * **Verified DAMOS / A2L / .KP / .OLS Pairs Matrix**: [`DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md`](DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md)
+* **Modern ECU & TCU Coverage Matrix (Available vs Missing)**: [`STATUS_CAKUPAN_ECU_TCU_MODERN.md`](STATUS_CAKUPAN_ECU_TCU_MODERN.md)
 * **Category Indexes**: [`02_CARS/README.md`](02_CARS/README.md) · [`01_MOTORCYCLES/README.md`](01_MOTORCYCLES/README.md) · [`00_TOOLS_AND_CHECKSUM_ENGINES/README.md`](00_TOOLS_AND_CHECKSUM_ENGINES/README.md)
 
 ---
@@ -36,7 +37,7 @@
 
 | Asset Category | File Count | Storage Size | Description & Standards |
 | :--- | :---: | :---: | :--- |
-| **📦 Factory Binary Firmware & Dumps** | **7,627** | ~7.82 GB | Raw factory ROMs, Flash, MPC, EEPROM, and TCU dumps (`.bin` 2,907, `.rwd` 2,422, `.ori` 1,651, `.hex` 541, `.s19` 30, `.std` 27, `.tun` 16, `.mod` 12, `.mpc` 6, `.rom` 4, `.bck` 2, `.sgo` 2, `.epr` 2, `.fls` 1, `.e2p` 1, `.ctz` 1, `.pak` 1, `.0pa` 1) |
+| **📦 Factory Binary Firmware & Dumps** | **7,627** | ~7.82 GB | Raw factory ROMs, Flash, MPC, EEPROM, and TCU dumps (`.bin` 2,907, `.rwd` 2,422, `.ori` 1,651, `.hex` 541, `.s19` 30, `.std` 27, `.tun` 16, `.mod` 12, `.mpc` 6, `.rom` 4, `.sgo` 2, `.bck` 2, `.epr` 2, `.pak` 1, `.e2p` 1, `.0pa` 1, `.ctz` 1, `.fls` 1) |
 | **🗺️ TunerPro & Logging Definitions** | **3,042** | ~3.03 GB | 2D/3D calibration tables and ME7Logger maps (`.xdf`, `.ecu`, `.adx`) |
 | **📑 ASAM ASAP2 & WinOLS Definitions** | **1,069** | ~1.04 GB | Industry-standard definitions (`.a2l` 988, `.ols` 45, `.kp` 24, `.dam` 12) |
 | **📋 EcuFlash & RomRaider Definitions** | **1,467** | ~251.8 MB | Open-source XML definitions for Subaru, Mitsubishi, BMW, Nissan, Mazda, and Honda (`.xml`) |

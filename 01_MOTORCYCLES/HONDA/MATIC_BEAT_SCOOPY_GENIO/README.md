@@ -4,7 +4,7 @@
 - **Target Platform**: MATIC BEAT SCOOPY GENIO
 - **Directory Path**: `01_MOTORCYCLES/HONDA/MATIC_BEAT_SCOOPY_GENIO`
 - **Model Year Coverage**: 2000–2024
-- **Total Calibration Assets**: 98 verified files
+- **Total Calibration Assets**: 102 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -86,6 +86,10 @@
 | `HONDA_38770-N1A-D11_Honda_Generic_ECM.xdf` | **2000–2024** | 16.3 KB | `12c473f70ccfcba70fd6a4a6ee5dafd3` | TunerPro Binary Definition Map |
 | `HONDA_38770-NLR-B31_Honda_Generic_ECM.xdf` | **2000–2024** | 16.3 KB | `3c9fa82f5566bce579fa1ac03879a04f` | TunerPro Binary Definition Map |
 | `HONDA_38770-NLS-000_Honda_Generic_ECM.xdf` | **2000–2024** | 16.3 KB | `3094f144129e88c3eea8d71f823bbc60` | TunerPro Binary Definition Map |
+| `HONDA_BEAT_K1A_30400-K1A-N01_256KB_ORI.bin` | **2000–2024** | 256.0 KB | `3302e568cfffa84c36ef463c4a759d88` | Factory Binary Firmware Dump |
+| `HONDA_BEAT_K1A_30400-K1A-N11_256KB_ORI.bin` | **2000–2024** | 256.0 KB | `b98710752a3dba49cb3b938b0f20d6af` | Factory Binary Firmware Dump |
+| `HONDA_BEAT_K1A_30400-K1A-N12_256KB_ORI.bin` | **2000–2024** | 256.0 KB | `d170bbb3c338fb4e7b6a9070d8c9b3a6` | Factory Binary Firmware Dump |
+| `HONDA_BEAT_POP_K61_30400-K61-601_256KB_ORI.bin` | **2000–2024** | 256.0 KB | `eed2644b0e1a54602d02393594c6577d` | Factory Binary Firmware Dump |
 | `HONDA_SCOOPY_I_K16_901_48KB_ORI.bin` | **2000–2024** | 48.0 KB | `762b842e5f4105bea1461f27c80b1c4c` | Factory Binary Firmware Dump |
 | `HONDA_SCOOPY_I_K16_B61_64KB_ORI.bin` | **2000–2024** | 64.0 KB | `54c5c6bd2951704720af9a8eedc84fd4` | Factory Binary Firmware Dump |
 | `HONDA_SCOOPY_I_K16_H01_48KB_ORI.bin` | **2000–2024** | 48.0 KB | `20bff8176d6dd0a0453ce5b6abbabc1b` | Factory Binary Firmware Dump |

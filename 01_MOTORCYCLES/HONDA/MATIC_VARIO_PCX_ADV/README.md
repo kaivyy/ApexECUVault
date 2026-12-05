@@ -4,7 +4,7 @@
 - **Target Platform**: MATIC VARIO PCX ADV
 - **Directory Path**: `01_MOTORCYCLES/HONDA/MATIC_VARIO_PCX_ADV`
 - **Model Year Coverage**: 2000–2024
-- **Total Calibration Assets**: 34 verified files
+- **Total Calibration Assets**: 37 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -46,6 +46,9 @@
 | `HONDA_38770-MKH-D23_X-ADV_750___Forza_750___NC750X_(2017-2024).xdf` | **2017–2024** | 16.3 KB | `a48bf22696ab71ff4fb65d1921b64244` | TunerPro Binary Definition Map |
 | `HONDA_38770-MKH-D42_X-ADV_750___Forza_750___NC750X_(2017-2024).xdf` | **2017–2024** | 16.3 KB | `4f82f575b534ad930d52de37b9d2da43` | TunerPro Binary Definition Map |
 | `HONDA_CLICK_VARIO_110_KVB_S53_48KB_ORI.bin` | **2000–2024** | 48.0 KB | `47995583b4f9ea7c6d5c8052a8839c9e` | Factory Binary Firmware Dump |
+| `HONDA_PCX150_30400-K97G-N01_384KB_ORI.bin` | **2000–2024** | 384.0 KB | `58a174dea9f7980b4025d60dc03af71e` | Factory Binary Firmware Dump |
+| `HONDA_PCX150_30400-K97G-N31_384KB_ORI.bin` | **2000–2024** | 384.0 KB | `5215fec0e7ee8e5875bf402e11a04784` | Factory Binary Firmware Dump |
+| `HONDA_VARIO125_30400-K60R-B71_384KB_ORI.bin` | **2000–2024** | 384.0 KB | `adf476ba9c89765108e3542399829453` | Factory Binary Firmware Dump |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |

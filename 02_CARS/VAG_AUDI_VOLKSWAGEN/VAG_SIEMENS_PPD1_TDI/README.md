@@ -4,7 +4,7 @@
 - **Target Platform**: VAG SIEMENS PPD1 TDI
 - **Directory Path**: `02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_SIEMENS_PPD1_TDI`
 - **Model Year Coverage**: 2005–2010
-- **Total Calibration Assets**: 15 verified files
+- **Total Calibration Assets**: 22 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -26,6 +26,13 @@
 | `VW_Passat_2.0TDI_PPD1_1.ori` | **2005–2010** | 2.00 MB | `ddde058a7198ed0e3b4cae72d164b4a3` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2.0TDI_PPD1_2_c6d3bb.ori` | **2005–2010** | 2.00 MB | `6762069d958bd729b9b0ea23d3bcb9fe` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2.0TDI_PPD1_5_4aeca0.ori` | **2005–2010** | 2.00 MB | `9fd5aaa3ff0e2ecad39ea7d99a459650` | Factory Original Firmware Dump (.ori) |
+| `VW_Passat_B6_PPD1.2_Passat_2.0_TDI_170_Stage1_DPF_Safe_EGR.bin` | **2005–2010** | 2.00 MB | `27299895ace24d7b56427d1367f1309f` | Factory Binary Firmware Dump |
+| `VW_Passat_B6_PPD1.2_Passat_2.0_TDI_170_Stage1_EGR_LC_Popcorn.bin` | **2005–2010** | 2.00 MB | `7dd9e3cdbb4c965a9b345262122c1a13` | Factory Binary Firmware Dump |
+| `VW_Passat_B6_PPD1.2_Passat_2.0_TDI_170_Stage1_Plus_DPF_EGR_Off_LC_Popcorn.bin` | **2005–2010** | 2.00 MB | `a4d2f86b3419543f62034fe9480ea65d` | Factory Binary Firmware Dump |
+| `VW_Passat_B6_PPD1.2_Passat_2.0_TDI_170_Stock_ORI.bin` | **2005–2010** | 2.00 MB | `53258f520c97eda0441c4918eedd2141` | Factory Binary Firmware Dump |
+| `VW_Passat_B6_PPD1.2_SN09503B.a2l` | **2005–2010** | 5.89 MB | `8dfe407605ecf0f1d409a90e8d8544fd` | ASAM MCD-2 MC / ASAP2 Definition Map |
+| `VW_Passat_B6_PPD1.2_VAG_2.0_TDI_Siemens.ols` | **2005–2010** | 2.10 MB | `39f4d771f1cc95abe33e3e673148bdbe` | WinOLS Project Workspace & Calibration |
+| `VW_Passat_B6_PPD1.2_sn09103b.a2l` | **2005–2010** | 5.78 MB | `0f6e6e65c70463fcf3beb7f8fcc2f2ca` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `VW_Touran_2.0TDI_PPD1_2_1d573d.ori` | **2005–2010** | 2.00 MB | `afb9c9d820efb2b0b320d5738480ec71` | Factory Original Firmware Dump (.ori) |
 
 ## 3. Matriks Parameter Kalibrasi Utama

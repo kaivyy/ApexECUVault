@@ -2,12 +2,12 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-100%25%20Authentic%20Verified-success?style=for-the-badge&logo=shield" alt="Status" />
-  <img src="https://img.shields.io/badge/Binary%20Dumps-7,634%20Files-blue?style=for-the-badge&logo=microchip" alt="BIN Dumps" />
-  <img src="https://img.shields.io/badge/TunerPro%20XDF-3,044%20Maps-orange?style=for-the-badge&logo=gauge" alt="TunerPro XDFs" />
-  <img src="https://img.shields.io/badge/A2L%20%2F%20KP%20%2F%20OLS-1,069%20Defs-red?style=for-the-badge&logo=code" alt="Pro Definitions" />
-  <img src="https://img.shields.io/badge/EcuFlash%20XML-1,457%20Defs-green?style=for-the-badge&logo=xml" alt="EcuFlash XML" />
-  <img src="https://img.shields.io/badge/Total%20Assets-13,204%20Files-purple?style=for-the-badge&logo=database" alt="Total Assets" />
-  <img src="https://img.shields.io/badge/Dossiers-246%20READMEs%20(100%25)-teal?style=for-the-badge&logo=readme" alt="README Coverage" />
+  <img src="https://img.shields.io/badge/Binary%20Dumps-7,648%20Files-blue?style=for-the-badge&logo=microchip" alt="BIN Dumps" />
+  <img src="https://img.shields.io/badge/TunerPro%20XDF-3,045%20Maps-orange?style=for-the-badge&logo=gauge" alt="TunerPro XDFs" />
+  <img src="https://img.shields.io/badge/A2L%20%2F%20KP%20%2F%20OLS-1,073%20Defs-red?style=for-the-badge&logo=code" alt="Pro Definitions" />
+  <img src="https://img.shields.io/badge/EcuFlash%20XML-2,091%20Defs-green?style=for-the-badge&logo=xml" alt="EcuFlash XML" />
+  <img src="https://img.shields.io/badge/Total%20Assets-13,857%20Files-purple?style=for-the-badge&logo=database" alt="Total Assets" />
+  <img src="https://img.shields.io/badge/Dossiers-292%20READMEs%20(100%25)-teal?style=for-the-badge&logo=readme" alt="README Coverage" />
 </p>
 
 <p align="center">
@@ -37,11 +37,11 @@
 
 | Asset Category | File Count | Storage Size | Description & Standards |
 | :--- | :---: | :---: | :--- |
-| **📦 Factory Binary Firmware & Dumps** | **7,634** | ~7.82 GB | Raw factory ROMs, Flash, MPC, EEPROM, and TCU dumps (`.bin` 2,914, `.rwd` 2,422, `.ori` 1,651, `.hex` 541, `.s19` 30, `.std` 27, `.tun` 16, `.mod` 12, `.mpc` 6, `.rom` 4, `.sgo` 2, `.bck` 2, `.epr` 2, `.pak` 1, `.0pa` 1, `.e2p` 1, `.ctz` 1, `.fls` 1) |
-| **🗺️ TunerPro & Logging Definitions** | **3,044** | ~3.03 GB | 2D/3D calibration tables and ME7Logger maps (`.xdf`, `.ecu`, `.adx`) |
-| **📑 ASAM ASAP2 & WinOLS Definitions** | **1,069** | ~1.04 GB | Industry-standard definitions (`.a2l` 988, `.ols` 45, `.kp` 24, `.dam` 12) |
-| **📋 EcuFlash & RomRaider Definitions** | **1,457** | ~251.7 MB | Open-source XML definitions for Subaru, Mitsubishi, BMW, Nissan, Mazda, and Honda (`.xml`) |
-| **TOTAL MANAGED CALIBRATION ASSETS** | **13,204** | **~12.14 GB** | **100% Genuine Physical Files • 246 Dossiers • 0 Phantoms • 0 Unregistered Assets** |
+| **📦 Factory Binary Firmware & Dumps** | **7,648** | ~7.84 GB | Raw factory ROMs, Flash, MPC, EEPROM, and TCU dumps (`.bin` 2,928, `.rwd` 2,422, `.ori` 1,651, `.hex` 541, `.s19` 30, `.std` 27, `.tun` 16, `.mod` 12, `.mpc` 6, `.rom` 4, `.sgo` 2, `.bck` 2, `.epr` 2, `.e2p` 1, `.ctz` 1, `.0pa` 1, `.fls` 1, `.pak` 1) |
+| **🗺️ TunerPro & Logging Definitions** | **3,045** | ~3.04 GB | 2D/3D calibration tables and ME7Logger maps (`.xdf`, `.ecu`, `.adx`) |
+| **📑 ASAM ASAP2 & WinOLS Definitions** | **1,073** | ~1.06 GB | Industry-standard definitions (`.a2l` 990, `.ols` 46, `.kp` 25, `.dam` 12) |
+| **📋 EcuFlash & RomRaider Definitions** | **2,091** | ~265.4 MB | Open-source XML definitions for Subaru, Mitsubishi, BMW, Nissan, Mazda, and Honda (`.xml`) |
+| **TOTAL MANAGED CALIBRATION ASSETS** | **13,857** | **~12.19 GB** | **100% Genuine Physical Files • 292 Dossiers • 0 Phantoms • 0 Unregistered Assets** |
 
 ---
 
@@ -65,7 +65,7 @@
 * **BMW E60 M5 MSS65 V10 & MSS60 V8** ([`02_CARS/BMW/M_POWER_MSS65_M5_V10`](02_CARS/BMW/M_POWER_MSS65_M5_V10)) — `2005–2013` · **21 files** (18 Firmware + 1 XDF/ECU + 2 A2L/KP/DAM/OLS)
 * **BMW ZF 6HP / 8HP TCU & GS20** ([`02_CARS/BMW/BMW_ZF_8HP_TRANSMISSION_TCU`](02_CARS/BMW/BMW_ZF_8HP_TRANSMISSION_TCU)) — `2002–2020` · **1 files** (1 XDF/ECU)
 * **Renault / Nissan / Dacia EDC17C84** ([`02_CARS/EUROPEAN_OTHER/RENAULT_NISSAN_DACIA_EDC17C84`](02_CARS/EUROPEAN_OTHER/RENAULT_NISSAN_DACIA_EDC17C84)) — `2015–2022` · **3 files** (3 Firmware)
-* **PSA Peugeot / Citroen EDC15 / EDC16C34** ([`02_CARS/EUROPEAN_OTHER/PSA_PEUGEOT_CITROEN_HDI_EDC15_EDC16`](02_CARS/EUROPEAN_OTHER/PSA_PEUGEOT_CITROEN_HDI_EDC15_EDC16)) — `1999–2012` · **262 files** (260 Firmware + 2 A2L/KP/DAM/OLS)
+* **PSA Peugeot / Citroen EDC15 / EDC16C34** ([`02_CARS/EUROPEAN_OTHER/PSA_PEUGEOT_CITROEN_HDI_EDC15_EDC16`](02_CARS/EUROPEAN_OTHER/PSA_PEUGEOT_CITROEN_HDI_EDC15_EDC16)) — `1999–2012` · **266 files** (264 Firmware + 2 A2L/KP/DAM/OLS)
 * **Hyundai / Kia SIM2K-250 / SIM2K-260** ([`02_CARS/HYUNDAI_KIA/SIM2K_250_260_HYUNDAI_KIA_N_PERFORMANCE`](02_CARS/HYUNDAI_KIA/SIM2K_250_260_HYUNDAI_KIA_N_PERFORMANCE)) — `2019–2024` · **17 files** (9 Firmware + 8 XDF/ECU)
 * **GM LS V8 P01/P59 & Gen4/Gen5 E38/E67/E92** ([`02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO`](02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO)) — `1999–2020` · **46 files** (10 Firmware + 36 XDF/ECU)
 * **ASEAN Toyota Denso 2KD / 1NR / 1NZ / 1GR** ([`02_CARS/TOYOTA_DAIHATSU/INNOVA_FORTUNER_HILUX_DIESEL_2KD`](02_CARS/TOYOTA_DAIHATSU/INNOVA_FORTUNER_HILUX_DIESEL_2KD)) — `2004–2021` · **10 files** (6 Firmware + 4 XDF/ECU)

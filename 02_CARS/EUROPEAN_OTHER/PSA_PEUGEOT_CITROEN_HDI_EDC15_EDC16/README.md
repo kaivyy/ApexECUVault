@@ -4,7 +4,7 @@
 - **Target Platform**: PSA PEUGEOT CITROEN HDI EDC15 EDC16
 - **Directory Path**: `02_CARS/EUROPEAN_OTHER/PSA_PEUGEOT_CITROEN_HDI_EDC15_EDC16`
 - **Model Year Coverage**: 1999–2012
-- **Total Calibration Assets**: 262 verified files
+- **Total Calibration Assets**: 266 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -126,8 +126,12 @@
 | `PSA_EDC16C34_9663944680_1037383736.bin` | **1999–2012** | 2.00 MB | `f733c7bc5d4b1fc0092976874c21d08e` | Factory Binary Firmware Dump |
 | `PSA_EDC16C34_9663944680_1037383736_ORI.bin` | **1999–2012** | 2.00 MB | `65fe7a1088fa7b70e42b07d916f9863c` | Factory Binary Firmware Dump |
 | `PSA_EDC16C34_9663944680_Stage1_185hp_410Nm.bin` | **1999–2012** | 2.00 MB | `6aecc2defc4b98a52840667c4d17a73c` | Factory Binary Firmware Dump |
+| `PSA_EDC16C34_9663944680_stage2.bin` | **1999–2012** | 2.00 MB | `155130df43a84eb211d842882b6d1f02` | Factory Binary Firmware Dump |
+| `PSA_EDC16C34_9663944680_stage2B.bin` | **1999–2012** | 2.00 MB | `b4edc7c191d6fb654a35f7b845c0aa42` | Factory Binary Firmware Dump |
 | `PSA_EDC16C34_9663944680_sw1037383736.a2l` | **1999–2012** | 78.5 KB | `f5217d202fe6bd2038bc97df6ca6cdc0` | ASAM MCD-2 MC / ASAP2 Definition Map |
 | `PSA_Peugeot_Citroen_EDC16C34_damos.a2l` | **1999–2012** | 7.30 MB | `097d09bca4f30ac73532064016a146a8` | ASAM MCD-2 MC / ASAP2 Definition Map |
+| `PSA_Xantia_EDC15C2_edc_2nde_20kmh.bin` | **1999–2012** | 512.0 KB | `6582ebb0d628dc959156fa239162a5c7` | Factory Binary Firmware Dump |
+| `PSA_Xantia_EDC15C2_recon_partielle.bin` | **1999–2012** | 512.0 KB | `346d3307d226f1de8dda43cbaa380d8f` | Factory Binary Firmware Dump |
 | `Pegeot_407_1.ori` | **1999–2012** | 1.00 MB | `3896b3306d6cd4896eae61c5e7d3d8fe` | Factory Original Firmware Dump (.ori) |
 | `Peugeot307-5WS40020G-T-9644895180-9641849280.bin` | **1999–2012** | 512.0 KB | `d5c350368590aa258c485613553a792d` | Factory Binary Firmware Dump |
 | `Peugeot_106_1.ori` | **1999–2012** | 32.0 KB | `bad93638858d23914d56a4f436cc05d1` | Factory Original Firmware Dump (.ori) |

@@ -4,7 +4,7 @@
 - **Target Platform**: BMW E46 M3 MSS54 MSS54HP
 - **Directory Path**: `02_CARS/BMW/BMW_E46_M3_MSS54_MSS54HP`
 - **Model Year Coverage**: 2000–2006
-- **Total Calibration Assets**: 189 verified files
+- **Total Calibration Assets**: 193 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -141,6 +141,9 @@
 | `XDFoutA2LV3_hw0901_V3_Complete_a766dc.xdf` | **2000–2006** | 2.73 MB | `dbca7f43caaec9511ba7b35d682b28c2` | TunerPro Binary Definition Map |
 | `XDFoutBFMV3_hw0901_V3_Complete.xdf` | **2000–2006** | 2.75 MB | `12a4c1084c4cde4e3f67924545398469` | TunerPro Binary Definition Map |
 | `XDFoutBFMV3_hw0901_V3_Complete_fd3d68.xdf` | **2000–2006** | 2.75 MB | `4ebd6ba8ccc90163665e3845bb1c97a9` | TunerPro Binary Definition Map |
+| `ZB7837328_CSL_cams_non_hp_baro_and_DTC151.bin` | **2000–2006** | 1.00 MB | `797355de18d8e738594846fa67dc4f66` | Factory Binary Firmware Dump |
+| `ZB7837328_stock_M3_cams.bin` | **2000–2006** | 1.00 MB | `a5fc3ba3c94f3476cbf77d906b294171` | Factory Binary Firmware Dump |
+| `ZB7837328_stock_M3_cams_non_hp_baro_and_DTC151.bin` | **2000–2006** | 1.00 MB | `bb5f9ef9aa3583f6e6d8041b3cab0bff` | Factory Binary Firmware Dump |
 | `bm3_8_584_ORI_412-ori.ori` | **2000–2006** | 128.0 KB | `77de93ac6eeb7026f426f91a8ce23678` | Factory Original Firmware Dump (.ori) |
 | `csl-0401-community-patch-v1.partial.bin` | **2000–2006** | 64.0 KB | `ae662ac9f8df136cb37b3b900f8f4838` | Factory Binary Firmware Dump |
 | `hw0301_V4_Basic.xdf` | **2000–2006** | 733.4 KB | `d3cc4f3bb57474d2220131fb3d40a904` | TunerPro Binary Definition Map |
@@ -194,6 +197,7 @@
 | `hw2701_V4_Basic_a3e2b4.xdf` | **2000–2006** | 736.9 KB | `2aab5e40809d4bd57c047eb4696ad1e1` | TunerPro Binary Definition Map |
 | `hw2701_V4_Complete.xdf` | **2000–2006** | 2.80 MB | `cc4ba43d193dee65409f8ff146740b2f` | TunerPro Binary Definition Map |
 | `hw2701_V4_Complete__sostisoft-defs.xdf` | **2000–2006** | 2.76 MB | `35d1d3694b489ff23643c22f0f07533e` | TunerPro Binary Definition Map |
+| `hw2701_V4_Complete_be689a.xdf` | **2000–2006** | 2.50 MB | `77d3b7a380020b2c1b0fa8b584765380` | TunerPro Binary Definition Map |
 | `hw2801_V4_Basic.xdf` | **2000–2006** | 736.5 KB | `830b7ab85163f7eb3216c7143e688d75` | TunerPro Binary Definition Map |
 | `hw2801_V4_Basic_41e104.xdf` | **2000–2006** | 736.6 KB | `82c461efc48f9a463b2208f68bed0ca0` | TunerPro Binary Definition Map |
 | `hw2801_V4_Complete.xdf` | **2000–2006** | 2.80 MB | `df16408962a5e074788850218d12224f` | TunerPro Binary Definition Map |

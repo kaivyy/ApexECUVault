@@ -4,7 +4,7 @@
 - **Target Platform**: PASSAT 1 9TDI EDC16U34 WINOLS
 - **Directory Path**: `02_CARS/VAG_AUDI_VOLKSWAGEN/PASSAT_1_9TDI_EDC16U34_WINOLS`
 - **Model Year Coverage**: 2005–2010
-- **Total Calibration Assets**: 2 verified files
+- **Total Calibration Assets**: 4 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -13,6 +13,8 @@
 | Filename | Tahun / Model Year | Size | MD5 Checksum | Type / Target Platform |
 | :--- | :---: | :---: | :---: | :--- |
 | `PassatMaps.kp` | **2005–2010** | 393.8 KB | `d600f854fc3218bc0fb458fde2ce40b2` | WinOLS Map Definition Pack (.kp) |
+| `VAG_EDC16U34_03G906021KH_MultiMap_v2.1.0.bin` | **2005–2010** | 2.00 MB | `46ff834680a1675d4cbc4c14ba413629` | Factory Binary Firmware Dump |
+| `VAG_EDC16U34_03G906021KH_MultiMap_v2.1.0_INERT.bin` | **2005–2010** | 2.00 MB | `00e77b2cebfe3d2a4df7b67f2ffa5ac2` | Factory Binary Firmware Dump |
 | `VW PASSAT 1.9 PD EDC16U34.ols` | **2005–2010** | 6.95 MB | `d19df2b46af28762014df77f9ddef688` | WinOLS Project Workspace & Calibration |
 
 ## 3. Matriks Parameter Kalibrasi Utama

@@ -4,7 +4,7 @@
 - **Target Platform**: BMW F SERIES N55 S55 N13 MEVD17
 - **Directory Path**: `02_CARS/BMW/BMW_F_SERIES_N55_S55_N13_MEVD17`
 - **Model Year Coverage**: 2011–2020
-- **Total Calibration Assets**: 49 verified files
+- **Total Calibration Assets**: 51 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -61,6 +61,8 @@
 | `00005BA8135A01_MapSwitchBase.bin` | **2011–2020** | 4.00 MB | `3401426fa2c085eac040c4d80ae678dc` | Factory Binary Firmware Dump |
 | `00005BA8135A01_original.bin` | **2011–2020** | 4.00 MB | `28c681bd80da47f4fe54508af611d83f` | Factory Binary Firmware Dump |
 | `BMW M4 F82.ols` | **2011–2020** | 33.46 MB | `afdf8f3d79d395b2960bda24d1b596a0` | WinOLS Project Workspace & Calibration |
+| `BMW_MEVD1725_531049.kp` | **2011–2020** | 98.7 KB | `f205861920dff1f7bea0bd09a3538985` | WinOLS Map Definition Pack (.kp) |
+| `BMW_MEVD1725_531049_ORI.bin` | **2011–2020** | 4.00 MB | `712cf62822e67b5b554f8a4f7174bc47` | Factory Binary Firmware Dump |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |

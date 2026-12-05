@@ -1,6 +1,6 @@
 # 📋 Status Cakupan ECU & TCU Modern (`ApexECUVault`)
 
-> **Status Verifikasi**: 100% Diaudit Langsung terhadap Berkas Fisik di Disk (`13.204` berkas terkelola · `246` dossier · **Zero Synthetic**)
+> **Status Verifikasi**: 100% Diaudit Langsung terhadap Berkas Fisik di Disk (`15.085` berkas terkelola · `301` dossier · **Zero Synthetic**)
 > **Indeks Katalog**: [`README.md`](README.md) · [`DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md`](DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md) · [`DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md`](DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md)
 
 Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM ADA (`❌ BELUM ADA`)** secara transparan untuk daftar arsitektur ECU/TCU Bosch, Siemens/Continental, Temic, Denso, Delphi, Kefico, dan ACDelco.
@@ -14,12 +14,12 @@ Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM AD
 | **1A. Bosch Legacy / Motronic & MSA15** | 4 | **4 / 4** (`100%`) | 0 |
 | **1B. Bosch EDC15 & EDG15 (Diesel)** | 11 keluarga (20 entri) | **4 keluarga** (`EDC15C2`, `EDC15C4`, `EDC15C7`, `EDC15P`) | 7 keluarga (`EDC15C3/C5/C6/C9/C11/M`, `EDG15C5`) |
 | **1C. Bosch EDC16 (Diesel)** | 13 keluarga (21 entri) | **10 keluarga** (`C9/C31/C34/C35/C39/CP34/CP35/U1/U31/U34`) | 3 keluarga (`EDC16C2`, `EDC16CP31`, `EDC16CP36`) |
-| **1D. Bosch EDC17 (Diesel)** | 35 keluarga (41 entri) | **7 keluarga** (`C19/C46/C57/CP02/CP04/CP09/CP14`) + bonus `C84` | 28 keluarga |
+| **1D. Bosch EDC17 (Diesel)** | 35 keluarga (41 entri) | **8 keluarga** (`C08/C19/C46/C57/CP02/CP04/CP09/CP14`) + bonus `C84`, `CV44/CV54` | 27 keluarga |
 | **1E. Bosch MD1 & Toyota Gen 4 (Diesel)** | 15 keluarga (27 entri) | **1 keluarga** (`MD1CP004`) | 14 keluarga + Toyota `Gen 4 Diesel` |
 | **1F. Bosch MG1 (Petrol)** | 10 keluarga | **4 keluarga** (`MG1CS003/024/049/201`) + bonus `MG1CS002` | 6 keluarga (`MG1CP*`, `MG1CS100/701`) |
-| **1G. Bosch TCU** | 8 keluarga (10 entri) | **2 keluarga** (`AL551`, `ZF 8HP`) | 6 keluarga (`AL450/552/651`, `DQ380/381/500`) |
+| **1G. Bosch TCU** | 8 keluarga (10 entri) | **3 keluarga** (`AL551`, `DQ500`, `ZF 8HP`) | 5 keluarga (`AL450/552/651`, `DQ380/381`) |
 | **2. Siemens / Continental** | 9 keluarga (11 entri) | **6 keluarga** (`MS43`, `MSD80/81/85`, `MSS70`, `MSV70/80`, `PCR 2.1`, `PPD 1.x`) | 0 keluarga (semua keluarga utama terwakili) |
-| **3. Temic TCU** | 5 keluarga | **1 keluarga** (`DQ250`) + bonus `DQ400E` | 4 keluarga (`DL382`, `DL501`, `DQ200`, `DQ500`) |
+| **3. Temic TCU** | 5 keluarga | **4 keluarga** (`DQ200`, `DQ250`, `DQ500`, `DL501`) + bonus `DQ400E` | 1 keluarga (`DL382`) |
 | **4. Denso (Toyota / Volvo)** | 4 entri | **0 dari daftar** *(tersedia 1GD/2GD XDF & 2GD `89663-F0284` ORI + 2KD)* | `Gen 2/3 Diesel`, `Volvo VEA Gen 2` |
 | **5. Delphi** | 2 entri | **0 dari daftar** *(tersedia Captiva `DCM3.7`)* | `DCM 3.5`, `DCM 6.2V` |
 | **6. Kefico** | 2 entri | **0 dari daftar** *(tersedia `SIM2K-250`)* | `SIM2K-510` (Hyundai/Kia Diesel) |
@@ -73,15 +73,17 @@ Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM AD
 ### D. EDC17 — Diesel (35 Keluarga)
 | Tipe ECU | Merek Target | Status | Firmware | Mappack / Definisi | Direktori Vault / Catatan |
 | :--- | :--- | :---: | :---: | :---: | :--- |
+| **EDC17C08** | Hyundai, Kia | ✅ **ADA** | 15 `.bin` | — | [`02_CARS/HYUNDAI_KIA/HYUNDAI_KIA_EDC17C08_CRDI`](02_CARS/HYUNDAI_KIA/HYUNDAI_KIA_EDC17C08_CRDI) |
 | **EDC17C19** | Opel / Vauxhall | ✅ **ADA** | 1 `.ori` | — | [`02_CARS/EUROPEAN_OTHER/OPEL_VAUXHALL_BOSCH_EDC16_ME7_DELCO`](02_CARS/EUROPEAN_OTHER/OPEL_VAUXHALL_BOSCH_EDC16_ME7_DELCO) |
 | **EDC17C46** | VAG | ✅ **ADA** | 1 `.bin` | — | [`02_CARS/VAG_AUDI_VOLKSWAGEN/VW_EDC17C46_20TDI`](02_CARS/VAG_AUDI_VOLKSWAGEN/VW_EDC17C46_20TDI) |
-| **EDC17C57** | Hyundai, Kia | ✅ **ADA** | — | 1 `.xdf` | [`02_CARS/HYUNDAI_KIA/SANTA_FE_TUCSON_2_2_CRDI`](02_CARS/HYUNDAI_KIA/SANTA_FE_TUCSON_2_2_CRDI) |
+| **EDC17C57** | Hyundai, Kia | ✅ **ADA** | 40 `.bin` | 1 `.xdf` | [`02_CARS/HYUNDAI_KIA/SANTA_FE_TUCSON_2_2_CRDI`](02_CARS/HYUNDAI_KIA/SANTA_FE_TUCSON_2_2_CRDI) |
 | **EDC17CP02** | BMW | ✅ **ADA** | 8 | 12 (`.a2l`) | [`02_CARS/BMW/EDC17_CP02_CP09_330D_530D_X5D`](02_CARS/BMW/EDC17_CP02_CP09_330D_530D_X5D) |
 | **EDC17CP04** | VAG | ✅ **ADA** | 1 `.ori` | — | [`02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TDI_EDC15_EDC16_ORIGINAL_BINS`](02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TDI_EDC15_EDC16_ORIGINAL_BINS) |
 | **EDC17CP09** | BMW | ✅ **ADA** | 1 | 11 (`.a2l`, `.ols`, `.xdf`) | [`02_CARS/BMW/EDC17_CP02_CP09_330D_530D_X5D`](02_CARS/BMW/EDC17_CP02_CP09_330D_530D_X5D) |
-| **EDC17CP14** | VAG, Hyundai, Kia | ✅ **ADA** | 22 | — | [`02_CARS/VAG_AUDI_VOLKSWAGEN/BOSCH_EDC17CP14_2_0TDI`](02_CARS/VAG_AUDI_VOLKSWAGEN/BOSCH_EDC17CP14_2_0TDI) · [`VAG_TDI_EDC15_EDC16_ORIGINAL_BINS`](02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TDI_EDC15_EDC16_ORIGINAL_BINS) |
+| **EDC17CP14** | VAG, Hyundai, Kia | ✅ **ADA** | 80 (22 VAG + 58 H/K) | — | [`02_CARS/VAG_AUDI_VOLKSWAGEN/BOSCH_EDC17CP14_2_0TDI`](02_CARS/VAG_AUDI_VOLKSWAGEN/BOSCH_EDC17CP14_2_0TDI) · [`HYUNDAI_KIA_EDC17CP14_CRDI`](02_CARS/HYUNDAI_KIA/HYUNDAI_KIA_EDC17CP14_CRDI) |
 | **EDC17C84** *(Bonus)* | Renault, Nissan, Dacia | ✅ **ADA** | 3 | — | [`02_CARS/EUROPEAN_OTHER/RENAULT_NISSAN_DACIA_EDC17C84`](02_CARS/EUROPEAN_OTHER/RENAULT_NISSAN_DACIA_EDC17C84) |
-| **Lainnya (28 tipe)** | BMW/VAG/Fiat/Honda/Hyundai/Kia/MB/Volvo/FCA | ❌ **BELUM ADA** | — | — | `EDC17C06`, `C08`, `C18`, `C41`, `C49`, `C50`, `C54`, `C56`, `C58`, `C59`, `C64`, `C69`, `C74`, `C79`, `CP06`, `CP16`, `CP20`, `CP22`, `CP24`, `CP44`, `CP45`, `CP46`, `CP48`, `CP52`, `CP54`, `CP57`, `U01`, `U05` |
+| **EDC17CV44/CV54** *(Bonus)* | GAZ / Commercial Diesel | ✅ **ADA** | 55 `.bin` | — | [`02_CARS/EUROPEAN_OTHER/BOSCH_EDC17CV44_CV54`](02_CARS/EUROPEAN_OTHER/BOSCH_EDC17CV44_CV54) |
+| **Lainnya (27 tipe)** | BMW/VAG/Fiat/Honda/MB/Volvo/FCA | ❌ **BELUM ADA** | — | — | `EDC17C06`, `C18`, `C41`, `C49`, `C50`, `C54`, `C56`, `C58`, `C59`, `C64`, `C69`, `C74`, `C79`, `CP06`, `CP16`, `CP20`, `CP22`, `CP24`, `CP44`, `CP45`, `CP46`, `CP48`, `CP52`, `CP54`, `CP57`, `U01`, `U05` |
 
 ### E. MD1 & Toyota Gen 4 — Diesel (15 Keluarga)
 | Tipe ECU | Merek Target | Status | Firmware | Mappack / Definisi | Direktori Vault / Catatan |
@@ -104,8 +106,9 @@ Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM AD
 | Tipe TCU | Merek Target | Status | Firmware | Mappack / Definisi | Direktori Vault / Catatan |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **AL551** | VAG | ✅ **ADA** | — | 1 `.a2l` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/BOSCH_AL551_ZF8HP_TCU`](02_CARS/VAG_AUDI_VOLKSWAGEN/BOSCH_AL551_ZF8HP_TCU) |
-| **ZF 8HP (Gen 1/2/3)** | BMW | ✅ **ADA** | — | `.xdf` (`8hpe`) | [`02_CARS/BMW/BMW_ZF_8HP_TRANSMISSION_TCU`](02_CARS/BMW/BMW_ZF_8HP_TRANSMISSION_TCU) *(+ ZF 6HP di [`BMW_ZF_6HP_TRANSMISSION_TCU`](02_CARS/BMW/BMW_ZF_6HP_TRANSMISSION_TCU))* |
-| **Lainnya (6 tipe)** | VAG | ❌ **BELUM ADA** | — | — | `AL450`, `AL552`, `AL651`, `DQ380`, `DQ381`, `DQ500` |
+| **DQ500** | VAG | ✅ **ADA** | `.bin` (`0BH`/`0DL` MQB) | — | [`02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TEMIC_DQ250_DSG_TCU`](02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TEMIC_DQ250_DSG_TCU) |
+| **ZF 8HP (Gen 1/2/3)** | BMW / Dodge | ✅ **ADA** | 20 `.bin` (18 BMW `0a81` + 2 Dodge 8HP70) | `.xdf` (`8hpe`) | [`02_CARS/BMW/BMW_ZF_8HP_TRANSMISSION_TCU`](02_CARS/BMW/BMW_ZF_8HP_TRANSMISSION_TCU) *(+ ZF 6HP di [`BMW_ZF_6HP_TRANSMISSION_TCU`](02_CARS/BMW/BMW_ZF_6HP_TRANSMISSION_TCU))* |
+| **Lainnya (5 tipe)** | VAG | ❌ **BELUM ADA** | — | — | `AL450`, `AL552`, `AL651`, `DQ380`, `DQ381` |
 
 ---
 
@@ -128,9 +131,9 @@ Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM AD
 ## 3. Temic — TCU (5 Entri + Bonus)
 | Tipe TCU | Merek Target | Status | Firmware | Mappack / Definisi | Direktori Vault / Catatan |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **DQ250** | VAG DSG | ✅ **ADA** | — | 4 (`.xdf`, `.xml`) | [`02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TEMIC_DQ250_DSG_TCU`](02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TEMIC_DQ250_DSG_TCU) |
+| **DQ200 / DQ250 / DQ500 / DL501** | VAG DSG | ✅ **ADA** | 64 `.bin` (`DQ250`, `DQ200`, `DQ500`, `DL501 Gen2`) | 4 (`.xdf`, `.xml`) | [`02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TEMIC_DQ250_DSG_TCU`](02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TEMIC_DQ250_DSG_TCU) |
 | **DQ400E** *(Bonus)* | VW Golf GTE | ✅ **ADA** | 1 `.bin` | — | [`02_CARS/VAG_AUDI_VOLKSWAGEN/VW_GOLF_GTE_TEMIC_DQ400E_TCU`](02_CARS/VAG_AUDI_VOLKSWAGEN/VW_GOLF_GTE_TEMIC_DQ400E_TCU) |
-| **DL382 / DL501 / DQ200 / DQ500** | VAG | ❌ **BELUM ADA** | — | — | Belum ada rilis terbuka publik |
+| **DL382** | VAG | ❌ **BELUM ADA** | — | — | Belum ada rilis terbuka publik |
 
 ---
 
@@ -142,7 +145,7 @@ Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM AD
 | **Delphi** | **DCM 3.5 / DCM 6.2V** | Ford / VAG | ❌ **BELUM ADA** | *(Yang ada Delphi `DCM3.7` Captiva 2.2 di [`CHEVROLET_CAPTIVA_2_2_AWD`](02_CARS/GM_CHEVROLET/CHEVROLET_CAPTIVA_2_2_AWD))* |
 | **Kefico** | **SIM2K-510** | Hyundai / Kia Diesel | ❌ **BELUM ADA** | *(Yang ada `SIM2K-250`/`260` di [`SIM2K_250_GENESIS`](02_CARS/HYUNDAI_KIA/SIM2K_250_GENESIS) & [`SIM2K_250_260_HYUNDAI_KIA_N_PERFORMANCE`](02_CARS/HYUNDAI_KIA/SIM2K_250_260_HYUNDAI_KIA_N_PERFORMANCE))* |
 | **Continental** | **ASG1 (BETA)** | VAG (Electric) | ❌ **BELUM ADA** | Belum ada rilis terbuka publik |
-| **ACDelco** | **E98 (BETA)** | GM (Diesel) | ❌ **BELUM ADA** | *(Yang ada GM `E38`/`E67`/`E78`/`E92`/`LBZ` di [`GM_GEN4_GEN5_E38_E67_E78_E92_LBZ`](02_CARS/GM_CHEVROLET/GM_GEN4_GEN5_E38_E67_E78_E92_LBZ))* |
+| **ACDelco** | **E98 (BETA)** | GM (Diesel) | ❌ **BELUM ADA** | *(Yang ada 131+ stok GM/Opel `E37`/`E38`/`E39`/`E39A`/`E67`/`E78`/`E83`/`E92`/`LBZ` di [`GM_ACDELCO_STOCK_BINS`](02_CARS/GM_CHEVROLET/GM_ACDELCO_STOCK_BINS) & [`GM_GEN4_GEN5_E38_E67_E78_E92_LBZ`](02_CARS/GM_CHEVROLET/GM_GEN4_GEN5_E38_E67_E78_E92_LBZ))* |
 
 ---
 

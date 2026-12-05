@@ -4,7 +4,7 @@
 - **Target Platform**: VAG TDI EDC15 EDC16 ORIGINAL BINS
 - **Directory Path**: `02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TDI_EDC15_EDC16_ORIGINAL_BINS`
 - **Model Year Coverage**: 1998–2012
-- **Total Calibration Assets**: 1021 verified files
+- **Total Calibration Assets**: 1023 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -153,6 +153,7 @@
 | `8k1907401D_1037393599.ori` | **1998–2012** | 2.00 MB | `aa2374c080538b1dfe36e63f1235cda2` | Factory Original Firmware Dump (.ori) |
 | `93C56.BIN` | **1998–2012** | 256 B | `b7cb62e55e8621524963711aa76fe70c` | Factory Binary Firmware Dump |
 | `A3_03G906021JH_03G906021AB_392913.bin` | **1998–2012** | 2.00 MB | `217c27093c57c8bb963026684000911e` | Factory Binary Firmware Dump |
+| `A3_409_H.bin` | **1998–2012** | 128.0 KB | `5c3d0bfa9943adb56fb7ff2dbbb1476c` | Factory Binary Firmware Dump |
 | `A3_TDI_HITRIA_0281010469_1037363698_ori.bin` | **1998–2012** | 512.0 KB | `f0f56961c066f332eea3486493b562a0` | Factory Binary Firmware Dump |
 | `A3td496.ori` | **1998–2012** | 128.0 KB | `b8ef6abcdf54b4d4c06171023a2b6fd8` | Factory Original Firmware Dump (.ori) |
 | `A3td497.ori` | **1998–2012** | 128.0 KB | `59c6d93d59a1dffa8d731924be481272` | Factory Original Firmware Dump (.ori) |
@@ -724,6 +725,7 @@
 | `VW_Tiguan_2.ori` | **1998–2012** | 2.00 MB | `11d5f6cb39a89045a137c82e0961458b` | Factory Original Firmware Dump (.ori) |
 | `VW_Tiguan_2_946d2d.ori` | **1998–2012** | 2.00 MB | `e8d32f08f78a724dacc4eef2be5cfc0e` | Factory Original Firmware Dump (.ori) |
 | `VW_Touareg_2.5R5TDI_BAC_174hp_070906016F_0281011258_368187.bin` | **1998–2012** | 1.00 MB | `b8aedf61086491b0007ba7c36c40e198` | Factory Binary Firmware Dump |
+| `VW_Touareg_2.5R5TDI_BAC_174hp_070906016F_0281011258_368187_6a4717.bin` | **1998–2012** | 1.00 MB | `95bce403f5e814ebe2f8d87c01fe3e90` | Factory Binary Firmware Dump |
 | `VW_Touareg_2.ori` | **1998–2012** | 1.00 MB | `a40e97b0876a2b0814f23997cf5e6dfd` | Factory Original Firmware Dump (.ori) |
 | `VW_Touareg_2_5TDI_070906016F_0281011258_368187_BdmToGo.bin` | **1998–2012** | 482.3 KB | `41be738a142ee71a5dff07f208138fb5` | Factory Binary Firmware Dump |
 | `VW_Touareg_3.ori` | **1998–2012** | 2.00 MB | `e37634f51a44616bb25366fdff767b3d` | Factory Original Firmware Dump (.ori) |

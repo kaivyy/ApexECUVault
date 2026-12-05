@@ -2,11 +2,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-100%25%20Authentic%20Verified-success?style=for-the-badge&logo=shield" alt="Status" />
-  <img src="https://img.shields.io/badge/Binary%20Dumps-7,648%20Files-blue?style=for-the-badge&logo=microchip" alt="BIN Dumps" />
+  <img src="https://img.shields.io/badge/Binary%20Dumps-7,650%20Files-blue?style=for-the-badge&logo=microchip" alt="BIN Dumps" />
   <img src="https://img.shields.io/badge/TunerPro%20XDF-3,045%20Maps-orange?style=for-the-badge&logo=gauge" alt="TunerPro XDFs" />
   <img src="https://img.shields.io/badge/A2L%20%2F%20KP%20%2F%20OLS-1,073%20Defs-red?style=for-the-badge&logo=code" alt="Pro Definitions" />
   <img src="https://img.shields.io/badge/EcuFlash%20XML-2,091%20Defs-green?style=for-the-badge&logo=xml" alt="EcuFlash XML" />
-  <img src="https://img.shields.io/badge/Total%20Assets-13,857%20Files-purple?style=for-the-badge&logo=database" alt="Total Assets" />
+  <img src="https://img.shields.io/badge/Total%20Assets-13,859%20Files-purple?style=for-the-badge&logo=database" alt="Total Assets" />
   <img src="https://img.shields.io/badge/Dossiers-292%20READMEs%20(100%25)-teal?style=for-the-badge&logo=readme" alt="README Coverage" />
 </p>
 
@@ -37,11 +37,11 @@
 
 | Asset Category | File Count | Storage Size | Description & Standards |
 | :--- | :---: | :---: | :--- |
-| **📦 Factory Binary Firmware & Dumps** | **7,648** | ~7.84 GB | Raw factory ROMs, Flash, MPC, EEPROM, and TCU dumps (`.bin` 2,928, `.rwd` 2,422, `.ori` 1,651, `.hex` 541, `.s19` 30, `.std` 27, `.tun` 16, `.mod` 12, `.mpc` 6, `.rom` 4, `.sgo` 2, `.bck` 2, `.epr` 2, `.e2p` 1, `.ctz` 1, `.0pa` 1, `.fls` 1, `.pak` 1) |
+| **📦 Factory Binary Firmware & Dumps** | **7,650** | ~7.84 GB | Raw factory ROMs, Flash, MPC, EEPROM, and TCU dumps (`.bin` 2,930, `.rwd` 2,422, `.ori` 1,651, `.hex` 541, `.s19` 30, `.std` 27, `.tun` 16, `.mod` 12, `.mpc` 6, `.rom` 4, `.epr` 2, `.sgo` 2, `.bck` 2, `.ctz` 1, `.fls` 1, `.e2p` 1, `.0pa` 1, `.pak` 1) |
 | **🗺️ TunerPro & Logging Definitions** | **3,045** | ~3.04 GB | 2D/3D calibration tables and ME7Logger maps (`.xdf`, `.ecu`, `.adx`) |
 | **📑 ASAM ASAP2 & WinOLS Definitions** | **1,073** | ~1.06 GB | Industry-standard definitions (`.a2l` 990, `.ols` 46, `.kp` 25, `.dam` 12) |
 | **📋 EcuFlash & RomRaider Definitions** | **2,091** | ~265.4 MB | Open-source XML definitions for Subaru, Mitsubishi, BMW, Nissan, Mazda, and Honda (`.xml`) |
-| **TOTAL MANAGED CALIBRATION ASSETS** | **13,857** | **~12.19 GB** | **100% Genuine Physical Files • 292 Dossiers • 0 Phantoms • 0 Unregistered Assets** |
+| **TOTAL MANAGED CALIBRATION ASSETS** | **13,859** | **~12.19 GB** | **100% Genuine Physical Files • 292 Dossiers • 0 Phantoms • 0 Unregistered Assets** |
 
 ---
 

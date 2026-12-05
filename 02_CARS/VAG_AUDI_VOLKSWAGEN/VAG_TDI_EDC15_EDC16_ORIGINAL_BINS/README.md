@@ -4,7 +4,7 @@
 - **Target Platform**: VAG TDI EDC15 EDC16 ORIGINAL BINS
 - **Directory Path**: `02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_TDI_EDC15_EDC16_ORIGINAL_BINS`
 - **Model Year Coverage**: 1998–2012
-- **Total Calibration Assets**: 1031 verified files
+- **Total Calibration Assets**: 1021 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -158,7 +158,6 @@
 | `A3td497.ori` | **1998–2012** | 128.0 KB | `59c6d93d59a1dffa8d731924be481272` | Factory Original Firmware Dump (.ori) |
 | `A4_1_9tdi_AVB_0281010669_1037362174.bin` | **1998–2012** | 512.0 KB | `4ac1c92c4ae710e2e780dee301713e11` | Factory Binary Firmware Dump |
 | `A4_2.0_tdi_143CV_EV_ECM20TDI03L906022JM_1037396470.ori` | **1998–2012** | 2.00 MB | `4c681dcda738538c7f05ffdcf0339207` | Factory Original Firmware Dump (.ori) |
-| `A4_2.0tdi_170ps_03G906018AQ_ppd1.3_orig.bin` | **1998–2012** | 2.00 MB | `1c36d7e4aaa6306055a29c012a1a1811` | Factory Binary Firmware Dump |
 | `A4_tdi_100.bin` | **1998–2012** | 512.0 KB | `0cfee516447a96cb96fbeca73ef21ec4` | Factory Binary Firmware Dump |
 | `A6TD7549.ORI` | **1998–2012** | 128.0 KB | `638fd7a7451a5eee43576e6303b4e8c9` | Factory Original Firmware Dump (.ori) |
 | `A6TD7550.ORI` | **1998–2012** | 128.0 KB | `808de13beba30b8cd7237d0011a6e52d` | Factory Original Firmware Dump (.ori) |
@@ -357,7 +356,6 @@
 | `Audi_A4_2_2af5b5.ori` | **1998–2012** | 512.0 KB | `6eb6d053db256a7cbe376ffc5d14e7bf` | Factory Original Firmware Dump (.ori) |
 | `Audi_A4_2_3643ff.ori` | **1998–2012** | 256.0 KB | `adaaf16d034108b123911b86f0bdc50f` | Factory Original Firmware Dump (.ori) |
 | `Audi_A4_2_417645.ori` | **1998–2012** | 512.0 KB | `ca242420780cc1cbb4b9082fe5d50ab8` | Factory Original Firmware Dump (.ori) |
-| `Audi_A4_2_4d38e2.ori` | **1998–2012** | 2.00 MB | `3040e5aceba2fc55bdaeb10f61a5d1bb` | Factory Original Firmware Dump (.ori) |
 | `Audi_A4_2_4fe103.ori` | **1998–2012** | 2.00 MB | `b8f80b64ceaceec7946e96353390e746` | Factory Original Firmware Dump (.ori) |
 | `Audi_A4_2_5fd51f.ori` | **1998–2012** | 1.00 MB | `0f18b43cfbd14ff0539141ec5387f2b6` | Factory Original Firmware Dump (.ori) |
 | `Audi_A4_2_685339.ori` | **1998–2012** | 1.00 MB | `36a89e4ba1e2c21c100285ec820c3f06` | Factory Original Firmware Dump (.ori) |
@@ -646,7 +644,6 @@
 | `VW_Golf_IV_ALH_90hp_038906012FA_0281010650_360773.bin` | **1998–2012** | 512.0 KB | `b6accdfacb004a0c23615e1b78702367` | Factory Binary Firmware Dump |
 | `VW_Golf_MK3_2.0_ABA_115hp_0261203720_1037355532.bin` | **1998–2012** | 512.0 KB | `3a03ba6ffef7ad98ea17d4378da5c917` | Factory Binary Firmware Dump |
 | `VW_Golf_MK3_2.0_ABA_115hp_0261204634_1037358768.bin` | **1998–2012** | 512.0 KB | `8f917b85ba5b1be016a7c156023e2a2b` | Factory Binary Firmware Dump |
-| `VW_Golf_VII_GTI_2.0TFSI_Simos18.ori` | **1998–2012** | 4.50 MB | `6809d6021fe6e4e4479f21acfd2b0790` | Factory Original Firmware Dump (.ori) |
 | `VW_Golf_VI_2_0l_TDI_CR_81kw_Bosch_EDC_17CP14_CAN_397892.ori` | **1998–2012** | 512.0 KB | `c52a96e72a9e323ffffcb5bab1e7c1ef` | Factory Original Firmware Dump (.ori) |
 | `VW_Golf_V_2.ori` | **1998–2012** | 2.00 MB | `56b3535a308605b52eea2e0d99f235e8` | Factory Original Firmware Dump (.ori) |
 | `VW_Jetta_105hp_1.9tdi_03G906016JK_0281012614_375199.bin` | **1998–2012** | 1.00 MB | `2a9bc24d87b39ce1c0067b03a853a436` | Factory Binary Firmware Dump |
@@ -678,20 +675,16 @@
 | `VW_Passat_19_105_0281012085_03G906021AN_7004.ori.bin` | **1998–2012** | 512.0 KB | `3487faecb9339ddc009a16b4e2d208ef` | Factory Binary Firmware Dump |
 | `VW_Passat_1_85263d.ori` | **1998–2012** | 2.00 MB | `310f95e88915c09faa53a64843bb0d46` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_1_975608.ori` | **1998–2012** | 2.00 MB | `2fac6e8648f99d7006957e8d5e825304` | Factory Original Firmware Dump (.ori) |
-| `VW_Passat_2.0TDI_140HP_03G906018FG.ori` | **1998–2012** | 2.00 MB | `45d38886f7ddef618c9cb65d88babeb2` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2.0TDI_140HP_03G906021AB_03G997021J_399387.ori` | **1998–2012** | 2.00 MB | `a98d1a23ca0f0daebadd90b1b39b1635` | Factory Original Firmware Dump (.ori) |
-| `VW_Passat_2.0TDI_BKP_140.bin` | **1998–2012** | 2.00 MB | `2a992c4568a848855a6530ce9c31c652` | Factory Binary Firmware Dump |
 | `VW_Passat_2.ori` | **1998–2012** | 512.0 KB | `c27a15e0889353aadff360f26515e9fd` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2_22e26f.ori` | **1998–2012** | 2.00 MB | `3586e8059484d97c44452747e508cb44` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2_2e8186.ori` | **1998–2012** | 2.00 MB | `8845c5be3aea78f2a93c84e1bc19ffef` | Factory Original Firmware Dump (.ori) |
-| `VW_Passat_2_4aeca0.ori` | **1998–2012** | 2.00 MB | `9fd5aaa3ff0e2ecad39ea7d99a459650` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2_4cfa8f.ori` | **1998–2012** | 2.00 MB | `a805f89294609bcaa2dc5b633211e9c6` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2_56e3e5.ori` | **1998–2012** | 256.0 KB | `81d89cedab07dd39d639e32cc39ff3ff` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2_5a6f19.ori` | **1998–2012** | 2.00 MB | `cb2111d74e88d55009117423c831732d` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2_7aa538.ori` | **1998–2012** | 2.00 MB | `0533cbdfcfb89d692d2bfa11a884764f` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2_90ab1d.ori` | **1998–2012** | 2.00 MB | `0acac4297db30c54d5e38881e02b82b3` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_2_a8582d.ori` | **1998–2012** | 256.0 KB | `3236035c06ceb6c678b28627b2085b55` | Factory Original Firmware Dump (.ori) |
-| `VW_Passat_2_c6d3bb.ori` | **1998–2012** | 2.00 MB | `6762069d958bd729b9b0ea23d3bcb9fe` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_3.ori` | **1998–2012** | 2.00 MB | `33c10f147d07780ce45a04a30e7acda1` | Factory Original Firmware Dump (.ori) |
 | `VW_Passat_3C_19_105ps_BKC_0281012085_03G906021AN_374452.bin` | **1998–2012** | 2.00 MB | `3383ad601be09ac1e0173443e9289f12` | Factory Binary Firmware Dump |
 | `VW_Passat_3C_2_0l_TDI_CR_103kw_Bosch_EDC_17CP14_CAN_397866.ori` | **1998–2012** | 512.0 KB | `3151f78e7212bb7f1446ef27b280f5c9` | Factory Original Firmware Dump (.ori) |
@@ -853,7 +846,6 @@
 | `VW_golf_2_922eec.ori` | **1998–2012** | 64.0 KB | `821b7f208e07508cc162d69da64f1347` | Factory Original Firmware Dump (.ori) |
 | `VW_golf_2_a0f52d.ori` | **1998–2012** | 2.00 MB | `c20b23ff6c115dc1cd766139cc18dc36` | Factory Original Firmware Dump (.ori) |
 | `VW_golf_2_af2343.ori` | **1998–2012** | 2.00 MB | `3b0b28b5c43aa7e357db16421c0d13f1` | Factory Original Firmware Dump (.ori) |
-| `VW_golf_2_c4dfec.ori` | **1998–2012** | 2.00 MB | `c8c6482c1401718df1207404f1142487` | Factory Original Firmware Dump (.ori) |
 | `VW_golf_2_d2592b.ori` | **1998–2012** | 1.00 MB | `c759d5370748ec03706d278e1703dc2b` | Factory Original Firmware Dump (.ori) |
 | `VW_golf_2_f4a7f3.ori` | **1998–2012** | 2.00 MB | `da5f1980f851a48681cd4adc71fd8328` | Factory Original Firmware Dump (.ori) |
 | `VW_golf_2_f8eadf.ori` | **1998–2012** | 2.00 MB | `7f6e7f7c51a131412243f144ac0d7471` | Factory Original Firmware Dump (.ori) |
@@ -947,7 +939,6 @@
 | `VW_passat_1_f800e6.ori` | **1998–2012** | 256.0 KB | `d5cf880aebb99e93037e6cb81a91fe70` | Factory Original Firmware Dump (.ori) |
 | `VW_passat_1_ff3721.ori` | **1998–2012** | 64.0 KB | `06ee3b096b6033949b760645626f2381` | Factory Original Firmware Dump (.ori) |
 | `VW_passat_2.bin` | **1998–2012** | 512.0 KB | `321f19a1afa9bedc8222b78eb154b52b` | Factory Binary Firmware Dump |
-| `VW_passat_2.ori` | **1998–2012** | 2.00 MB | `ddde058a7198ed0e3b4cae72d164b4a3` | Factory Original Firmware Dump (.ori) |
 | `VW_passat_2_3822da.ori` | **1998–2012** | 256.0 KB | `22296ff51c06beb6e3a9fbf4130596f1` | Factory Original Firmware Dump (.ori) |
 | `VW_passat_2_4024b6.ori` | **1998–2012** | 512.0 KB | `be4914ab0b8522a0c335a52b396de006` | Factory Original Firmware Dump (.ori) |
 | `VW_passat_2_51190f.ori` | **1998–2012** | 512.0 KB | `fe6382f0cfefee3c6bf70804eb85fc8d` | Factory Original Firmware Dump (.ori) |
@@ -982,7 +973,6 @@
 | `VW_touran_1_f6a5c6.ori` | **1998–2012** | 1.00 MB | `f45e4f381b2ead4ef2bb0e5f0103f65c` | Factory Original Firmware Dump (.ori) |
 | `VW_touran_2.bin` | **1998–2012** | 1.00 MB | `beb614bcecbeefa7ad314ddacb99c007` | Factory Binary Firmware Dump |
 | `VW_touran_2.ori` | **1998–2012** | 1.00 MB | `e0d4f6cc96027c43ff4dd4da071a92bd` | Factory Original Firmware Dump (.ori) |
-| `VW_touran_2_1d573d.ori` | **1998–2012** | 2.00 MB | `afb9c9d820efb2b0b320d5738480ec71` | Factory Original Firmware Dump (.ori) |
 | `VW_touran_2_269552.ori` | **1998–2012** | 1.00 MB | `482ebe8bc748d0e6d06ca2f73beaf547` | Factory Original Firmware Dump (.ori) |
 | `VW_transporter_1.ori` | **1998–2012** | 1.00 MB | `ff3e8a304209cf2d833993de21f04969` | Factory Original Firmware Dump (.ori) |
 | `VW_transporter_2.ori` | **1998–2012** | 512.0 KB | `98e8ebada56243afd4263601f7f53ce3` | Factory Original Firmware Dump (.ori) |

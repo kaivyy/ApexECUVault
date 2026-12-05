@@ -4,7 +4,7 @@
 - **Target Platform**: VAG SIEMENS PPD1 TDI
 - **Directory Path**: `02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_SIEMENS_PPD1_TDI`
 - **Model Year Coverage**: 2005–2010
-- **Total Calibration Assets**: 6 verified files
+- **Total Calibration Assets**: 15 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -15,9 +15,18 @@
 | `03g906018a-flash_bdmbin.bin` | **2005–2010** | 2.00 MB | `7631d8801260a15f2899a7eba3e04b22` | Factory Binary Firmware Dump |
 | `29BDD160_ORI.bin` | **2005–2010** | 2.00 MB | `15e29253012040f91462937a0e53f345` | Factory Binary Firmware Dump |
 | `Audi_20TDI170_A3_PPD12_03G906018DH_1185_ORI1.bin` | **2005–2010** | 244.0 KB | `4a84d998644f74c066d19d6d86b0f849` | Factory Binary Firmware Dump |
+| `Audi_A4_2.0TDI_170HP_03G906018AQ_PPD1_3_ORI.bin` | **2005–2010** | 2.00 MB | `1c36d7e4aaa6306055a29c012a1a1811` | Factory Binary Firmware Dump |
+| `Audi_A4_2.0TDI_PPD1_3_4d38e2.ori` | **2005–2010** | 2.00 MB | `3040e5aceba2fc55bdaeb10f61a5d1bb` | Factory Original Firmware Dump (.ori) |
 | `Passat140-B023.ori` | **2005–2010** | 256.0 KB | `0fcf3032f745b84d9869195c0960d207` | Factory Original Firmware Dump (.ori) |
 | `Passat_EF84.ori` | **2005–2010** | 256.0 KB | `6e694fccbfcd15d43f3cf530ce1ea92a` | Factory Original Firmware Dump (.ori) |
 | `Skoda_octavia_RS_2.0TDI_170HP_03G906018EB_PPD1_2.ori` | **2005–2010** | 2.00 MB | `d27447f75440417916813f48f7f74490` | Factory Original Firmware Dump (.ori) |
+| `VW_Golf_2.0TDI_PPD1_2_c4dfec.ori` | **2005–2010** | 2.00 MB | `c8c6482c1401718df1207404f1142487` | Factory Original Firmware Dump (.ori) |
+| `VW_Passat_2.0TDI_140HP_03G906018FG_PPD1_5.ori` | **2005–2010** | 2.00 MB | `45d38886f7ddef618c9cb65d88babeb2` | Factory Original Firmware Dump (.ori) |
+| `VW_Passat_2.0TDI_BKP_140HP_PPD1_5.bin` | **2005–2010** | 2.00 MB | `2a992c4568a848855a6530ce9c31c652` | Factory Binary Firmware Dump |
+| `VW_Passat_2.0TDI_PPD1_1.ori` | **2005–2010** | 2.00 MB | `ddde058a7198ed0e3b4cae72d164b4a3` | Factory Original Firmware Dump (.ori) |
+| `VW_Passat_2.0TDI_PPD1_2_c6d3bb.ori` | **2005–2010** | 2.00 MB | `6762069d958bd729b9b0ea23d3bcb9fe` | Factory Original Firmware Dump (.ori) |
+| `VW_Passat_2.0TDI_PPD1_5_4aeca0.ori` | **2005–2010** | 2.00 MB | `9fd5aaa3ff0e2ecad39ea7d99a459650` | Factory Original Firmware Dump (.ori) |
+| `VW_Touran_2.0TDI_PPD1_2_1d573d.ori` | **2005–2010** | 2.00 MB | `afb9c9d820efb2b0b320d5738480ec71` | Factory Original Firmware Dump (.ori) |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |

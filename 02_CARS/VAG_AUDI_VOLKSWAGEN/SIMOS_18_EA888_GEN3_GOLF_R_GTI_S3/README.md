@@ -4,7 +4,7 @@
 - **Target Platform**: SIMOS 18 EA888 GEN3 GOLF R GTI S3
 - **Directory Path**: `02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3`
 - **Model Year Coverage**: 2014–2020
-- **Total Calibration Assets**: 35 verified files
+- **Total Calibration Assets**: 37 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -15,6 +15,7 @@
 | `8v0906264L.xdf` | **2014–2020** | 199.1 KB | `e86edb2c8f5a659ff71ba17edc9c39b2` | TunerPro Binary Definition Map |
 | `8v0906264L__simos-definitions.xdf` | **2014–2020** | 204.1 KB | `d6cec807c0b03b990617d79e37b5b2c0` | TunerPro Binary Definition Map |
 | `Audi_A5_2.0TFSI_Simos18.1_8T2907115_0007_SC800H1400_Stock.bin` | **2014–2020** | 4.00 MB | `4640fd63ca6216dcb8443ea75e164d34` | Factory Binary Firmware Dump |
+| `SC1CF031_C_OEM.xdf` | **2014–2020** | 1.16 MB | `93cbd55ebf85bd1ebcce058e08d39c56` | TunerPro Binary Definition Map |
 | `SC8H64_5G0906259A_0006.xdf` | **2014–2020** | 28.2 KB | `e26655accd094a992157e577bcacc36b` | TunerPro Binary Definition Map |
 | `SC8H80_5G0906259D_0002.xdf` | **2014–2020** | 102.0 KB | `1abc61c0c03fe60ea3da0fcf7b8c8908` | TunerPro Binary Definition Map |
 | `SC8S30_8v0906264L.xdf` | **2014–2020** | 306.0 KB | `fe8f40f53f4365a3d181533adb1bac0a` | TunerPro Binary Definition Map |
@@ -47,6 +48,7 @@
 | `SIMOS18_8V0906259J_SC800S3000000_Original.bin` | **2014–2020** | 4.00 MB | `620fd3303cf03de2c8697b24c9adc0b8` | Factory Binary Firmware Dump |
 | `SIMOS18_8V0906259J_SC800S5000000_Flex_Fuel_Sensor_Calibration_Active.bin` | **2014–2020** | 4.00 MB | `a9b17e624dd1d8586d54400e11efc2c9` | Factory Binary Firmware Dump |
 | `SIMOS18_8V0906259J_SC800S5000000_Original.bin` | **2014–2020** | 4.00 MB | `9bfb3384dfe282de70f6b51af240188b` | Factory Binary Firmware Dump |
+| `VW_Golf_VII_GTI_2.0TFSI_Simos18.ori` | **2014–2020** | 4.50 MB | `6809d6021fe6e4e4479f21acfd2b0790` | Factory Original Firmware Dump (.ori) |
 
 ## 3. Matriks Parameter Kalibrasi Utama
 | Parameter Name | Engineering Units | Hex/Flash Offset | Deskripsi Fungsional & Tuning Note |

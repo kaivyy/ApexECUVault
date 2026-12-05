@@ -1,6 +1,6 @@
 # 📋 Status Cakupan ECU & TCU Modern (`ApexECUVault`)
 
-> **Status Verifikasi**: 100% Diaudit Langsung terhadap Berkas Fisik di Disk (`13.205` berkas terkelola · `246` dossier · **Zero Synthetic**)
+> **Status Verifikasi**: 100% Diaudit Langsung terhadap Berkas Fisik di Disk (`13.197` berkas terkelola · `246` dossier · **Zero Synthetic**)
 > **Indeks Katalog**: [`README.md`](README.md) · [`DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md`](DAFTAR_PASANGAN_BIN_DAMOS_A2L_KP_TERVERIFIKASI.md) · [`DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md`](DAFTAR_PASANGAN_BIN_XDF_TERVERIFIKASI.md)
 
 Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM ADA (`❌ BELUM ADA`)** secara transparan untuk daftar arsitektur ECU/TCU Bosch, Siemens/Continental, Temic, Denso, Delphi, Kefico, dan ACDelco.
@@ -12,7 +12,7 @@ Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM AD
 | Grup Pabrikan | Total Daftar Target | Sudah Ada di Vault | Belum Tersedia Secara Terbuka |
 | :--- | :---: | :---: | :---: |
 | **1A. Bosch Legacy / Motronic & MSA15** | 4 | **4 / 4** (`100%`) | 0 |
-| **1B. Bosch EDC15 & EDG15 (Diesel)** | 11 keluarga (20 entri) | **3 keluarga** (`EDC15C2`, `EDC15C4`, `EDC15P`) | 8 keluarga (`EDC15C3/C5/C6/C7/C9/C11/M`, `EDG15C5`) |
+| **1B. Bosch EDC15 & EDG15 (Diesel)** | 11 keluarga (20 entri) | **4 keluarga** (`EDC15C2`, `EDC15C4`, `EDC15C7`, `EDC15P`) | 7 keluarga (`EDC15C3/C5/C6/C9/C11/M`, `EDG15C5`) |
 | **1C. Bosch EDC16 (Diesel)** | 13 keluarga (21 entri) | **10 keluarga** (`C9/C31/C34/C35/C39/CP34/CP35/U1/U31/U34`) | 3 keluarga (`EDC16C2`, `EDC16CP31`, `EDC16CP36`) |
 | **1D. Bosch EDC17 (Diesel)** | 35 keluarga (41 entri) | **7 keluarga** (`C19/C46/C57/CP02/CP04/CP09/CP14`) + bonus `C84` | 28 keluarga |
 | **1E. Bosch MD1 & Toyota Gen 4 (Diesel)** | 15 keluarga (27 entri) | **1 keluarga** (`MD1CP004`) | 14 keluarga + Toyota `Gen 4 Diesel` |
@@ -46,7 +46,7 @@ Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM AD
 | **EDC15C4** | BMW | ✅ **ADA** | 61 `.ori`/`.bin`/`.hex` | 3 `.ols`/`.dam`/`.a2l` | [`02_CARS/BMW/BMW_M57_EDC15C4`](02_CARS/BMW/BMW_M57_EDC15C4) |
 | **EDC15C5** | Alfa Romeo, Fiat | ❌ **BELUM ADA** | — | — | Lihat file 512KB tanpa label di [`BOSCH_EDC15C_EDC16C39_ORIGINAL_DUMPS`](02_CARS/ALFA_ROMEO/BOSCH_EDC15C_EDC16C39_ORIGINAL_DUMPS) |
 | **EDC15C6** | Mercedes | ❌ **BELUM ADA** | — | — | Belum ada sumber terbuka publik |
-| **EDC15C7** | Alfa Romeo, Fiat | ❌ **BELUM ADA** | — | — | Lihat file 512KB tanpa label di [`BOSCH_EDC15C_EDC16C39_ORIGINAL_DUMPS`](02_CARS/ALFA_ROMEO/BOSCH_EDC15C_EDC16C39_ORIGINAL_DUMPS) |
+| **EDC15C7** | Alfa, Fiat, Opel | ✅ **ADA** | 2 `.ori` (`Opel_Astra_G_EDC15C7*`) | — | [`02_CARS/EUROPEAN_OTHER/OPEL_VAUXHALL_BOSCH_EDC16_ME7_DELCO`](02_CARS/EUROPEAN_OTHER/OPEL_VAUXHALL_BOSCH_EDC16_ME7_DELCO) |
 | **EDC15C9** | Toyota | ❌ **BELUM ADA** | — | — | Belum ada sumber terbuka publik |
 | **EDC15C11** | Volvo | ❌ **BELUM ADA** | — | — | Belum ada sumber terbuka publik |
 | **EDC15M** | BMW, Opel / Vauxhall | ❌ **BELUM ADA** | — | — | Belum ada sumber terbuka publik |
@@ -120,7 +120,7 @@ Dokumen ini mendata status ketersediaan **SUDAH ADA (`✅ ADA`)** dan **BELUM AD
 | **MSV70** | BMW (Petrol) | ✅ **ADA** | 2 `.bin` | 4 `.xdf` | [`02_CARS/BMW/BMW_MSV70_N52`](02_CARS/BMW/BMW_MSV70_N52) · [`BMW_COMMUNITY_BIN_XDF`](02_CARS/BMW/BMW_COMMUNITY_BIN_XDF) |
 | **MSV80** | BMW (Petrol) | ✅ **ADA** | 3 (`.0pa` + `.bin`) | — | [`02_CARS/BMW/BMW_MSV80_N52_N53`](02_CARS/BMW/BMW_MSV80_N52_N53) |
 | **PCR 2.1** | VAG (Diesel) | ✅ **ADA** | 21 `.bin` | 18 `.a2l` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_SIEMENS_PCR2_1_TDI`](02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_SIEMENS_PCR2_1_TDI) |
-| **PPD 1.2 / 1.3 / 1.5** | VAG (Diesel) | ✅ **ADA** | 7 `.bin`/`.ori` | — | [`02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_SIEMENS_PPD1_TDI`](02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_SIEMENS_PPD1_TDI) |
+| **PPD 1.2 / 1.3 / 1.5** | VAG (Diesel) | ✅ **ADA** | 15 `.bin`/`.ori` (`PPD1.1/1.2/1.3/1.5`) | — | [`02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_SIEMENS_PPD1_TDI`](02_CARS/VAG_AUDI_VOLKSWAGEN/VAG_SIEMENS_PPD1_TDI) |
 | **Simos 18 & 8.5** *(Bonus)* | VAG (Petrol) | ✅ **ADA** | 25+ `.bin` | `.xdf` + `.a2l` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3`](02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3) · [`AUDI_VW_SIMOS85_30TFSI`](02_CARS/VAG_AUDI_VOLKSWAGEN/AUDI_VW_SIMOS85_30TFSI) |
 
 ---

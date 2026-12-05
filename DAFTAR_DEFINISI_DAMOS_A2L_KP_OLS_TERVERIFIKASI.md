@@ -8,7 +8,7 @@ Dokumen ini merupakan katalog master terverifikasi untuk seluruh berkas definisi
 - **TunerPro Definitions (`.xdf` / `.ecu` / `.adx`)**: Definisi tabel, peta memori, dan parameter logging untuk TunerPro RT & ME7Logger.
 - **RomRaider / EcuFlash (`.xml`)**: Definisi XML terstruktur untuk kalibrasi Subaru, Mitsubishi, BMW, Nissan, Mazda, dan Honda.
 
-**Total Definisi Terkelola**: `5,578 berkas` (988 A2L, 3,033 XDF, 1,467 XML, 45 OLS, 24 KP, 12 DAM, 8 ECU, 1 ADX)
+**Total Definisi Terkelola**: `5,570 berkas` (988 A2L, 3,035 XDF, 1,457 XML, 45 OLS, 24 KP, 12 DAM, 8 ECU, 1 ADX)
 
 ---
 
@@ -1129,7 +1129,7 @@ Standar definisi industri otomotif OEM untuk variabel pengukuran & tabel kalibra
 
 Peta kalibrasi TunerPro RT untuk tuning mesin & transmisi otomotif serta sepeda motor.
 
-**Jumlah Berkas**: `3,033 berkas`
+**Jumlah Berkas**: `3,035 berkas`
 
 | Nama Berkas | Ukuran | MD5 Checksum | Lokasi Direktori / Platform |
 | :--- | :--- | :--- | :--- |
@@ -3353,6 +3353,7 @@ Peta kalibrasi TunerPro RT untuk tuning mesin & transmisi otomotif serta sepeda 
 | `No Password - XDF for Operating System 12208322 - 2001 512Kb PCM - Version 5_a0b2e1.xdf` | 617.2 KB | `c448a3d75a732a7d27b89cad027416f1` | [`02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO`](02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO/No%20Password%20-%20XDF%20for%20Operating%20System%2012208322%20-%202001%20512Kb%20PCM%20-%20Version%205_a0b2e1.xdf) |
 | `No Password - __Operating System 12212156 - 512Kb PCM - 2002 model year_337f0f.xdf` | 603.6 KB | `6bcb31ae3745e55182809607d97931e4` | [`02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO`](02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO/No%20Password%20-%20__Operating%20System%2012212156%20-%20512Kb%20PCM%20-%202002%20model%20year_337f0f.xdf) |
 | `No Password - __Operating System 12212156 - 512Kb PCM - 2002 model year__sostisoft-defs.xdf` | 589.7 KB | `58d3a4089c5685997cd1c4f4a5a29106` | [`02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO`](02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO/No%20Password%20-%20__Operating%20System%2012212156%20-%20512Kb%20PCM%20-%202002%20model%20year__sostisoft-defs.xdf) |
+| `No_Password_-_12587603_release.xdf` | 602.7 KB | `4b0eeff88ba2cce1982756142ed70071` | [`02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO`](02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO/No_Password_-_12587603_release.xdf) |
 | `OS12212156 - 2002 512kB PCM - v6 - no password__sostisoft-defs.xdf` | 1.57 MB | `3dbf72d611301f9eba12d2ff5a2ceca1` | [`02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO`](02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO/OS12212156%20-%202002%20512kB%20PCM%20-%20v6%20-%20no%20password__sostisoft-defs.xdf) |
 | `Operating System 12587603 - 1Mb PCM - 2004 model year_unlocked.xdf` | 631.1 KB | `42f176e011fb2b698ac59f3bec72b998` | [`02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO`](02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO/Operating%20System%2012587603%20-%201Mb%20PCM%20-%202004%20model%20year_unlocked.xdf) |
 | `Operating System 12587603 - 1Mb PCM - 2004 model year_unlocked__sostisoft-defs.xdf` | 616.5 KB | `bfc32ba252d40a78b145a1bec8da9166` | [`02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO`](02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO/Operating%20System%2012587603%20-%201Mb%20PCM%20-%202004%20model%20year_unlocked__sostisoft-defs.xdf) |
@@ -4090,6 +4091,7 @@ Peta kalibrasi TunerPro RT untuk tuning mesin & transmisi otomotif serta sepeda 
 | `VW_OBD1_ABA.xdf` | 54.2 KB | `3d12dbe4f2803cc59ce072881ab97d8a` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/GOLF_VR6_ABA_BINS`](02_CARS/VAG_AUDI_VOLKSWAGEN/GOLF_VR6_ABA_BINS/VW_OBD1_ABA.xdf) |
 | `8v0906264L.xdf` | 199.1 KB | `e86edb2c8f5a659ff71ba17edc9c39b2` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3`](02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3/8v0906264L.xdf) |
 | `8v0906264L__simos-definitions.xdf` | 204.1 KB | `d6cec807c0b03b990617d79e37b5b2c0` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3`](02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3/8v0906264L__simos-definitions.xdf) |
+| `SC1CF031_C_OEM.xdf` | 1.16 MB | `93cbd55ebf85bd1ebcce058e08d39c56` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3`](02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3/SC1CF031_C_OEM.xdf) |
 | `SC8H64_5G0906259A_0006.xdf` | 28.2 KB | `e26655accd094a992157e577bcacc36b` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3`](02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3/SC8H64_5G0906259A_0006.xdf) |
 | `SC8H80_5G0906259D_0002.xdf` | 102.0 KB | `1abc61c0c03fe60ea3da0fcf7b8c8908` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3`](02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3/SC8H80_5G0906259D_0002.xdf) |
 | `SC8S30_8v0906264L.xdf` | 306.0 KB | `fe8f40f53f4365a3d181533adb1bac0a` | [`02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3`](02_CARS/VAG_AUDI_VOLKSWAGEN/SIMOS_18_EA888_GEN3_GOLF_R_GTI_S3/SC8S30_8v0906264L.xdf) |
@@ -4173,7 +4175,7 @@ Peta kalibrasi TunerPro RT untuk tuning mesin & transmisi otomotif serta sepeda 
 
 Definisi XML terstruktur untuk flashing dan kalibrasi ROM OEM.
 
-**Jumlah Berkas**: `1,467 berkas`
+**Jumlah Berkas**: `1,457 berkas`
 
 | Nama Berkas | Ukuran | MD5 Checksum | Lokasi Direktori / Platform |
 | :--- | :--- | :--- | :--- |
@@ -4184,16 +4186,6 @@ Definisi XML terstruktur untuk flashing dan kalibrasi ROM OEM.
 | `M3.3.1 ECU Definitions.xml` | 40.7 KB | `8296b13007da339592685b9a5f9d3ccd` | [`02_CARS/BMW/BMW_E36_M331_MOTRONIC`](02_CARS/BMW/BMW_E36_M331_MOTRONIC/M3.3.1%20ECU%20Definitions.xml) |
 | `MSS52 ECU Definitions.xml` | 50.3 KB | `db1f890ab38d1a0af063187631d5b100` | [`02_CARS/BMW/BMW_E39_M5_MSS52`](02_CARS/BMW/BMW_E39_M5_MSS52/MSS52%20ECU%20Definitions.xml) |
 | `MSS5X logger_METRIC_EN.xml` | 17.2 KB | `6064a14af39f6cac0de82158f8d14840` | [`02_CARS/BMW/BMW_E39_M5_MSS52`](02_CARS/BMW/BMW_E39_M5_MSS52/MSS5X%20logger_METRIC_EN.xml) |
-| `DeviceDefs.xml` | 4.0 KB | `41b7b6cf5353483a413bec43d3d7325d` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/DeviceDefs.xml) |
-| `InputConfigs.xml` | 1.3 KB | `e34f147a039b44fadac35ca618b0503b` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/InputConfigs.xml) |
-| `PLXSensors.xml` | 5.1 KB | `d568d42f59db41b23c54591fdb782884` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/PLXSensors.xml) |
-| `PLXSensorsConfig.xml` | 467 B | `03bb9eab0c67cf135b7473f022956fa5` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/PLXSensorsConfig.xml) |
-| `PLXSensors_2.xml` | 4.5 KB | `1f72ec075038feddd9ed88375d3efc58` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/PLXSensors_2.xml) |
-| `SensorDefs.xml` | 4.0 KB | `60e62051134b17a4c8b04a9c0aec4b85` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/SensorDefs.xml) |
-| `customexpressions.xml` | 4.0 KB | `2d8f13c4d3e601d3eaaa1c28432fd136` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/customexpressions.xml) |
-| `customexpressions_2.xml` | 2.9 KB | `0af942e65882e6dd0d4d8dae7e30e3d2` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/customexpressions_2.xml) |
-| `customjobs.xml` | 39.4 KB | `86be6104369306a14553d91940231488` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/customjobs.xml) |
-| `customjobs_2.xml` | 32.7 KB | `71683f109fc8d42dca34203b641c8ebe` | [`02_CARS/BMW/BMW_ME72_M62TU_V8`](02_CARS/BMW/BMW_ME72_M62TU_V8/customjobs_2.xml) |
 | `MS41 ECU Definitions.xml` | 339.1 KB | `dd608f657cbbaee35215c8ec01d3a127` | [`02_CARS/BMW/SIEMENS_MS41`](02_CARS/BMW/SIEMENS_MS41/MS41%20ECU%20Definitions.xml) |
 | `MS43 ECU Definitions.xml` | 501.7 KB | `3fbffadae49da2579d0b4304fab58f36` | [`02_CARS/BMW/SIEMENS_MS43`](02_CARS/BMW/SIEMENS_MS43/MS43%20ECU%20Definitions.xml) |
 | `MS43 logger_METRIC_EN_v1.0.0 - ext load.xml` | 61.4 KB | `7456c4fde0fc45ef80b23bbb2f3318d1` | [`02_CARS/BMW/SIEMENS_MS43`](02_CARS/BMW/SIEMENS_MS43/MS43%20logger_METRIC_EN_v1.0.0%20-%20ext%20load.xml) |

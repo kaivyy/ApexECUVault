@@ -4,7 +4,7 @@
 - **Target Platform**: GM LS V8 P01 P59 CORVETTE CAMARO SILVERADO
 - **Directory Path**: `02_CARS/GM_CHEVROLET/GM_LS_V8_P01_P59_CORVETTE_CAMARO_SILVERADO`
 - **Model Year Coverage**: 1999–2007
-- **Total Calibration Assets**: 45 verified files
+- **Total Calibration Assets**: 46 verified files
 - **Definition Standard**: ASAM MCD-2 MC (A2L), WinOLS DAMOS/OLS/KP, TunerPro XDF, RomRaider XML, and Raw Binary Firmware.
 - **Security Checksum**: Hardware CRC32 / RSA 1024 / 2048-bit digital signature.
 
@@ -49,6 +49,7 @@
 | `No Password - XDF for Operating System 12208322 - 2001 512Kb PCM - Version 5_a0b2e1.xdf` | **2001** | 617.2 KB | `c448a3d75a732a7d27b89cad027416f1` | TunerPro Binary Definition Map |
 | `No Password - __Operating System 12212156 - 512Kb PCM - 2002 model year_337f0f.xdf` | **2002** | 603.6 KB | `6bcb31ae3745e55182809607d97931e4` | TunerPro Binary Definition Map |
 | `No Password - __Operating System 12212156 - 512Kb PCM - 2002 model year__sostisoft-defs.xdf` | **2002** | 589.7 KB | `58d3a4089c5685997cd1c4f4a5a29106` | TunerPro Binary Definition Map |
+| `No_Password_-_12587603_release.xdf` | **1999–2007** | 602.7 KB | `4b0eeff88ba2cce1982756142ed70071` | TunerPro Binary Definition Map |
 | `OS12212156 - 2002 512kB PCM - v6 - no password__sostisoft-defs.xdf` | **2002** | 1.57 MB | `3dbf72d611301f9eba12d2ff5a2ceca1` | TunerPro Binary Definition Map |
 | `Operating System 12587603 - 1Mb PCM - 2004 model year_unlocked.xdf` | **2004** | 631.1 KB | `42f176e011fb2b698ac59f3bec72b998` | TunerPro Binary Definition Map |
 | `Operating System 12587603 - 1Mb PCM - 2004 model year_unlocked__sostisoft-defs.xdf` | **2004** | 616.5 KB | `bfc32ba252d40a78b145a1bec8da9166` | TunerPro Binary Definition Map |

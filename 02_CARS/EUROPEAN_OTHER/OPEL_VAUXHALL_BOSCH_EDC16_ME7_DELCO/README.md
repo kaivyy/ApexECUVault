@@ -91,6 +91,8 @@
 | `Opel_Astra_D1700_R4V2T_55kW_0113386350_97240621_DLCC_9391249_crcAF2F28F6.ori` | **1998–2014** | 256.0 KB | `e14ba91b5bedba8ce4849d36e90bcfe8` | Factory Original Firmware Dump (.ori) |
 | `Opel_Astra_D1700_R4V4T_55kW_0113386350_97227225_DLNB_0939429_crcA432D8C9.ori` | **1998–2014** | 256.0 KB | `2f2aeba9cc7adbae284b18fefdbf2ab7` | Factory Original Firmware Dump (.ori) |
 | `Opel_Astra_F_1_4_16V_90Hp_Delco_BWJR.bin` | **1998–2014** | 128.0 KB | `e4e065075bd169466c71bb6b58fca866` | Factory Binary Firmware Dump |
+| `Opel_Astra_G_EDC15C7.ori` | **1998–2014** | 512.0 KB | `bc89b77281ab4980264d40942e1a8676` | Factory Original Firmware Dump (.ori) |
+| `Opel_Astra_G_EDC15C7_695c15.ori` | **1998–2014** | 512.0 KB | `3d0318d9791aa53b0d4daff48c68b3a9` | Factory Original Firmware Dump (.ori) |
 | `Opel_EDC16C9_0281011380_12992628_1M.ori` | **1998–2014** | 1.00 MB | `35e0848136eb646dba67ce4a1774f416` | Factory Original Firmware Dump (.ori) |
 | `Opel_EDC16C9_0281011943_1M.bin` | **1998–2014** | 1.00 MB | `1e26adfdab1f63d00e9d61f814cac087` | Factory Binary Firmware Dump |
 | `Opel_Frontera_2.ori` | **1998–2014** | 256.0 KB | `2eea2b5d8d56cc3638cf6fb983990b62` | Factory Original Firmware Dump (.ori) |
@@ -118,13 +120,11 @@
 | `Opel_astra_1_436ee4.ori` | **1998–2014** | 208.0 KB | `06898c0b6f31ace2874a93a50c2901af` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_1_49a5f1.ori` | **1998–2014** | 256.0 KB | `9aee4c93f7524239956e9d6380f6a43a` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_1_5d69ab.ori` | **1998–2014** | 2.00 MB | `420a9e93c48a93542b47b5fd8af08d04` | Factory Original Firmware Dump (.ori) |
-| `Opel_astra_1_695c15.ori` | **1998–2014** | 512.0 KB | `3d0318d9791aa53b0d4daff48c68b3a9` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_1_db75f7.ori` | **1998–2014** | 256.0 KB | `9709d04341466d4f164ab3328876b5aa` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_2.ori` | **1998–2014** | 32.0 KB | `38a11c4b7829a3ff96b2b0bcc854397a` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_2_6b0281.ori` | **1998–2014** | 512.0 KB | `6d5e1e52d3dd46482829303daface9ab` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_2_8c1c03.ori` | **1998–2014** | 256.0 KB | `73da159c468975486346f142d575959e` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_2_c1f95f.ori` | **1998–2014** | 192.0 KB | `2b7233ddc6ab639afbd375444b2f05a2` | Factory Original Firmware Dump (.ori) |
-| `Opel_astra_G_1.ori` | **1998–2014** | 512.0 KB | `bc89b77281ab4980264d40942e1a8676` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_H_1.ori` | **1998–2014** | 1.00 MB | `a7555010ade33fa8b39b331a5e1bdca1` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_H_1_12b174.ori` | **1998–2014** | 1.00 MB | `34dad9b03aa85ce4607a860126bdb389` | Factory Original Firmware Dump (.ori) |
 | `Opel_astra_H_1_253527.ori` | **1998–2014** | 1.00 MB | `945bc4fb7928b8285bbf8d89db366bb4` | Factory Original Firmware Dump (.ori) |
